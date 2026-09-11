@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>工作流 - 标签 - 帕琪的小屋</title>
+    <link>http://localhost:1313/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</link>
+    <description>帕琪的小屋</description>
+    <generator>Hugo 0.163.3 &amp; FixIt v0.4.5</generator>
+    <language>zh-CN</language>
+    <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
+    <lastBuildDate>Wed, 09 Sep 2026 20:20:35 +0800</lastBuildDate>
+    <atom:link href="http://localhost:1313/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>2026年九月 个人工作流总结</title>
+      <link>http://localhost:1313/posts/2026-09-09-workflow/</link>
+      <pubDate>Wed, 09 Sep 2026 20:20:35 +0800</pubDate>
+      <guid>http://localhost:1313/posts/2026-09-09-workflow/</guid>
+      <description>不断的妥协</description>
+    </item>
+  </channel>
+</rss>

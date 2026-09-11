@@ -12,13 +12,20 @@
 			<copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
 		
 		
-			<lastBuildDate>Tue, 08 Sep 2026 11:22:01 +0800</lastBuildDate>
+			<lastBuildDate>Wed, 09 Sep 2026 20:20:35 +0800</lastBuildDate>
 		
 			<atom:link href="http://localhost:1313/tags/index.xml" rel="self" type="application/rss+xml" />
 			<item>
+				<title>工作流</title>
+				<link>http://localhost:1313/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</link>
+				<pubDate>Wed, 09 Sep 2026 20:20:35 +0800</pubDate>
+				<guid>http://localhost:1313/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</guid>
+				<description></description>
+			</item>
+			<item>
 				<title>开发</title>
 				<link>http://localhost:1313/tags/%E5%BC%80%E5%8F%91/</link>
-				<pubDate>Tue, 08 Sep 2026 11:22:01 +0800</pubDate>
+				<pubDate>Wed, 09 Sep 2026 20:20:35 +0800</pubDate>
 				<guid>http://localhost:1313/tags/%E5%BC%80%E5%8F%91/</guid>
 				<description></description>
 			</item>
