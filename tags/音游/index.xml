@@ -4,7 +4,7 @@
     <title>音游 - 标签 - 帕琪的小屋</title>
     <link>http://localhost:1313/tags/%E9%9F%B3%E6%B8%B8/</link>
     <description>帕琪的小屋</description>
-    <generator>Hugo 0.163.3 &amp; FixIt v0.4.5</generator>
+    <generator>Hugo 0.170.0 &amp; FixIt v0.4.5</generator>
     <language>zh-CN</language>
     <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
     <lastBuildDate>Mon, 08 Sep 2025 22:56:05 +0800</lastBuildDate>
@@ -21,14 +21,14 @@
       <link>http://localhost:1313/posts/lr2-gas-v2/</link>
       <pubDate>Fri, 06 Jan 2023 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/lr2-gas-v2/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;前言：由于笔者在访问GitHub仍然遇到诸多困难，所以请确保在开始配置之前您可以顺利的访问GitHub，此外仍然强烈建议开启或者保留代理软件作为最后手段。&lt;/p&gt;</description>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;前言：由于笔者在访问GitHub仍然遇到诸多困难，所以请确保在开始配置之前您可以顺利的访问GitHub，此外仍然强烈建议开启或者保留代理软件作为最后手段。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>在LR2中使用GAS方法的相关问题</title>
       <link>http://localhost:1313/posts/lr2-gas/</link>
       <pubDate>Fri, 06 Jan 2023 00:00:00 +0000</pubDate>
       <guid>http://localhost:1313/posts/lr2-gas/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;前言：本文涉及的绝大部分操作如果不使用代理软件将无法完成，请自行准备相关工具。强烈建议在代理打开的情况下完成所有操作。&lt;/p&gt;</description>
+      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;前言：本文涉及的绝大部分操作如果不使用代理软件将无法完成，请自行准备相关工具。强烈建议在代理打开的情况下完成所有操作。&lt;/p&gt;&#xA;&lt;/blockquote&gt;</description>
     </item>
     <item>
       <title>BOFXVI个人精选</title>
