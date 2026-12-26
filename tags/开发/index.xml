@@ -1,83 +1,95 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>开发 - 标签 - 帕琪的小屋</title>
+    <title>开发 · 帕琪的小屋</title>
     <link>https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/</link>
     <description>不为所动 做更专业的自己</description>
-    <generator>Hugo 0.173.1 &amp; FixIt v0.4.5</generator>
-    <language>zh-CN</language>
-    <copyright>This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.</copyright>
-    <lastBuildDate>Sat, 19 Dec 2026 14:51:21 +0800</lastBuildDate>
-    <atom:link href="https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo 0.173.1 &amp; A1C-Dashboard</generator>
+    <language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 14:51:21 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>临界点</title>
       <link>https://pakiknowledge.pages.dev/posts/dontbrakemyrep0/</link>
       <pubDate>Sat, 19 Dec 2026 14:51:21 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/dontbrakemyrep0/</guid>
-      <description>&lt;p&gt;我最近真的受够了所谓的vibe coding的。我必须承认从前绝对是一个需求导向的人，我在刚接触coding agent  的时候确实会因为什么新鲜感去写一些不明所以的项目，除此之外我其实会启用agent都是来解决一系列问题或者便捷的痛点的。但是最近，在我用LOVE12去构建完合我心意的VSRG CLIENT之后我失去了所有心气。这并不是说我的VSRG项目开发被严重的阻塞了，也不是说我对我的产出感到不满足了，而是这个东西开发完引发了一系列连锁反应。首先我开发这个肯定是为了打4K,但是我今天发现我自己写的chart都是bullshit,诚然这也有一部分.sm→.osu的偏音的历史遗留问题，但是这导致我突然很不想玩4K和其他的VSRG游戏了。其次，中国的廉价（相对而言的）开源模型最近被一片看衰。这并非没有事实依据，他们虽然价格上是具有性价比，开源让各家可以多部署也达到了一定的去中心化。但是我并不知道这些模型是咋了，是烂穿地心了还是我水平不足了？诚然，我不是科班出身的也就能看懂点python和TS,在项目写到规模中偏大的时候失去心心智模型上的掌控对我来说是常事，但是在开发LOVE那个程序的过程中agent反复越权的启动进程，我他妈还在后台耍游戏呢，第一次犯也就罢了可以说model急于拿到所谓的reward,但是我后面大力punish都开骂了这货反复启动跟他妈傻逼一样。于是我开始思考说这是不是harness design 的元问题？但是我找人请教了一下，得出的结论是：&lt;/p&gt;</description>
+      <description>我最近真的受够了所谓的vibe coding的。我必须承认从前绝对是一个需求导向的人，我在刚接触coding agent 的时候确实会因为什么新鲜感去写一些不明所以的项目，除此之外我其实会启用agent都是来解决一系列问题或者便捷的痛点的。但是最近，在我用LOVE12去构建完合我心意的VSRG CLIENT之后我失去了所有心气。这并不是说我的VSRG项目开发被严重的阻塞了，也不是说我对我的产出感到不满足了，而是这个东西开发完引发了一系列连锁反应。首先我开发这个肯定是为了打4K,但是我今天发现我自己写的chart都是bullshit,诚然这也有一部分.sm→.osu的偏音的历史遗留问题，但是这导致我突然很不想玩4K和其他的VSRG游戏了。其次，中国的廉价（相对而言的）开源模型最近被一片看衰。这并非没有事实依据，他们虽然价格上是具有性价比，开源让各家可以多部署也达到了一定的去中心化。但是我并不知道这些模型是咋了，是烂穿地心了还是我水平不足了？诚然，我不是科班出身的也就能看懂点python和TS,在项目写到规模中偏大的时候失去心心智模型上的掌控对我来说是常事，但是在开发LOVE那个程序的过程中agent反复越权的启动进程，我他妈还在后台耍游戏呢，第一次犯也就罢了可以说model急于拿到所谓的reward,但是我后面大力punish都开骂了这货反复启动跟他妈傻逼一样。于是我开始思考说这是不是harness design 的元问题？但是我找人请教了一下，得出的结论是：&#xA;</description>
+      <category>开发</category>
     </item>
     <item>
       <title>Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2</title>
       <link>https://pakiknowledge.pages.dev/posts/debian-setup-2/</link>
       <pubDate>Tue, 08 Dec 2026 14:41:09 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/debian-setup-2/</guid>
-      <description>&lt;p&gt;终于啊 终于啊 放弃了动荡的nix回到了老迈的Debian.&#xA;本文将会忠实的记录在重新选择Debian13 stable作为系统的时候遇到的各种问题.&lt;/p&gt;</description>
+      <description>终于啊 终于啊 放弃了动荡的nix回到了老迈的Debian. 本文将会忠实的记录在重新选择Debian13 stable作为系统的时候遇到的各种问题.&#xA;0.初期# 0.? 在安装器选择xfce时 fcitx基本上在x11层面已经有一份优秀的预配置。&#xA;0.?? debian神秘lightdm反人类默认配置问题 sudo编辑 /etc/lightdm/lightdm.conf 找到 #greeter-hide-users=false 取消掉注释&#xA;0.1 神秘sudoer问题 不要设置root账户即可。否则需要手动将普通用户加入wheel组。&#xA;0.2 基础组件问题 git | curl | neowofetch(idk what&amp;rsquo;s this and what&amp;rsquo;s the matter with neofetch) source:apt&#xA;0.3 vim issue 非常搞耍 非常不好用 debian上游对vim的打包策略令人忍俊不禁 不得已临时启用mousepad 谁告诉我apt装的 vim | vim-gtk | vim-nox 这些到底是什么东西呢&#xA;0.4 启用nix-bin (source:apt)&#xA;</description>
+      <category>开发</category>
     </item>
     <item>
       <title>2026年九月 个人工作流总结</title>
       <link>https://pakiknowledge.pages.dev/posts/2026-09-09-workflow/</link>
       <pubDate>Wed, 09 Sep 2026 20:20:35 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/2026-09-09-workflow/</guid>
-      <description>&lt;h2 class=&#34;heading-element&#34; id=&#34;0-总纲&#34;&gt;&lt;span&gt;0 总纲&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#0-%e6%80%bb%e7%ba%b2&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;没什么好说的，算是对自己目前一个工作流做一个记录。&lt;/p&gt;</description>
+      <description>0 总纲# 没什么好说的，算是对自己目前一个工作流做一个记录。&#xA;1 设备# 名称 亮点 用途 ColorfulP15 （24.9） i512700/RTX4060 大涨价浩劫前的幸存者，性能派最后的底裤。windows10,负责游戏/windows侧开发/游戏反编译、逆向、UE4Mod等linux下无法涵盖的用途。 ThinkPad x250 （26.3） 轻，价格低廉，耐用，i5-5200U赖着不死。自更换8gb DDR3 nixos.写作，小部分linux QA/CI开发。杂事。出门带着 ThinkPad T430 （26.6） 当年的万元机，如今不到广州核心天环商场内平均的一顿饭钱。极重，但是暴力散热。自更换128G SATA ssd nixos.作为24h不关机的小服务器用，大多数场景，hermes agent在headless环境下自主loop.截至本文写作时，以连续低功耗运行7d19h. Pain （26.8） 暑假在家灵机一动的产物，所有硬件全部捡垃圾。桌面平台配置，i5-4590+8gddr3 nixos,这就是个核弹试验场，风风光光在上面做破坏性变更。在这台机子上摸索出hermes gateway的选型 以RAM为代表的电脑基础硬件的涨价潮已经开始袭卷，而，覆巢之下，焉有完卵？如何寻求一个妥协的方案是一个问题。第一点，拒绝消费主义。如果你没有极其极其极其（feat.Gemini)重要的刚需（如你刚上大学等），不推荐在这个时间点“买台电脑来玩玩”，“玩玩、耍起”的时代已经过去了。这台带有N卡的笔记本是我2024年末买的，这台除了重以外目前从未让我遇到性能瓶颈。但是确实太重，于是想着买T430当一台打字机，处理文字工作。后面发现我自己搞错了，我看的那个轻量机子是T430s 不是当年那个“工作站式”的万元胚子。&#xA;</description>
+      <category>开发</category>
+      <category>工作流</category>
     </item>
     <item>
       <title>绝望的奔流</title>
       <link>https://pakiknowledge.pages.dev/posts/2026-09-08-in-a-mass/</link>
       <pubDate>Tue, 08 Sep 2026 11:22:01 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/2026-09-08-in-a-mass/</guid>
-      <description>&lt;blockquote&gt;&#xA;&lt;p&gt;“疯狂，并非理性的失却——而是理性的过度。” ——爱伦.坡&lt;/p&gt;&#xA;&lt;/blockquote&gt;&#xA;&lt;h3 class=&#34;heading-element&#34; id=&#34;大llm时代给人带来了什么&#34;&gt;&lt;span&gt;大LLM时代给人带来了什么&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#%e5%a4%a7llm%e6%97%b6%e4%bb%a3%e7%bb%99%e4%ba%ba%e5%b8%a6%e6%9d%a5%e4%ba%86%e4%bb%80%e4%b9%88&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&lt;p&gt;在大约本年度5月份去完杭州旅游完开始，我不幸染上了vibe coding/LLM agent这种所谓新时代毒品。而这一切的引子，莫过于四月时，&lt;code&gt;deepseek-v4&lt;/code&gt;系列模型在保着性能可取的情况下把价格打至冰点（此处的参照系，在忽略参数，只看价格的情况下，性能羸弱的代表是nvdia的&lt;code&gt;Nemotron&lt;/code&gt; 。）这导致对于这种东西的调用陷入了一种类似&lt;strong&gt;充十块钱随便耍&lt;/strong&gt;的感觉。毫不夸张的说，当你发现能力边界越来越模糊，模型的调用方法原来可以如此多样（是的，很多人意识到质变之处是把LLM从一个&lt;code&gt;chat robot&lt;/code&gt; 演变成了一个能操作和读取文件的独立&lt;code&gt;assistant&lt;/code&gt; 。）而且只需要近乎“许愿”式的用自然语言prompt就可以写出自己&lt;strong&gt;可能并不理解的&lt;/strong&gt;python代码，甚至在对语法一知半解的情况下通过其代劳来通过rust的编译检查，各种各样以前只存在于脑海中的应用范式，现在借助LLM在&lt;strong&gt;极低的学习成本&lt;/strong&gt;下就可以做到。这显然令人上瘾，令人着迷，甚至毫不夸张的说，令人几近疯狂。我们必须诚实地发问，难道这是没有作用的吗？从我个人的角度来说，这显然是有的。我非常明显的感觉到，我个人的架构思维和对于计算机底层理论（如XDG对齐，POSIX，etc.）得到了显著的提升。并且我们可以如此严谨的断言：没有LLM的帮助之下，学习这些东西耗费的时间和精力将会成倍上升。虽然我自己也许也vibe了很多垃圾的同质化项目（例如为了测试rust tui库而写的一个tui clock），然而，我也确实做了一些&lt;strong&gt;能解决我个人痛点&lt;/strong&gt;的项目。例如将veditor这个md编辑器选型从vscode的electron中解放出来，塞入tarui v2中，甚至最后弃用，转向&lt;em&gt;纯CodeMirror 6&lt;/em&gt;从而让x250的风扇不至于疲于奔命，&lt;strong&gt;而且让我的博客写作更加舒适了&lt;/strong&gt;。又例如完完全全将自己从linux发行版的炼狱选择中脱离出来，转向维护一个&lt;strong&gt;基于NIX的&lt;/strong&gt;，从数学原理上就极其稳定的开发工作流。如果说真有什么所谓&lt;code&gt;“质变”&lt;/code&gt;的收获的话，那么通过LLM学会了nix这门“偏门方言”可能算是大功一件。&lt;/p&gt;</description>
+      <description> “疯狂，并非理性的失却——而是理性的过度。” ——爱伦.坡&#xA;大LLM时代给人带来了什么# 在大约本年度5月份去完杭州旅游完开始，我不幸染上了vibe coding/LLM agent这种所谓新时代毒品。而这一切的引子，莫过于四月时，deepseek-v4系列模型在保着性能可取的情况下把价格打至冰点（此处的参照系，在忽略参数，只看价格的情况下，性能羸弱的代表是nvdia的Nemotron 。）这导致对于这种东西的调用陷入了一种类似充十块钱随便耍的感觉。毫不夸张的说，当你发现能力边界越来越模糊，模型的调用方法原来可以如此多样（是的，很多人意识到质变之处是把LLM从一个chat robot 演变成了一个能操作和读取文件的独立assistant 。）而且只需要近乎“许愿”式的用自然语言prompt就可以写出自己可能并不理解的python代码，甚至在对语法一知半解的情况下通过其代劳来通过rust的编译检查，各种各样以前只存在于脑海中的应用范式，现在借助LLM在极低的学习成本下就可以做到。这显然令人上瘾，令人着迷，甚至毫不夸张的说，令人几近疯狂。我们必须诚实地发问，难道这是没有作用的吗？从我个人的角度来说，这显然是有的。我非常明显的感觉到，我个人的架构思维和对于计算机底层理论（如XDG对齐，POSIX，etc.）得到了显著的提升。并且我们可以如此严谨的断言：没有LLM的帮助之下，学习这些东西耗费的时间和精力将会成倍上升。虽然我自己也许也vibe了很多垃圾的同质化项目（例如为了测试rust tui库而写的一个tui clock），然而，我也确实做了一些能解决我个人痛点的项目。例如将veditor这个md编辑器选型从vscode的electron中解放出来，塞入tarui v2中，甚至最后弃用，转向纯CodeMirror 6从而让x250的风扇不至于疲于奔命，而且让我的博客写作更加舒适了。又例如完完全全将自己从linux发行版的炼狱选择中脱离出来，转向维护一个基于NIX的，从数学原理上就极其稳定的开发工作流。如果说真有什么所谓“质变”的收获的话，那么通过LLM学会了nix这门“偏门方言”可能算是大功一件。&#xA;</description>
+      <category>随笔</category>
+      <category>开发</category>
     </item>
     <item>
       <title>nix二进制打包心得</title>
       <link>https://pakiknowledge.pages.dev/posts/nix-binary-packages/</link>
       <pubDate>Thu, 13 Aug 2026 02:48:10 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/nix-binary-packages/</guid>
-      <description>&lt;h2 class=&#34;heading-element&#34; id=&#34;一缘起为什么想摆脱-nix-打包&#34;&gt;&lt;span&gt;一、缘起:为什么想摆脱 Nix 打包&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#%e4%b8%80%e7%bc%98%e8%b5%b7%e4%b8%ba%e4%bb%80%e4%b9%88%e6%83%b3%e6%91%86%e8%84%b1-nix-%e6%89%93%e5%8c%85&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;Nix 打包很强大,但&lt;strong&gt;很贵&lt;/strong&gt;:&lt;/p&gt;</description>
+      <description>一、缘起:为什么想摆脱 Nix 打包# Nix 打包很强大,但很贵:&#xA;每个项目要写 buildRustPackage / buildGoModule / buildNpmPackage,要声明依赖、锁 vendorHash / npmDepsHash; 依赖一变,hash 就变,重新 nix build 往往要重新编译大半依赖树; 为一个&amp;quot;本机自用的小工具&amp;quot;维护这套东西,性价比极低。 而现实是:很多工具本机早就编译好了——cargo build --release 出一个二进制,go build 出一个二进制,bun build --compile 也能出一个。既然产物已经在本地了,为什么还要让 Nix 重新编译一遍?&#xA;</description>
+      <category>开发</category>
     </item>
     <item>
       <title>社区政治、傲慢、严苛、自大</title>
       <link>https://pakiknowledge.pages.dev/posts/social-linux-ker/</link>
       <pubDate>Fri, 12 Jun 2026 00:07:34 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/social-linux-ker/</guid>
-      <description>&lt;p&gt;对于开源社区，和Linux来说，社区政治是其中不得不品的一环。可以说，一个用户在和其软件交互的的过程中，是不可能百分百绕开社区的。而今天谈论这个问题，是因为其社区环境，和社区leader秉承的哲学会影响一个项目的健康程度，和用户的好恶。&lt;/p&gt;</description>
+      <description>对于开源社区，和Linux来说，社区政治是其中不得不品的一环。可以说，一个用户在和其软件交互的的过程中，是不可能百分百绕开社区的。而今天谈论这个问题，是因为其社区环境，和社区leader秉承的哲学会影响一个项目的健康程度，和用户的好恶。&#xA;</description>
+      <category>开发</category>
+      <category>随笔</category>
     </item>
     <item>
       <title>Debian13 Stable &#39;trixie&#39;:相爱相杀</title>
       <link>https://pakiknowledge.pages.dev/posts/trixie_duel/</link>
       <pubDate>Thu, 11 Jun 2026 11:47:38 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/trixie_duel/</guid>
-      <description>&lt;h2 class=&#34;heading-element&#34; id=&#34;引子&#34;&gt;&lt;span&gt;引子&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#%e5%bc%95%e5%ad%90&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;Debian以其坚如磐石的内核稳定性和鲁棒性著称。适不适合你用？这是一个很微妙的问题。选择一个发行版，要深刻的理解其哲学和熟悉社区环境。但是最终我还是选择了Debian，主要是图省事。&lt;code&gt;apt update&lt;/code&gt;好久不用管，release跨版本代号更新也有令人惊叹的稳定性。（红迪上有神人声称自己从Debian3堆叠式更新到13没出问题，厉害👍）但是实则凡事都要代价，如果你不理解社区那帮Creator的逻辑的话则会令你抓狂。到最后无非就是accept或者leave。总得来说，总结一下遇到的issue，顺便谈谈这个问题，还有谈谈一些应对之策。&lt;/p&gt;</description>
+      <description>引子# Debian以其坚如磐石的内核稳定性和鲁棒性著称。适不适合你用？这是一个很微妙的问题。选择一个发行版，要深刻的理解其哲学和熟悉社区环境。但是最终我还是选择了Debian，主要是图省事。apt update好久不用管，release跨版本代号更新也有令人惊叹的稳定性。（红迪上有神人声称自己从Debian3堆叠式更新到13没出问题，厉害👍）但是实则凡事都要代价，如果你不理解社区那帮Creator的逻辑的话则会令你抓狂。到最后无非就是accept或者leave。总得来说，总结一下遇到的issue，顺便谈谈这个问题，还有谈谈一些应对之策。&#xA;</description>
+      <category>开发</category>
     </item>
     <item>
       <title>重装机兵、X250 and something</title>
       <link>https://pakiknowledge.pages.dev/posts/x250andmore/</link>
       <pubDate>Thu, 21 May 2026 13:07:48 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/x250andmore/</guid>
-      <description>&lt;h2 class=&#34;heading-element&#34; id=&#34;焕新&#34;&gt;&lt;span&gt;焕新&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#%e7%84%95%e6%96%b0&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&lt;h3 class=&#34;heading-element&#34; id=&#34;new-generation&#34;&gt;&lt;span&gt;NEW Generation&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#new-generation&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&lt;p&gt;在五一去杭州大玩特玩一通之后，一直是我心中的“重装机兵”的ThinkPad T430堂堂退役了。我对这台t430其实情感比较复杂，我一直嫌弃它太过厚重，而我买ThinkPad又比较想天天带出门，而且当时属于是“买错了”，&lt;del&gt;因为我要买T430S买成了不带S的版本&lt;/del&gt;，按理说T430S应该更轻。但是对这台机子也算是有点感情的，毕竟陪着我走过了arch从零到入门的过程。而且，换了更轻U代数更高的X250之后，也间接发现了T430一些优点。&lt;/p&gt;</description>
+      <description>焕新# NEW Generation# 在五一去杭州大玩特玩一通之后，一直是我心中的“重装机兵”的ThinkPad T430堂堂退役了。我对这台t430其实情感比较复杂，我一直嫌弃它太过厚重，而我买ThinkPad又比较想天天带出门，而且当时属于是“买错了”，因为我要买T430S买成了不带S的版本，按理说T430S应该更轻。但是对这台机子也算是有点感情的，毕竟陪着我走过了arch从零到入门的过程。而且，换了更轻U代数更高的X250之后，也间接发现了T430一些优点。&#xA;</description>
+      <category>开发</category>
+      <category>随笔</category>
+      <category>Linux</category>
     </item>
     <item>
       <title>Sway配置和环境隔离的设置</title>
       <link>https://pakiknowledge.pages.dev/posts/swayconf/</link>
       <pubDate>Wed, 29 Apr 2026 21:00:12 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/swayconf/</guid>
-      <description>&lt;h3 class=&#34;heading-element&#34; id=&#34;0-缘起&#34;&gt;&lt;span&gt;0 缘起&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#0-%e7%bc%98%e8%b5%b7&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h3&gt;&lt;p&gt;在使用mangowc的时候,虽然已经可以流畅的干活了，但是有时候还是会感觉到老旧的T430在动画和占用上有点令人忍俊不禁了。（&lt;del&gt;虽然过几天打算换X250了&lt;/del&gt;）听说sway作为i3wm的wayland继承版，甚至能沿用i3的语法，反正就一个包的事装一下。&lt;/p&gt;</description>
+      <description>0 缘起# 在使用mangowc的时候,虽然已经可以流畅的干活了，但是有时候还是会感觉到老旧的T430在动画和占用上有点令人忍俊不禁了。（虽然过几天打算换X250了）听说sway作为i3wm的wayland继承版，甚至能沿用i3的语法，反正就一个包的事装一下。&#xA;</description>
+      <category>开发</category>
     </item>
     <item>
       <title>搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验</title>
       <link>https://pakiknowledge.pages.dev/posts/mangowcconf/</link>
       <pubDate>Fri, 24 Apr 2026 17:19:35 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/mangowcconf/</guid>
-      <description>&lt;h2 class=&#34;heading-element&#34; id=&#34;0前言&#34;&gt;&lt;span&gt;0.前言&lt;/span&gt;&#xD;&#xA;  &lt;a href=&#34;#0%e5%89%8d%e8%a8%80&#34; class=&#34;heading-mark&#34;&gt;&#xD;&#xA;    &lt;svg class=&#34;octicon octicon-link&#34; viewBox=&#34;0 0 16 16&#34; version=&#34;1.1&#34; width=&#34;16&#34; height=&#34;16&#34; aria-hidden=&#34;true&#34;&gt;&lt;path d=&#34;m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z&#34;&gt;&lt;/path&gt;&lt;/svg&gt;&#xD;&#xA;  &lt;/a&gt;&#xD;&#xA;&lt;/h2&gt;&lt;p&gt;在配置好niri+DMS的方案之后，我原本以为几乎已经毕业，但是有人竟然挑刺，声称空载内存太高，于是我蠢人灵机一动找来同样是跑在wayland上的mangowc，因为这个合成器似乎占用更少。在网络上对于mango的评价和抨击主要在于社区资料太少，其他的倒没有什么评价。我查了一下资料确实少，可能也比较难找，不过作者给出了还算详尽的文档。不想看咋办？让ai帮你看得了。于是我先准备了gemini在旁边陪嫁，然后突然蠢人灵机一动套用了mangowc作者自己在github上发的一个配置，结果发现臭不可闻，不知道这个作者什么审美，给屏幕装一个莫名其妙的屎黄色蓝光滤镜，图标和字体更是不知道哪来的狗屎审美，我当即觉得mangowc难堪大用，一通&lt;code&gt;pacman -R&lt;/code&gt;把他们都枪毙了。但是上了一天课之后，我突然反思，我觉得可能是dms那种高度集成化配置的轮椅坐多了害我没法走路了，那个作者配置的用的自己舒心完全是因为配置文件是他从头到尾手搓的，如果我想要一份舒心的配置，我显然需要也从头为自己去定制一套配置，感受强大的声明式配置，顺便练习使用neovim+lazyvim（其实中途好多次叛逃去kate），&lt;del&gt;然后放到网上引得别人来用然后重走我的老路&lt;/del&gt;。&lt;/p&gt;</description>
+      <description>0.前言# 在配置好niri+DMS的方案之后，我原本以为几乎已经毕业，但是有人竟然挑刺，声称空载内存太高，于是我蠢人灵机一动找来同样是跑在wayland上的mangowc，因为这个合成器似乎占用更少。在网络上对于mango的评价和抨击主要在于社区资料太少，其他的倒没有什么评价。我查了一下资料确实少，可能也比较难找，不过作者给出了还算详尽的文档。不想看咋办？让ai帮你看得了。于是我先准备了gemini在旁边陪嫁，然后突然蠢人灵机一动套用了mangowc作者自己在github上发的一个配置，结果发现臭不可闻，不知道这个作者什么审美，给屏幕装一个莫名其妙的屎黄色蓝光滤镜，图标和字体更是不知道哪来的狗屎审美，我当即觉得mangowc难堪大用，一通pacman -R把他们都枪毙了。但是上了一天课之后，我突然反思，我觉得可能是dms那种高度集成化配置的轮椅坐多了害我没法走路了，那个作者配置的用的自己舒心完全是因为配置文件是他从头到尾手搓的，如果我想要一份舒心的配置，我显然需要也从头为自己去定制一套配置，感受强大的声明式配置，顺便练习使用neovim+lazyvim（其实中途好多次叛逃去kate），然后放到网上引得别人来用然后重走我的老路。&#xA;</description>
+      <category>开发</category>
     </item>
   </channel>
 </rss>

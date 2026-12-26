@@ -1,135 +1,90 @@
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-    <meta name="robots" content="noodp" />
-    <title>Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2 - 帕琪的小屋</title><meta name="author" content="8777">
-<meta name="description" content="心智模型负担问题"><meta name="keywords" content='开发'>
-	<meta itemprop="name" content="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2">
-	<meta itemprop="description" content="心智模型负担问题">
-	<meta itemprop="datePublished" content="2026-12-08T14:41:09+08:00">
-	<meta itemprop="dateModified" content="2026-12-08T14:41:09+08:00">
-	<meta itemprop="wordCount" content="2747">
-	<meta itemprop="image" content="https://pakiknowledge.pages.dev/logo.png">
-	<meta itemprop="keywords" content="开发"><meta property="og:url" content="https://pakiknowledge.pages.dev/posts/debian-setup-2/">
-	<meta property="og:site_name" content="帕琪的小屋">
-	<meta property="og:title" content="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2">
-	<meta property="og:description" content="心智模型负担问题">
-	<meta property="og:locale" content="zh_CN">
-	<meta property="og:type" content="article">
-		<meta property="article:section" content="posts">
-		<meta property="article:published_time" content="2026-12-08T14:41:09+08:00">
-		<meta property="article:modified_time" content="2026-12-08T14:41:09+08:00">
-		<meta property="article:tag" content="开发">
-		<meta property="og:image" content="https://pakiknowledge.pages.dev/logo.png">
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141414"><title>Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2 · 帕琪的小屋</title><meta name="description" content="心智模型负担问题">
+<link rel="canonical" href="https://pakiknowledge.pages.dev/posts/debian-setup-2/">
+<link rel="alternate" type="application/rss+xml" href="https://pakiknowledge.pages.dev/index.xml" title="帕琪的小屋 RSS">
+<meta property="og:site_name" content="帕琪的小屋">
+<meta property="og:title" content="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2">
+<meta property="og:description" content="心智模型负担问题">
+<meta property="og:url" content="https://pakiknowledge.pages.dev/posts/debian-setup-2/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pakiknowledge.pages.dev/img1/debian-4-fastfetch.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.74421c0f6ac439464c2f240b0ec7ae0002fbd17498812f61493c7ceac13929e5.css" integrity="sha256-dEIcD2rEOUZMLyQLDseuAAL70XSYgS9hSTx86sE5KeU=">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="shell"><aside class="rail" aria-label="侧边导航">
+  <a class="brand" href="/" aria-label="帕琪的小屋 首页">
+    <img class="brand-logo" src="/favicon.ico" alt="" width="37" height="37">
+    <span class="brand-text">
+      <strong class="brand-name">帕琪的小屋</strong>
+    </span>
+  </a>
 
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:image" content="https://pakiknowledge.pages.dev/logo.png">
-	<meta name="twitter:title" content="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2">
-	<meta name="twitter:description" content="心智模型负担问题">
-<meta name="application-name" content="帕琪的小屋">
-<meta name="apple-mobile-web-app-title" content="帕琪的小屋"><meta name="theme-color" data-light="#ffffff" data-dark="#ffffff" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="https://pakiknowledge.pages.dev/posts/debian-setup-2/" title="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2 - 帕琪的小屋" /><link rel="prev" type="text/html" href="https://pakiknowledge.pages.dev/posts/2026-09-09-workflow/" title="2026年九月 个人工作流总结" /><link rel="next" type="text/html" href="https://pakiknowledge.pages.dev/posts/dontbrakemyrep0/" title="临界点" /><link rel="alternate" type="text/plain" href="https://pakiknowledge.pages.dev/posts/debian-setup-2/index.md" title="Debian13 Stable 'Trixie':相爱相杀 PT.2 - 帕琪的小屋"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"></noscript><link rel="preload" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css"></noscript><script type="application/ld+json">
-  {
-    "@context": "http://schema.org",
-    "@type": "BlogPosting",
-    "headline": "Debian13 Stable 'Trixie':相爱相杀 PT.2",
-    "inLanguage": "zh-CN",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https:\/\/pakiknowledge.pages.dev\/posts\/debian-setup-2\/"
-    },"image": ["https:\/\/pakiknowledge.pages.dev\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "开发","wordcount":  2747 ,
-    "url": "https:\/\/pakiknowledge.pages.dev\/posts\/debian-setup-2\/","datePublished": "2026-12-08T14:41:09+08:00","dateModified": "2026-12-08T14:41:09+08:00","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
-      "@type": "Organization",
-      "name": "pakiknowledge","logo": "https:\/\/pakiknowledge.pages.dev\/images\/avatar.png"},"author": {
-        "@type": "Person",
-        "name": "8777"
-      },"description": "心智模型负担问题"
-  }
-  </script><script src="/js/head/color-scheme.min.js"></script></head>
-  <body data-instant-intensity="viewport" data-header-desktop="fixed" data-header-mobile="auto"><div class="wrapper" data-page-style="normal"><header class="desktop animate__faster" id="header-desktop">
-  <div class="header-wrapper">
-    <div class="header-title">
-      <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-    <nav>
-      <ul class="menu"><li class="menu-item">
-              <a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item">
-              <a class="menu-link" href="/tags/">标签</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/">分类</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item">
-              <a class="menu-link" href="/about/">关于</a></li><li class="menu-item">
-              <a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item">
-              <a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item delimiter"></li><li class="menu-item search" id="search-desktop">
-            <input type="text" placeholder="搜索文章标题或内容……" id="search-input-desktop">
-            <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="搜索">
-              <i class="fa-solid fa-search" aria-hidden="true"></i>
-            </a>
-            <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="清空">
-              <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-            </a>
-            <span class="search-button search-loading" id="search-loading-desktop">
-              <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-            </span>
-          </li><li class="menu-item theme-switch" role="button" aria-label="切换主题" title="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></li><li class="menu-item language-switch">
-            <span role="button" aria-label="选择语言" title="选择语言"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
-            <ul class="sub-menu"><li class="menu-item">没有更多翻译</li></ul>
-          </li></ul>
-    </nav>
+  <nav class="rail-nav" aria-label="主导航"><a class="rail-link" href="/">
+        <span class="rail-num" aria-hidden="true">01</span>
+        <span class="rail-label">首页</span>
+        <span class="rail-en" aria-hidden="true">HOME</span>
+      </a><a class="rail-link is-active" href="/posts/" aria-current="page">
+        <span class="rail-num" aria-hidden="true">02</span>
+        <span class="rail-label">文章</span>
+        <span class="rail-en" aria-hidden="true">POSTS</span>
+      </a><a class="rail-link" href="/tags/">
+        <span class="rail-num" aria-hidden="true">03</span>
+        <span class="rail-label">标签</span>
+        <span class="rail-en" aria-hidden="true">TAGS</span>
+      </a><a class="rail-link" href="/archive/">
+        <span class="rail-num" aria-hidden="true">04</span>
+        <span class="rail-label">归档</span>
+        <span class="rail-en" aria-hidden="true">ARCHIVE</span>
+      </a><a class="rail-link" href="/friends/">
+        <span class="rail-num" aria-hidden="true">05</span>
+        <span class="rail-label">友链</span>
+        <span class="rail-en" aria-hidden="true">FRIENDS</span>
+      </a><a class="rail-link" href="/search/">
+        <span class="rail-num" aria-hidden="true">06</span>
+        <span class="rail-label">搜索</span>
+        <span class="rail-en" aria-hidden="true">SEARCH</span>
+      </a></nav>
+</aside>
+<div class="stage"><header class="topbar">
+  <div class="topbar-row">
+    <a class="topbar-brand" href="/">
+      <img class="brand-logo" src="/favicon.ico" alt="" width="30" height="30">
+      <span class="topbar-title">帕琪的小屋</span>
+    </a><a class="topbar-rss micro" href="/index.xml">RSS ↗</a>
   </div>
-</header><header class="mobile animate__faster" id="header-mobile">
-  <div class="header-container">
-    <div class="header-wrapper">
-      <div class="header-title">
-        <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-      <div class="theme-switch" role="button" aria-label="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></div>
-      <div class="menu-toggle" id="menu-toggle-mobile" role="button" aria-labelledby="menu-mobile">
-        <span></span><span></span><span></span>
+  <nav class="topbar-nav" aria-label="主导航"><a class="topbar-link" href="/">首页</a><a class="topbar-link is-active" href="/posts/" aria-current="page">文章</a><a class="topbar-link" href="/tags/">标签</a><a class="topbar-link" href="/archive/">归档</a><a class="topbar-link" href="/friends/">友链</a><a class="topbar-link" href="/search/">搜索</a></nav>
+</header>
+<main id="main" class="main"><div class="single-grid has-toc">
+  <article class="article">
+    <header class="article-head">
+      <p class="breadcrumb micro">
+        <a href="/posts/">// 文章</a><span class="sep" aria-hidden="true">/</span><span>2026</span>
+      </p>
+      <div class="article-meta">
+        <time class="font-tech" datetime="2026-12-08">2026.12.08</time><span class="meta-sep" aria-hidden="true">/</span>
+<ul class="tag-list" aria-label="标签"><li><a class="tag" href="/tags/%E5%BC%80%E5%8F%91/">#开发</a></li>
+</ul>
+
       </div>
-    </div>
-    <nav>
-      <ul class="menu" id="menu-mobile"><li class="search-wrapper">
-            <div class="search mobile" id="search-mobile">
-              <input type="text" placeholder="搜索文章标题或内容……" id="search-input-mobile">
-              <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="搜索">
-                <i class="fa-solid fa-search" aria-hidden="true"></i>
-              </a>
-              <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="清空">
-                <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-              </a>
-              <span class="search-button search-loading" id="search-loading-mobile">
-                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-              </span>
-            </div>
-            <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
-              取消
-            </a>
-          </li><li class="menu-item"><a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item"><a class="menu-link" href="/tags/">标签</a></li><li class="menu-item"><a class="menu-link" href="/categories/">分类</a></li><li class="menu-item"><a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item"><a class="menu-link" href="/about/">关于</a></li><li class="menu-item"><a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item"><a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item menu-system"><span class="menu-system-item language-switch">
-              <span role="button" aria-label="选择语言" title="选择语言">简体中文<i class="dropdown-icon fa-solid fa-chevron-down" aria-hidden="true"></i></span>
-              <select id="language-select" class="language-select" onchange="location = this.value;"><option disabled>没有更多翻译</option></select>
-            </span></li>
-      </ul>
-    </nav>
-  </div>
-</header><div class="search-dropdown desktop">
-    <div id="search-dropdown-desktop"></div>
-  </div>
-  <div class="search-dropdown mobile">
-    <div id="search-dropdown-mobile"></div>
-  </div><main class="fi-container"><aside class="aside-collection animate__animated animate__fadeIn animate__faster" aria-label="合集"></aside>
-
-  <article class="page single">
-    <div class="header"><h1 class="single-title animate__animated animate__flipInX"><span>Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2</span>
-      </h1></div><div class="post-meta">
-      <div class="post-meta-line"><span class="post-author"><span class="author"><i class="fa-solid fa-user-circle" aria-hidden="true"></i>
-      8777</span></span></div><div class="post-meta-line"><span title="发布于 2026-12-08 14:41:09"><i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i><time datetime="2026-12-08">2026-12-08</time></span>&nbsp;<span title="2747 字"><i class="fa-solid fa-pencil-alt me-1" aria-hidden="true"></i>约 2800 字</span>&nbsp;<span><i class="fa-regular fa-clock me-1" aria-hidden="true"></i>预计阅读 6 分钟</span>&nbsp;</div>
-    </div><div class="featured-image"><img loading="eager" src='/img1/debian-4-fastfetch.png' sizes="(max-width: 680px) 100vw, (max-width: 960px) 80vw, (max-width: 1440px) 56vw, 800px" alt="/img1/debian-4-fastfetch.png"></div><div class="details toc" id="toc-static" data-kept="true">
-        <div class="details-summary toc-title">
-          <span>目录</span>
-          <span><i class="details-icon fa-solid fa-angle-right" aria-hidden="true"></i></span>
-        </div>
-        <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+      <h1 class="article-title">Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2</h1>
+      <div class="article-byline"><img class="byline-avatar" src="/img/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+        <span class="byline-label micro">AUTHOR</span>
+        <span class="byline-name">8777</span>
+      </div><p class="article-lead">心智模型负担问题</p>
+    </header>
+    <figure class="article-cover">
+      <img src="/img1/debian-4-fastfetch.png" alt="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2" loading="eager" decoding="async">
+    </figure>
+    <details class="toc-mobile">
+      <summary class="micro">// 目录　ON THIS PAGE</summary>
+      <nav class="toc" aria-label="文章目录"><nav id="TableOfContents">
   <ul>
     <li>
       <ul>
@@ -138,15 +93,15 @@
       </ul>
     </li>
   </ul>
-</nav></div>
-      </div><div class="content" id="content"><p>终于啊 终于啊 放弃了动荡的nix回到了老迈的Debian.
+</nav></nav>
+    </details>
+
+    <div class="prose">
+      <p>终于啊 终于啊 放弃了动荡的nix回到了老迈的Debian.
 本文将会忠实的记录在重新选择Debian13 stable作为系统的时候遇到的各种问题.</p>
 <hr>
-<h3 class="heading-element" id="0初期"><span>0.初期</span>
-  <a href="#0%e5%88%9d%e6%9c%9f" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><ul>
+<h3 id="0初期">0.初期<a class="heading-anchor" href="#0%e5%88%9d%e6%9c%9f" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<ul>
 <li>
 <p>0.? 在安装器选择xfce时 fcitx基本上在x11层面已经有一份优秀的预配置。</p>
 </li>
@@ -201,27 +156,7 @@ zoxide | eza | ripgrep | fzf  （from apt）
 特例：bat bat在debian上的调用命令是：<code>batcat</code> 而不是 <code>bat</code> (这个apt上也是有的)</p>
 </li>
 </ul>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">  (正在读取数据库 ... 系统当前共安装有 127730 个文件和目录。)
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">  (正在读取数据库 ... 系统当前共安装有 127730 个文件和目录。)
 </span></span><span class="line"><span class="cl">准备解压 .../bat_0.25.0-2+b2_amd64.deb  ...
 </span></span><span class="line"><span class="cl">正在解压 bat (0.25.0-2+b2) ...
 </span></span><span class="line"><span class="cl">正在设置 bat (0.25.0-2+b2) ...
@@ -236,9 +171,8 @@ zoxide | eza | ripgrep | fzf  （from apt）
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">an1mesuck  ~  14:41 
 </span></span><span class="line"><span class="cl">whereis batcat
-</span></span><span class="line"><span class="cl">batcat: /usr/bin/batcat /usr/share/man/man1/batcat.1.gz</span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><ul>
+</span></span><span class="line"><span class="cl">batcat: /usr/bin/batcat /usr/share/man/man1/batcat.1.gz
+</span></span></code></pre></div><ul>
 <li>
 <p>⚠️：Helix
 helix在debian apt的包名为<code>hx</code>  但是这几把玩意被Debian上游打包烂了 这个包在stable上不知道为什么没有任何的代码高亮，Debian这群人真的是魔了。改用nix pkg 则没有任何问题</p>
@@ -251,42 +185,23 @@ helix在debian apt的包名为<code>hx</code>  但是这几把玩意被Debian上
 <p>apt负责的包：<code>i3</code> | <code>picom</code> | <code>rofi</code> | <code>dunst</code> | <code>nitrogen</code></p>
 <p>nix补齐的包则有 <code>i3status-rust</code> | <code>nixpkgs#haskellPackages.greenclip</code></p>
 <p>但是这两个包各自有各自的脑残问题 greenclip直接无法被唤起 于是改用
-<a href="https://github.com/glyphpoch/greenclip-deb" target="_blank" rel="external nofollow noopener noreferrer">https://github.com/glyphpoch/greenclip-deb</a><br>
+<a href="https://github.com/glyphpoch/greenclip-deb" class="link-ext" target="_blank" rel="noopener noreferrer">https://github.com/glyphpoch/greenclip-deb</a>
+<br>
 只能说依旧是PSOIX的技术负债 i3默认找<code>/usr/bin</code> 但是Debian上nix给你的包呢则自己跑去</p>
 <p>/nix/store/ <del>一坨哈希</del> -profile/bin/named</p>
 <p>这导致</p>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl"> status_command i3status-rs /home/an1mesuck/.config/i3status-rust/config.toml	
-</span></span><span class="line"><span class="cl"> </span></span></code></pre></td></tr></table></div>
-</div>
-</div><p>这种写法直接变成残废 只能使用：</p>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span><span class="lnt">7
-</span><span class="lnt">8
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">status_command /home/an1mesuck/.nix-profile/bin/i3status-rs /home/an1mesuck/.config/i3status-rust/config.toml
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl"> status_command i3status-rs /home/an1mesuck/.config/i3status-rust/config.toml	
+</span></span><span class="line"><span class="cl"> 
+</span></span></code></pre></div><p>这种写法直接变成残废 只能使用：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">status_command /home/an1mesuck/.nix-profile/bin/i3status-rs /home/an1mesuck/.config/i3status-rust/config.toml
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"># 附注： 
 </span></span><span class="line"><span class="cl">→ whereis i3status-rs
 </span></span><span class="line"><span class="cl">i3status-rs: /nix/store/fz0gvgpw45hw1m425la3yk84vjdbx594-profile/bin/i3status-rs
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl">→ command -v i3status-rs
-</span></span><span class="line"><span class="cl">/home/an1mesuck/.nix-profile/bin/i3status-rs</span></span></code></pre></td></tr></table></div>
-</div>
-</div><ul>
+</span></span><span class="line"><span class="cl">/home/an1mesuck/.nix-profile/bin/i3status-rs
+</span></span></code></pre></div><ul>
 <li>0.6 nix遗产
 GTK问题:nix中可以直接声明\在debian中 需要从apt拉取<code>nwg-look</code> 来统一GTK在i3wm下的行为</li>
 </ul>
@@ -302,51 +217,27 @@ GTK问题:nix中可以直接声明\在debian中 需要从apt拉取<code>nwg-look
 <p>随后:</p>
 </li>
 </ul>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-gdscript3" data-lang="gdscript3"><span class="line"><span class="cl">
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-gdscript3" data-lang="gdscript3"><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="k">export</span> <span class="n">RUSTUP_DIST_SERVER</span><span class="o">=</span><span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">mirrors</span><span class="o">.</span><span class="n">tuna</span><span class="o">.</span><span class="n">tsinghua</span><span class="o">.</span><span class="n">edu</span><span class="o">.</span><span class="n">cn</span><span class="o">/</span><span class="n">rustup</span>
 </span></span><span class="line"><span class="cl"><span class="k">export</span> <span class="n">RUSTUP_UPDATE_ROOT</span><span class="o">=</span><span class="n">https</span><span class="p">:</span><span class="o">//</span><span class="n">mirrors</span><span class="o">.</span><span class="n">tuna</span><span class="o">.</span><span class="n">tsinghua</span><span class="o">.</span><span class="n">edu</span><span class="o">.</span><span class="n">cn</span><span class="o">/</span><span class="n">rustup</span><span class="o">/</span><span class="n">rustup</span>   
 </span></span><span class="line"><span class="cl"><span class="n">rustup</span> <span class="n">default</span> <span class="n">stable</span>
-</span></span><span class="line"><span class="cl"><span class="n">mkdir</span> <span class="o">-</span><span class="n">p</span> <span class="o">~/.</span><span class="n">cargo</span></span></span></code></pre></td></tr></table></div>
-</div>
-</div><p>随后编辑  ~/.cargo/config.toml</p>
+</span></span><span class="line"><span class="cl"><span class="n">mkdir</span> <span class="o">-</span><span class="n">p</span> <span class="o">~/.</span><span class="n">cargo</span>
+</span></span></code></pre></div><p>随后编辑  ~/.cargo/config.toml</p>
 <p>写入</p>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span><span class="lnt">6
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl"> [source.crates-io]
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl"> [source.crates-io]
 </span></span><span class="line"><span class="cl">replace-with = &#34;rsproxy-sparse&#34;
 </span></span><span class="line"><span class="cl">[source.rsproxy-sparse]
 </span></span><span class="line"><span class="cl">registry = &#34;sparse+https://rsproxy.cn/index/&#34;
 </span></span><span class="line"><span class="cl">[net]
-</span></span><span class="line"><span class="cl">git-fetch-with-cli = true</span></span></code></pre></td></tr></table></div>
-</div>
-</div><ul>
+</span></span><span class="line"><span class="cl">git-fetch-with-cli = true
+</span></span></code></pre></div><ul>
 <li>0.8 krita i18n问题
 apt默认不会拉<code>krita-l10n</code> 这个包 需要手动装完这个才会有中文化
 这里系统自带的apt search不太好用. 选择<code>cargo install fex</code></li>
 </ul>
 <hr>
-<h3 class="heading-element" id="混合管理问题"><span>混合管理问题：</span>
-  <a href="#%e6%b7%b7%e5%90%88%e7%ae%a1%e7%90%86%e9%97%ae%e9%a2%98" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><ul>
+<h3 id="混合管理问题">混合管理问题：<a class="heading-anchor" href="#%e6%b7%b7%e5%90%88%e7%ae%a1%e7%90%86%e9%97%ae%e9%a2%98" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<ul>
 <li>
 <p>1、nodejs 通过 fnm 管理 fnm本身来自 官方安装脚本</p>
 <ul>
@@ -374,246 +265,83 @@ apt默认不会拉<code>krita-l10n</code> 这个包 需要手动装完这个才�
 </li>
 <li>
 <p>5、greenclip 由 本人亲自审核过的第三方仓库打包 的 .deb 引入
-+  <a href="https://github.com/glyphpoch/greenclip-deb" target="_blank" rel="external nofollow noopener noreferrer">https://github.com/glyphpoch/greenclip-deb</a></p>
++  <a href="https://github.com/glyphpoch/greenclip-deb" class="link-ext" target="_blank" rel="noopener noreferrer">https://github.com/glyphpoch/greenclip-deb</a>
+</p>
 </li>
 </ul>
 <hr>
-<div class="diagram-container">
-  <pre class="mermaid">graph TD
-    subgraph 安装来源
-        OfficialScript["官方安装脚本"]
-        APT["apt 源"]
-        ThirdPartyDeb["第三方 .deb 包"]
-        NixPkg["nixpkg"]
-    end
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">graph TD
+</span></span><span class="line"><span class="cl">    subgraph 安装来源
+</span></span><span class="line"><span class="cl">        OfficialScript[&#34;官方安装脚本&#34;]
+</span></span><span class="line"><span class="cl">        APT[&#34;apt 源&#34;]
+</span></span><span class="line"><span class="cl">        ThirdPartyDeb[&#34;第三方 .deb 包&#34;]
+</span></span><span class="line"><span class="cl">        NixPkg[&#34;nixpkg&#34;]
+</span></span><span class="line"><span class="cl">    end
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    subgraph 版本管理器
+</span></span><span class="line"><span class="cl">        FNM[&#34;fnm&#34;]
+</span></span><span class="line"><span class="cl">        Rustup[&#34;rustup&#34;]
+</span></span><span class="line"><span class="cl">        Nix[&#34;nix (Nix) 2.26.3&#34;]
+</span></span><span class="line"><span class="cl">    end
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    subgraph 工具链与运行时
+</span></span><span class="line"><span class="cl">        NodeLTS[&#34;node-LTS-26&#34;]
+</span></span><span class="line"><span class="cl">        Rustc[&#34;rustc 1.100.1&#34;]
+</span></span><span class="line"><span class="cl">        Cargo[&#34;cargo 1.100.1&#34;]
+</span></span><span class="line"><span class="cl">        Bun[&#34;bun 运行时&#34;]
+</span></span><span class="line"><span class="cl">        Greenclip[&#34;greenclip&#34;]
+</span></span><span class="line"><span class="cl">    end
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    subgraph 由版本管理器管理的工具
+</span></span><span class="line"><span class="cl">        Fex[&#34;Fex (cargo 软件包搜索工具)&#34;]
+</span></span><span class="line"><span class="cl">        OhMyPi[&#34;oh-my-pi&#34;]
+</span></span><span class="line"><span class="cl">        I3status[&#34;i3status-rs&#34;]
+</span></span><span class="line"><span class="cl">        UV[&#34;uv / updog / etc.&#34;]
+</span></span><span class="line"><span class="cl">    end
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    %% 来源关系
+</span></span><span class="line"><span class="cl">    OfficialScript --&gt;|安装| FNM
+</span></span><span class="line"><span class="cl">    OfficialScript --&gt;|安装| Bun
+</span></span><span class="line"><span class="cl">    APT --&gt;|安装| Rustup
+</span></span><span class="line"><span class="cl">    APT --&gt;|安装| Nix
+</span></span><span class="line"><span class="cl">    ThirdPartyDeb --&gt;|引入| Greenclip
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    %% 管理关系
+</span></span><span class="line"><span class="cl">    FNM --&gt;|管理| NodeLTS
+</span></span><span class="line"><span class="cl">    Rustup --&gt;|管理| Rustc
+</span></span><span class="line"><span class="cl">    Rustup --&gt;|管理| Cargo
+</span></span><span class="line"><span class="cl">    Cargo --&gt;|管理| Fex
+</span></span><span class="line"><span class="cl">    Bun --&gt;|管理| OhMyPi
+</span></span><span class="line"><span class="cl">    Nix --&gt;|管理| I3status
+</span></span><span class="line"><span class="cl">    Nix --&gt;|管理| UV
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    %% 标注无法通过 cargo 安装
+</span></span><span class="line"><span class="cl">    I3status -.-&gt;|无法通过 cargo 安装| Cargo
+</span></span><span class="line"><span class="cl">    UV -.-&gt;|apt 源过旧或缺失| APT
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    %% 链接标注
+</span></span><span class="line"><span class="cl">    Greenclip -.-&gt;|来源仓库| Link[&#34;github.com/glyphpoch/greenclip-deb&#34;]
+</span></span></code></pre></div>
+    </div>
 
-    subgraph 版本管理器
-        FNM["fnm"]
-        Rustup["rustup"]
-        Nix["nix (Nix) 2.26.3"]
-    end
-
-    subgraph 工具链与运行时
-        NodeLTS["node-LTS-26"]
-        Rustc["rustc 1.100.1"]
-        Cargo["cargo 1.100.1"]
-        Bun["bun 运行时"]
-        Greenclip["greenclip"]
-    end
-
-    subgraph 由版本管理器管理的工具
-        Fex["Fex (cargo 软件包搜索工具)"]
-        OhMyPi["oh-my-pi"]
-        I3status["i3status-rs"]
-        UV["uv / updog / etc."]
-    end
-
-    %% 来源关系
-    OfficialScript -->|安装| FNM
-    OfficialScript -->|安装| Bun
-    APT -->|安装| Rustup
-    APT -->|安装| Nix
-    ThirdPartyDeb -->|引入| Greenclip
-
-    %% 管理关系
-    FNM -->|管理| NodeLTS
-    Rustup -->|管理| Rustc
-    Rustup -->|管理| Cargo
-    Cargo -->|管理| Fex
-    Bun -->|管理| OhMyPi
-    Nix -->|管理| I3status
-    Nix -->|管理| UV
-
-    %% 标注无法通过 cargo 安装
-    I3status -.->|无法通过 cargo 安装| Cargo
-    UV -.->|apt 源过旧或缺失| APT
-
-    %% 链接标注
-    Greenclip -.->|来源仓库| Link["github.com/glyphpoch/greenclip-deb"]</pre>
-  <pre class="mermaid-dark">graph TD
-    subgraph 安装来源
-        OfficialScript["官方安装脚本"]
-        APT["apt 源"]
-        ThirdPartyDeb["第三方 .deb 包"]
-        NixPkg["nixpkg"]
-    end
-
-    subgraph 版本管理器
-        FNM["fnm"]
-        Rustup["rustup"]
-        Nix["nix (Nix) 2.26.3"]
-    end
-
-    subgraph 工具链与运行时
-        NodeLTS["node-LTS-26"]
-        Rustc["rustc 1.100.1"]
-        Cargo["cargo 1.100.1"]
-        Bun["bun 运行时"]
-        Greenclip["greenclip"]
-    end
-
-    subgraph 由版本管理器管理的工具
-        Fex["Fex (cargo 软件包搜索工具)"]
-        OhMyPi["oh-my-pi"]
-        I3status["i3status-rs"]
-        UV["uv / updog / etc."]
-    end
-
-    %% 来源关系
-    OfficialScript -->|安装| FNM
-    OfficialScript -->|安装| Bun
-    APT -->|安装| Rustup
-    APT -->|安装| Nix
-    ThirdPartyDeb -->|引入| Greenclip
-
-    %% 管理关系
-    FNM -->|管理| NodeLTS
-    Rustup -->|管理| Rustc
-    Rustup -->|管理| Cargo
-    Cargo -->|管理| Fex
-    Bun -->|管理| OhMyPi
-    Nix -->|管理| I3status
-    Nix -->|管理| UV
-
-    %% 标注无法通过 cargo 安装
-    I3status -.->|无法通过 cargo 安装| Cargo
-    UV -.->|apt 源过旧或缺失| APT
-
-    %% 链接标注
-    Greenclip -.->|来源仓库| Link["github.com/glyphpoch/greenclip-deb"]</pre>
-  <pre class="mermaid-neutral">graph TD
-    subgraph 安装来源
-        OfficialScript["官方安装脚本"]
-        APT["apt 源"]
-        ThirdPartyDeb["第三方 .deb 包"]
-        NixPkg["nixpkg"]
-    end
-
-    subgraph 版本管理器
-        FNM["fnm"]
-        Rustup["rustup"]
-        Nix["nix (Nix) 2.26.3"]
-    end
-
-    subgraph 工具链与运行时
-        NodeLTS["node-LTS-26"]
-        Rustc["rustc 1.100.1"]
-        Cargo["cargo 1.100.1"]
-        Bun["bun 运行时"]
-        Greenclip["greenclip"]
-    end
-
-    subgraph 由版本管理器管理的工具
-        Fex["Fex (cargo 软件包搜索工具)"]
-        OhMyPi["oh-my-pi"]
-        I3status["i3status-rs"]
-        UV["uv / updog / etc."]
-    end
-
-    %% 来源关系
-    OfficialScript -->|安装| FNM
-    OfficialScript -->|安装| Bun
-    APT -->|安装| Rustup
-    APT -->|安装| Nix
-    ThirdPartyDeb -->|引入| Greenclip
-
-    %% 管理关系
-    FNM -->|管理| NodeLTS
-    Rustup -->|管理| Rustc
-    Rustup -->|管理| Cargo
-    Cargo -->|管理| Fex
-    Bun -->|管理| OhMyPi
-    Nix -->|管理| I3status
-    Nix -->|管理| UV
-
-    %% 标注无法通过 cargo 安装
-    I3status -.->|无法通过 cargo 安装| Cargo
-    UV -.->|apt 源过旧或缺失| APT
-
-    %% 链接标注
-    Greenclip -.->|来源仓库| Link["github.com/glyphpoch/greenclip-deb"]</pre><div class="diagram-copy-btn" aria-label="Copy Mermaid code" role="button"><i class="fa-regular fa-clone fa-width-auto" aria-hidden="true"></i></div>
-<template><pre>graph TD
-    subgraph 安装来源
-        OfficialScript["官方安装脚本"]
-        APT["apt 源"]
-        ThirdPartyDeb["第三方 .deb 包"]
-        NixPkg["nixpkg"]
-    end
-
-    subgraph 版本管理器
-        FNM["fnm"]
-        Rustup["rustup"]
-        Nix["nix (Nix) 2.26.3"]
-    end
-
-    subgraph 工具链与运行时
-        NodeLTS["node-LTS-26"]
-        Rustc["rustc 1.100.1"]
-        Cargo["cargo 1.100.1"]
-        Bun["bun 运行时"]
-        Greenclip["greenclip"]
-    end
-
-    subgraph 由版本管理器管理的工具
-        Fex["Fex (cargo 软件包搜索工具)"]
-        OhMyPi["oh-my-pi"]
-        I3status["i3status-rs"]
-        UV["uv / updog / etc."]
-    end
-
-    %% 来源关系
-    OfficialScript -->|安装| FNM
-    OfficialScript -->|安装| Bun
-    APT -->|安装| Rustup
-    APT -->|安装| Nix
-    ThirdPartyDeb -->|引入| Greenclip
-
-    %% 管理关系
-    FNM -->|管理| NodeLTS
-    Rustup -->|管理| Rustc
-    Rustup -->|管理| Cargo
-    Cargo -->|管理| Fex
-    Bun -->|管理| OhMyPi
-    Nix -->|管理| I3status
-    Nix -->|管理| UV
-
-    %% 标注无法通过 cargo 安装
-    I3status -.->|无法通过 cargo 安装| Cargo
-    UV -.->|apt 源过旧或缺失| APT
-
-    %% 链接标注
-    Greenclip -.->|来源仓库| Link["github.com/glyphpoch/greenclip-deb"]</pre></template>
-</div></div><div class="post-footer" id="post-footer">
-  <div class="post-info">
-    <div class="post-info-line">
-      <div class="post-info-mod"><span title="更新于 2026-12-08 14:41:09">更新于 2026-12-08&nbsp;</span>
-      </div><div class="post-info-license">
-            <span><a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></span>
-          </div></div><div class="post-info-line">
-        <div class="post-info-md"></div>
-        <div class="post-info-share">
-          <span><a href="javascript:void(0);" title="分享到 X" data-sharer="twitter" data-url="https://pakiknowledge.pages.dev/posts/debian-setup-2/" data-title="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2" data-hashtags="开发"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://pakiknowledge.pages.dev/posts/debian-setup-2/" data-hashtag="开发"><i class="fa-brands fa-facebook-square" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://pakiknowledge.pages.dev/posts/debian-setup-2/" data-title="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2"><i class="fa-brands fa-hacker-news" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://pakiknowledge.pages.dev/posts/debian-setup-2/" data-title="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@9.19.0/icons/line.svg" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://pakiknowledge.pages.dev/posts/debian-setup-2/" data-title="Debian13 Stable &#39;Trixie&#39;:相爱相杀 PT.2" data-image="/img1/debian-4-fastfetch.png" data-ralateuid="5513975973"><i class="fa-brands fa-weibo" aria-hidden="true"></i></a>
-  </span>
-        </div>
-      </div></div>
-
-  <div class="post-info-more">
-    <section class="post-tags"><i class="fa-solid fa-tags me-1" aria-hidden="true"></i><a href="/tags/%E5%BC%80%E5%8F%91/" class="post-tag" title="标签 - 开发">开发</a></section>
-    <section><span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
-    </section>
-  </div><div class="post-nav"><a href="/posts/2026-09-09-workflow/" class="post-nav-item" rel="prev" title="2026年九月 个人工作流总结"><i class="fa-solid fa-angle-left" aria-hidden="true"></i>2026年九月 个人工作流总结</a><a href="/posts/dontbrakemyrep0/" class="post-nav-item" rel="next" title="临界点">临界点<i class="fa-solid fa-angle-right" aria-hidden="true"></i></a></div>
-</div>
-</article>
-
-  <aside class="toc" id="toc-auto" aria-label="目录"><h2 class="toc-title">目录&nbsp;<i class="toc-icon fa-solid fa-angle-down" aria-hidden="true"></i></h2>
-      <div class="toc-content" id="toc-content-auto"></div></aside><dialog id="toc-dialog" aria-labelledby="toc-dialog-title" role="dialog">
-      <div class="toc">
-        <h2 class="toc-title">目录</h2>
-        <div class="toc-content" id="toc-content-drawer"><nav >
+    <footer class="article-foot">
+      <p class="article-end micro">// END OF TRANSMISSION　—　2026.12.08</p>
+      <nav class="post-nav" aria-label="相邻文章">
+        <a class="post-nav-item" href="/posts/2026-09-09-workflow/">
+          <span class="micro">← 上一篇　PREV</span>
+          <span class="post-nav-title">2026年九月 个人工作流总结</span>
+        </a>
+        <a class="post-nav-item post-nav-next" href="/posts/dontbrakemyrep0/">
+          <span class="micro">下一篇　NEXT →</span>
+          <span class="post-nav-title">临界点</span>
+        </a>
+      </nav>
+    </footer>
+  </article>
+  <aside class="toc-aside" aria-label="文章目录">
+    <div class="toc-sticky">
+      <p class="micro toc-label">// 目录　ON THIS PAGE</p>
+      <nav class="toc"><nav id="TableOfContents">
   <ul>
     <li>
       <ul>
@@ -622,14 +350,23 @@ apt默认不会拉<code>krita-l10n</code> 这个包 需要手动装完这个才�
       </ul>
     </li>
   </ul>
-</nav></div>
-      </div>
-    </dialog></main><footer class="footer">
-    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.173.1"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.5"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
-        </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
-            <span itemprop="copyrightYear">2020 - 2026</span><span class="license footer-divider"><a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></span></div></div>
-  </footer></div><div class="widgets"><div class="fixed-buttons"><div class="fixed-button back-to-top animate__faster d-none" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></div><div id="toc-drawer-button" class="fixed-button toc-drawer-button d-none" role="button" aria-label="目录"><i class="fa-solid fa-bars" aria-hidden="true"></i></div></div><div id="mask"></div><noscript>
-    <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
-  </noscript>
-</div><script src="https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.20.0/dist/algoliasearch-lite.umd.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/sharer.js@0.5.1/sharer.min.js" async defer></script><script src="https://cdn.jsdelivr.net/npm/cell-tooltip@0.3.0/dist/cell-tooltip.umd.js" defer></script><script src="/js/config/37f1d7adc8cae7c13845998264683c5e.js" defer></script><script src="/js/lib/mermaid.min.js" type="module"></script><script src="/js/theme.min.js" defer></script></body>
+</nav></nav>
+    </div>
+  </aside>
+</div>
+</main><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <span class="micro">// EOF　帕琪的小屋</span>
+      <span class="footer-copy">© 2020–2026 帕琪77</span>
+    </div>
+    <div class="footer-meta micro"><span>CC BY-NC 4.0</span>
+      <span>HUGO 0.173.1</span>
+    </div>
+  </div>
+</footer>
+</div>
+  </div>
+  <script src="/js/main.min.b4840eb621501eeecd84799b6ffd5c76d6a186ac86cdfeb8444bb4835df3f583.js" integrity="sha256-tIQOtiFQHu7NhHmbb/1cdtahhqyGzf64REu0g13z9YM=" defer></script>
+</body>
 </html>

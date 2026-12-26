@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Tags · 帕琪的小屋</title>
+    <link>https://pakiknowledge.pages.dev/tags/</link>
+    <description>不为所动 做更专业的自己</description>
+    <generator>Hugo 0.173.1 &amp; A1C-Dashboard</generator>
+    <language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 14:51:21 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>开发</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/</link>
+      <pubDate>Sat, 19 Dec 2026 14:51:21 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>工作流</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</link>
+      <pubDate>Wed, 09 Sep 2026 20:20:35 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E5%B7%A5%E4%BD%9C%E6%B5%81/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>随笔</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94/</link>
+      <pubDate>Tue, 08 Sep 2026 11:22:01 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Linux</title>
+      <link>https://pakiknowledge.pages.dev/tags/linux/</link>
+      <pubDate>Thu, 21 May 2026 13:07:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/linux/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>学术</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E5%AD%A6%E6%9C%AF/</link>
+      <pubDate>Thu, 19 Mar 2026 20:45:09 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E5%AD%A6%E6%9C%AF/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>音游</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E9%9F%B3%E6%B8%B8/</link>
+      <pubDate>Mon, 08 Sep 2025 22:56:05 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E9%9F%B3%E6%B8%B8/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>随笔 </title>
+      <link>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94-/</link>
+      <pubDate>Sun, 10 Nov 2024 16:09:59 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94-/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>EDM</title>
+      <link>https://pakiknowledge.pages.dev/tags/edm/</link>
+      <pubDate>Fri, 13 Sep 2024 21:25:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/edm/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>2024</title>
+      <link>https://pakiknowledge.pages.dev/tags/2024/</link>
+      <pubDate>Fri, 13 Sep 2024 21:25:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/2024/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>轻小说</title>
+      <link>https://pakiknowledge.pages.dev/tags/%E8%BD%BB%E5%B0%8F%E8%AF%B4/</link>
+      <pubDate>Fri, 21 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/%E8%BD%BB%E5%B0%8F%E8%AF%B4/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>

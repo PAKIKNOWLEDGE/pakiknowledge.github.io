@@ -1,130 +1,88 @@
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-    <meta name="robots" content="noodp" />
-    <title> - 帕琪的小屋</title><meta name="author" content="">
-<meta name="description" content="Go 语言学习笔记Envoy 学习笔记">
-	<meta itemprop="name" content="帕琪的小屋">
-	<meta itemprop="description" content="Go 语言学习笔记Envoy 学习笔记">
-	<meta itemprop="wordCount" content="12">
-	<meta itemprop="image" content="https://pakiknowledge.pages.dev/logo.png"><meta property="og:url" content="https://pakiknowledge.pages.dev/notes/">
-	<meta property="og:site_name" content="帕琪的小屋">
-	<meta property="og:title" content="帕琪的小屋">
-	<meta property="og:description" content="Go 语言学习笔记Envoy 学习笔记">
-	<meta property="og:locale" content="zh_CN">
-	<meta property="og:type" content="article">
-		<meta property="og:image" content="https://pakiknowledge.pages.dev/logo.png">
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141414"><title>帕琪的小屋</title><meta name="description" content="Go 语言学习笔记 # Envoy 学习笔记 #">
+<link rel="canonical" href="https://pakiknowledge.pages.dev/notes/">
+<link rel="alternate" type="application/rss+xml" href="https://pakiknowledge.pages.dev/index.xml" title="帕琪的小屋 RSS">
+<meta property="og:site_name" content="帕琪的小屋">
+<meta property="og:title" content="">
+<meta property="og:description" content="Go 语言学习笔记 # Envoy 学习笔记 #">
+<meta property="og:url" content="https://pakiknowledge.pages.dev/notes/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://pakiknowledge.pages.dev/img/avatar.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.74421c0f6ac439464c2f240b0ec7ae0002fbd17498812f61493c7ceac13929e5.css" integrity="sha256-dEIcD2rEOUZMLyQLDseuAAL70XSYgS9hSTx86sE5KeU=">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="shell"><aside class="rail" aria-label="侧边导航">
+  <a class="brand" href="/" aria-label="帕琪的小屋 首页">
+    <img class="brand-logo" src="/favicon.ico" alt="" width="37" height="37">
+    <span class="brand-text">
+      <strong class="brand-name">帕琪的小屋</strong>
+    </span>
+  </a>
 
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:image" content="https://pakiknowledge.pages.dev/logo.png">
-	<meta name="twitter:title" content="帕琪的小屋">
-	<meta name="twitter:description" content="Go 语言学习笔记Envoy 学习笔记">
-<meta name="application-name" content="帕琪的小屋">
-<meta name="apple-mobile-web-app-title" content="帕琪的小屋"><meta name="theme-color" data-light="#ffffff" data-dark="#ffffff" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="https://pakiknowledge.pages.dev/notes/" title=" - 帕琪的小屋" /><link rel="prev" type="text/html" href="https://pakiknowledge.pages.dev/search/placeholder/" title="" /><link rel="next" type="text/html" href="https://pakiknowledge.pages.dev/about/" title="" /><link rel="alternate" type="text/plain" href="https://pakiknowledge.pages.dev/notes/index.md" title=" - 帕琪的小屋"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"></noscript><link rel="preload" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css"></noscript><script type="application/ld+json">
-  {
-    "@context": "http://schema.org",
-    "@type": "BlogPosting",
-    "headline": "",
-    "inLanguage": "zh-CN",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https:\/\/pakiknowledge.pages.dev\/notes\/"
-    },"image": ["https:\/\/pakiknowledge.pages.dev\/images\/Apple-Devices-Preview.png"],"genre": "page","wordcount":  12 ,
-    "url": "https:\/\/pakiknowledge.pages.dev\/notes\/","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
-      "@type": "Organization",
-      "name": "pakiknowledge","logo": "https:\/\/pakiknowledge.pages.dev\/images\/avatar.png"},"author": {
-        "@type": "Person",
-        "name": "作者"
-      },"description": ""
-  }
-  </script><script src="/js/head/color-scheme.min.js"></script></head>
-  <body data-instant-intensity="viewport" data-header-desktop="fixed" data-header-mobile="auto"><div class="wrapper" data-page-style="normal"><header class="desktop animate__faster" id="header-desktop">
-  <div class="header-wrapper">
-    <div class="header-title">
-      <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-    <nav>
-      <ul class="menu"><li class="menu-item">
-              <a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item">
-              <a class="menu-link" href="/tags/">标签</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/">分类</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item">
-              <a class="menu-link" href="/about/">关于</a></li><li class="menu-item">
-              <a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item">
-              <a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item delimiter"></li><li class="menu-item search" id="search-desktop">
-            <input type="text" placeholder="搜索文章标题或内容……" id="search-input-desktop">
-            <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="搜索">
-              <i class="fa-solid fa-search" aria-hidden="true"></i>
-            </a>
-            <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="清空">
-              <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-            </a>
-            <span class="search-button search-loading" id="search-loading-desktop">
-              <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-            </span>
-          </li><li class="menu-item theme-switch" role="button" aria-label="切换主题" title="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></li><li class="menu-item language-switch">
-            <span role="button" aria-label="选择语言" title="选择语言"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
-            <ul class="sub-menu"><li class="menu-item">没有更多翻译</li></ul>
-          </li></ul>
-    </nav>
+  <nav class="rail-nav" aria-label="主导航"><a class="rail-link" href="/">
+        <span class="rail-num" aria-hidden="true">01</span>
+        <span class="rail-label">首页</span>
+        <span class="rail-en" aria-hidden="true">HOME</span>
+      </a><a class="rail-link" href="/posts/">
+        <span class="rail-num" aria-hidden="true">02</span>
+        <span class="rail-label">文章</span>
+        <span class="rail-en" aria-hidden="true">POSTS</span>
+      </a><a class="rail-link" href="/tags/">
+        <span class="rail-num" aria-hidden="true">03</span>
+        <span class="rail-label">标签</span>
+        <span class="rail-en" aria-hidden="true">TAGS</span>
+      </a><a class="rail-link" href="/archive/">
+        <span class="rail-num" aria-hidden="true">04</span>
+        <span class="rail-label">归档</span>
+        <span class="rail-en" aria-hidden="true">ARCHIVE</span>
+      </a><a class="rail-link" href="/friends/">
+        <span class="rail-num" aria-hidden="true">05</span>
+        <span class="rail-label">友链</span>
+        <span class="rail-en" aria-hidden="true">FRIENDS</span>
+      </a><a class="rail-link" href="/search/">
+        <span class="rail-num" aria-hidden="true">06</span>
+        <span class="rail-label">搜索</span>
+        <span class="rail-en" aria-hidden="true">SEARCH</span>
+      </a></nav>
+</aside>
+<div class="stage"><header class="topbar">
+  <div class="topbar-row">
+    <a class="topbar-brand" href="/">
+      <img class="brand-logo" src="/favicon.ico" alt="" width="30" height="30">
+      <span class="topbar-title">帕琪的小屋</span>
+    </a><a class="topbar-rss micro" href="/index.xml">RSS ↗</a>
   </div>
-</header><header class="mobile animate__faster" id="header-mobile">
-  <div class="header-container">
-    <div class="header-wrapper">
-      <div class="header-title">
-        <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-      <div class="theme-switch" role="button" aria-label="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></div>
-      <div class="menu-toggle" id="menu-toggle-mobile" role="button" aria-labelledby="menu-mobile">
-        <span></span><span></span><span></span>
-      </div>
+  <nav class="topbar-nav" aria-label="主导航"><a class="topbar-link" href="/">首页</a><a class="topbar-link" href="/posts/">文章</a><a class="topbar-link" href="/tags/">标签</a><a class="topbar-link" href="/archive/">归档</a><a class="topbar-link" href="/friends/">友链</a><a class="topbar-link" href="/search/">搜索</a></nav>
+</header>
+<main id="main" class="main"><div class="page-single">
+  <div class="prose">
+    <h2 id="go-语言学习笔记"><a href="https://zhaohuabing.com/learning-golang" class="link-ext" target="_blank" rel="noopener noreferrer">Go 语言学习笔记</a>
+<a class="heading-anchor" href="#go-%e8%af%ad%e8%a8%80%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<h2 id="envoy-学习笔记"><a href="https://zhaohuabing.com/learning-envoy" class="link-ext" target="_blank" rel="noopener noreferrer">Envoy 学习笔记</a>
+<a class="heading-anchor" href="#envoy-%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+
+  </div>
+</div>
+</main><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <span class="micro">// EOF　帕琪的小屋</span>
+      <span class="footer-copy">© 2020–2026 帕琪77</span>
     </div>
-    <nav>
-      <ul class="menu" id="menu-mobile"><li class="search-wrapper">
-            <div class="search mobile" id="search-mobile">
-              <input type="text" placeholder="搜索文章标题或内容……" id="search-input-mobile">
-              <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="搜索">
-                <i class="fa-solid fa-search" aria-hidden="true"></i>
-              </a>
-              <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="清空">
-                <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-              </a>
-              <span class="search-button search-loading" id="search-loading-mobile">
-                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-              </span>
-            </div>
-            <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
-              取消
-            </a>
-          </li><li class="menu-item"><a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item"><a class="menu-link" href="/tags/">标签</a></li><li class="menu-item"><a class="menu-link" href="/categories/">分类</a></li><li class="menu-item"><a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item"><a class="menu-link" href="/about/">关于</a></li><li class="menu-item"><a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item"><a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item menu-system"><span class="menu-system-item language-switch">
-              <span role="button" aria-label="选择语言" title="选择语言">简体中文<i class="dropdown-icon fa-solid fa-chevron-down" aria-hidden="true"></i></span>
-              <select id="language-select" class="language-select" onchange="location = this.value;"><option disabled>没有更多翻译</option></select>
-            </span></li>
-      </ul>
-    </nav>
+    <div class="footer-meta micro"><span>CC BY-NC 4.0</span>
+      <span>HUGO 0.173.1</span>
+    </div>
   </div>
-</header><div class="search-dropdown desktop">
-    <div id="search-dropdown-desktop"></div>
+</footer>
+</div>
   </div>
-  <div class="search-dropdown mobile">
-    <div id="search-dropdown-mobile"></div>
-  </div><main class="fi-container"><article class="page single special">
-    <div class="header"><h1 class="single-title animate__animated animate__pulse animate__faster"></h1></div><div class="content" id="content"><h2 class="heading-element" id="go-语言学习笔记"><span><a href="https://zhaohuabing.com/learning-golang" target="_blank" rel="external nofollow noopener noreferrer">Go 语言学习笔记</a></span>
-  <a href="#go-%e8%af%ad%e8%a8%80%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2><h2 class="heading-element" id="envoy-学习笔记"><span><a href="https://zhaohuabing.com/learning-envoy" target="_blank" rel="external nofollow noopener noreferrer">Envoy 学习笔记</a></span>
-  <a href="#envoy-%e5%ad%a6%e4%b9%a0%e7%ac%94%e8%ae%b0" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2></div></article></main><footer class="footer">
-    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.173.1"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.5"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
-        </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
-            <span itemprop="copyrightYear">2020 - 2026</span><span class="license footer-divider"><a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></span></div></div>
-  </footer></div><div class="widgets"><div class="fixed-buttons"><div class="fixed-button back-to-top animate__faster d-none" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></div></div><div id="mask"></div><noscript>
-    <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
-  </noscript>
-</div><script src="https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.20.0/dist/algoliasearch-lite.umd.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/cell-tooltip@0.3.0/dist/cell-tooltip.umd.js" defer></script><script src="/js/config/1ede8046f9c3a02d422dea7bbf324e64.js" defer></script><script src="/js/theme.min.js" defer></script></body>
+  <script src="/js/main.min.b4840eb621501eeecd84799b6ffd5c76d6a186ac86cdfeb8444bb4835df3f583.js" integrity="sha256-tIQOtiFQHu7NhHmbb/1cdtahhqyGzf64REu0g13z9YM=" defer></script>
+</body>
 </html>

@@ -1,135 +1,90 @@
 <!DOCTYPE html>
-<html itemscope itemtype="http://schema.org/WebPage" lang="zh-CN">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=2">
-    <meta name="robots" content="noodp" />
-    <title>搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验 - 帕琪的小屋</title><meta name="author" content="8777">
-<meta name="description" content="有点意思。"><meta name="keywords" content='开发'>
-	<meta itemprop="name" content="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验">
-	<meta itemprop="description" content="有点意思。">
-	<meta itemprop="datePublished" content="2026-04-24T17:19:35+08:00">
-	<meta itemprop="dateModified" content="2026-04-24T17:19:35+08:00">
-	<meta itemprop="wordCount" content="3965">
-	<meta itemprop="image" content="https://pakiknowledge.pages.dev/logo.png">
-	<meta itemprop="keywords" content="开发"><meta property="og:url" content="https://pakiknowledge.pages.dev/posts/mangowcconf/">
-	<meta property="og:site_name" content="帕琪的小屋">
-	<meta property="og:title" content="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验">
-	<meta property="og:description" content="有点意思。">
-	<meta property="og:locale" content="zh_CN">
-	<meta property="og:type" content="article">
-		<meta property="article:section" content="posts">
-		<meta property="article:published_time" content="2026-04-24T17:19:35+08:00">
-		<meta property="article:modified_time" content="2026-04-24T17:19:35+08:00">
-		<meta property="article:tag" content="开发">
-		<meta property="og:image" content="https://pakiknowledge.pages.dev/logo.png">
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141414"><title>搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验 · 帕琪的小屋</title><meta name="description" content="有点意思。">
+<link rel="canonical" href="https://pakiknowledge.pages.dev/posts/mangowcconf/">
+<link rel="alternate" type="application/rss+xml" href="https://pakiknowledge.pages.dev/index.xml" title="帕琪的小屋 RSS">
+<meta property="og:site_name" content="帕琪的小屋">
+<meta property="og:title" content="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验">
+<meta property="og:description" content="有点意思。">
+<meta property="og:url" content="https://pakiknowledge.pages.dev/posts/mangowcconf/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pakiknowledge.pages.dev/img1/swappy-20260424_202811.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.74421c0f6ac439464c2f240b0ec7ae0002fbd17498812f61493c7ceac13929e5.css" integrity="sha256-dEIcD2rEOUZMLyQLDseuAAL70XSYgS9hSTx86sE5KeU=">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="shell"><aside class="rail" aria-label="侧边导航">
+  <a class="brand" href="/" aria-label="帕琪的小屋 首页">
+    <img class="brand-logo" src="/favicon.ico" alt="" width="37" height="37">
+    <span class="brand-text">
+      <strong class="brand-name">帕琪的小屋</strong>
+    </span>
+  </a>
 
-	<meta name="twitter:card" content="summary_large_image">
-	<meta name="twitter:image" content="https://pakiknowledge.pages.dev/logo.png">
-	<meta name="twitter:title" content="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验">
-	<meta name="twitter:description" content="有点意思。">
-<meta name="application-name" content="帕琪的小屋">
-<meta name="apple-mobile-web-app-title" content="帕琪的小屋"><meta name="theme-color" data-light="#ffffff" data-dark="#ffffff" content="#ffffff"><meta name="msapplication-TileColor" content="#da532c"><link rel="icon" href="/favicon.ico"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png"><link rel="mask-icon" href="/safari-pinned-tab.svg" color="#5bbad5"><link rel="canonical" type="text/html" href="https://pakiknowledge.pages.dev/posts/mangowcconf/" title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验 - 帕琪的小屋" /><link rel="prev" type="text/html" href="https://pakiknowledge.pages.dev/posts/niri-me/" title="Niri个人日用体验" /><link rel="next" type="text/html" href="https://pakiknowledge.pages.dev/posts/swayconf/" title="Sway配置和环境隔离的设置" /><link rel="alternate" type="text/plain" href="https://pakiknowledge.pages.dev/posts/mangowcconf/index.md" title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验 - 帕琪的小屋"><link rel="stylesheet" href="/css/config.min.css"><link rel="stylesheet" href="/css/style.min.css"><link rel="preload" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.1.0/css/all.min.css"></noscript><link rel="preload" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" as="style" onload="this.removeAttribute('onload');this.rel='stylesheet'">
-    <noscript><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css"></noscript><script type="application/ld+json">
-  {
-    "@context": "http://schema.org",
-    "@type": "BlogPosting",
-    "headline": "搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验",
-    "inLanguage": "zh-CN",
-    "mainEntityOfPage": {
-      "@type": "WebPage",
-      "@id": "https:\/\/pakiknowledge.pages.dev\/posts\/mangowcconf\/"
-    },"image": ["https:\/\/pakiknowledge.pages.dev\/images\/Apple-Devices-Preview.png"],"genre": "posts","keywords": "开发","wordcount":  3965 ,
-    "url": "https:\/\/pakiknowledge.pages.dev\/posts\/mangowcconf\/","datePublished": "2026-04-24T17:19:35+08:00","dateModified": "2026-04-24T17:19:35+08:00","license": "This work is licensed under a Creative Commons Attribution-NonCommercial 4.0 International License.","publisher": {
-      "@type": "Organization",
-      "name": "pakiknowledge","logo": "https:\/\/pakiknowledge.pages.dev\/images\/avatar.png"},"author": {
-        "@type": "Person",
-        "name": "8777"
-      },"description": "有点意思。"
-  }
-  </script><script src="/js/head/color-scheme.min.js"></script></head>
-  <body data-instant-intensity="viewport" data-header-desktop="fixed" data-header-mobile="auto"><div class="wrapper" data-page-style="normal"><header class="desktop animate__faster" id="header-desktop">
-  <div class="header-wrapper">
-    <div class="header-title">
-      <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-    <nav>
-      <ul class="menu"><li class="menu-item">
-              <a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item">
-              <a class="menu-link" href="/tags/">标签</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/">分类</a></li><li class="menu-item">
-              <a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item">
-              <a class="menu-link" href="/about/">关于</a></li><li class="menu-item">
-              <a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item">
-              <a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item delimiter"></li><li class="menu-item search" id="search-desktop">
-            <input type="text" placeholder="搜索文章标题或内容……" id="search-input-desktop">
-            <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-desktop" title="搜索">
-              <i class="fa-solid fa-search" aria-hidden="true"></i>
-            </a>
-            <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-desktop" title="清空">
-              <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-            </a>
-            <span class="search-button search-loading" id="search-loading-desktop">
-              <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-            </span>
-          </li><li class="menu-item theme-switch" role="button" aria-label="切换主题" title="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></li><li class="menu-item language-switch">
-            <span role="button" aria-label="选择语言" title="选择语言"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
-            <ul class="sub-menu"><li class="menu-item">没有更多翻译</li></ul>
-          </li></ul>
-    </nav>
+  <nav class="rail-nav" aria-label="主导航"><a class="rail-link" href="/">
+        <span class="rail-num" aria-hidden="true">01</span>
+        <span class="rail-label">首页</span>
+        <span class="rail-en" aria-hidden="true">HOME</span>
+      </a><a class="rail-link is-active" href="/posts/" aria-current="page">
+        <span class="rail-num" aria-hidden="true">02</span>
+        <span class="rail-label">文章</span>
+        <span class="rail-en" aria-hidden="true">POSTS</span>
+      </a><a class="rail-link" href="/tags/">
+        <span class="rail-num" aria-hidden="true">03</span>
+        <span class="rail-label">标签</span>
+        <span class="rail-en" aria-hidden="true">TAGS</span>
+      </a><a class="rail-link" href="/archive/">
+        <span class="rail-num" aria-hidden="true">04</span>
+        <span class="rail-label">归档</span>
+        <span class="rail-en" aria-hidden="true">ARCHIVE</span>
+      </a><a class="rail-link" href="/friends/">
+        <span class="rail-num" aria-hidden="true">05</span>
+        <span class="rail-label">友链</span>
+        <span class="rail-en" aria-hidden="true">FRIENDS</span>
+      </a><a class="rail-link" href="/search/">
+        <span class="rail-num" aria-hidden="true">06</span>
+        <span class="rail-label">搜索</span>
+        <span class="rail-en" aria-hidden="true">SEARCH</span>
+      </a></nav>
+</aside>
+<div class="stage"><header class="topbar">
+  <div class="topbar-row">
+    <a class="topbar-brand" href="/">
+      <img class="brand-logo" src="/favicon.ico" alt="" width="30" height="30">
+      <span class="topbar-title">帕琪的小屋</span>
+    </a><a class="topbar-rss micro" href="/index.xml">RSS ↗</a>
   </div>
-</header><header class="mobile animate__faster" id="header-mobile">
-  <div class="header-container">
-    <div class="header-wrapper">
-      <div class="header-title">
-        <a href="/" title="帕琪的小屋"><span class="header-title-pre"><i class='far fa-kiss-wink-heart fa-fw' aria-hidden='true'></i></span><span class="header-title-text">帕琪的小屋</span></a><span class="header-subtitle"></span></div>
-      <div class="theme-switch" role="button" aria-label="切换主题"><i class="fa-solid fa-adjust" aria-hidden="true"></i></div>
-      <div class="menu-toggle" id="menu-toggle-mobile" role="button" aria-labelledby="menu-mobile">
-        <span></span><span></span><span></span>
+  <nav class="topbar-nav" aria-label="主导航"><a class="topbar-link" href="/">首页</a><a class="topbar-link is-active" href="/posts/" aria-current="page">文章</a><a class="topbar-link" href="/tags/">标签</a><a class="topbar-link" href="/archive/">归档</a><a class="topbar-link" href="/friends/">友链</a><a class="topbar-link" href="/search/">搜索</a></nav>
+</header>
+<main id="main" class="main"><div class="single-grid has-toc">
+  <article class="article">
+    <header class="article-head">
+      <p class="breadcrumb micro">
+        <a href="/posts/">// 文章</a><span class="sep" aria-hidden="true">/</span><span>2026</span>
+      </p>
+      <div class="article-meta">
+        <time class="font-tech" datetime="2026-04-24">2026.04.24</time><span class="meta-sep" aria-hidden="true">/</span>
+<ul class="tag-list" aria-label="标签"><li><a class="tag" href="/tags/%E5%BC%80%E5%8F%91/">#开发</a></li>
+</ul>
+
       </div>
-    </div>
-    <nav>
-      <ul class="menu" id="menu-mobile"><li class="search-wrapper">
-            <div class="search mobile" id="search-mobile">
-              <input type="text" placeholder="搜索文章标题或内容……" id="search-input-mobile">
-              <a href="javascript:void(0);" class="search-button search-toggle" id="search-toggle-mobile" title="搜索">
-                <i class="fa-solid fa-search" aria-hidden="true"></i>
-              </a>
-              <a href="javascript:void(0);" class="search-button search-clear" id="search-clear-mobile" title="清空">
-                <i class="fa-solid fa-times-circle" aria-hidden="true"></i>
-              </a>
-              <span class="search-button search-loading" id="search-loading-mobile">
-                <i class="fa-solid fa-spinner fa-spin" aria-hidden="true"></i>
-              </span>
-            </div>
-            <a href="javascript:void(0);" class="search-cancel" id="search-cancel-mobile">
-              取消
-            </a>
-          </li><li class="menu-item"><a class="menu-link" href="/posts/">所有文章</a></li><li class="menu-item"><a class="menu-link" href="/tags/">标签</a></li><li class="menu-item"><a class="menu-link" href="/categories/">分类</a></li><li class="menu-item"><a class="menu-link" href="/categories/documentation/">文档</a></li><li class="menu-item"><a class="menu-link" href="/about/">关于</a></li><li class="menu-item"><a class="menu-link" href="https://github.com/dillonzq/LoveIt" title="GitHub" rel="noopener noreferrer" target="_blank"><i class='fab fa-github fa-fw' aria-hidden='true'></i> </a></li><li class="menu-item"><a class="menu-link" href="/friends/" title="我的小伙伴们">友链</a></li><li class="menu-item menu-system"><span class="menu-system-item language-switch">
-              <span role="button" aria-label="选择语言" title="选择语言">简体中文<i class="dropdown-icon fa-solid fa-chevron-down" aria-hidden="true"></i></span>
-              <select id="language-select" class="language-select" onchange="location = this.value;"><option disabled>没有更多翻译</option></select>
-            </span></li>
-      </ul>
-    </nav>
-  </div>
-</header><div class="search-dropdown desktop">
-    <div id="search-dropdown-desktop"></div>
-  </div>
-  <div class="search-dropdown mobile">
-    <div id="search-dropdown-mobile"></div>
-  </div><main class="fi-container"><aside class="aside-collection animate__animated animate__fadeIn animate__faster" aria-label="合集"></aside>
-
-  <article class="page single">
-    <div class="header"><h1 class="single-title animate__animated animate__flipInX"><span>搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验</span>
-      </h1></div><div class="post-meta">
-      <div class="post-meta-line"><span class="post-author"><span class="author"><i class="fa-solid fa-user-circle" aria-hidden="true"></i>
-      8777</span></span></div><div class="post-meta-line"><span title="发布于 2026-04-24 17:19:35"><i class="fa-solid fa-calendar-days me-1" aria-hidden="true"></i><time datetime="2026-04-24">2026-04-24</time></span>&nbsp;<span title="3965 字"><i class="fa-solid fa-pencil-alt me-1" aria-hidden="true"></i>约 4000 字</span>&nbsp;<span><i class="fa-regular fa-clock me-1" aria-hidden="true"></i>预计阅读 8 分钟</span>&nbsp;</div>
-    </div><div class="featured-image"><img loading="eager" src='/img1/swappy-20260424_202811.png' sizes="(max-width: 680px) 100vw, (max-width: 960px) 80vw, (max-width: 1440px) 56vw, 800px" alt="/img1/swappy-20260424_202811.png"></div><div class="details toc" id="toc-static" data-kept="true">
-        <div class="details-summary toc-title">
-          <span>目录</span>
-          <span><i class="details-icon fa-solid fa-angle-right" aria-hidden="true"></i></span>
-        </div>
-        <div class="details-content toc-content" id="toc-content-static"><nav id="TableOfContents">
+      <h1 class="article-title">搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验</h1>
+      <div class="article-byline"><img class="byline-avatar" src="/img/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+        <span class="byline-label micro">AUTHOR</span>
+        <span class="byline-name">8777</span>
+      </div><p class="article-lead">有点意思。</p>
+    </header>
+    <figure class="article-cover">
+      <img src="/img1/swappy-20260424_202811.png" alt="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验" loading="eager" decoding="async">
+    </figure>
+    <details class="toc-mobile">
+      <summary class="micro">// 目录　ON THIS PAGE</summary>
+      <nav class="toc" aria-label="文章目录"><nav id="TableOfContents">
   <ul>
     <li><a href="#0前言">0.前言</a></li>
     <li><a href="#1配置">1.配置</a>
@@ -156,21 +111,15 @@
     </li>
     <li><a href="#3配置后的空载内存之后的改进">3.配置后的空载内存/之后的改进</a></li>
   </ul>
-</nav></div>
-      </div><div class="content" id="content"><h2 class="heading-element" id="0前言"><span>0.前言</span>
-  <a href="#0%e5%89%8d%e8%a8%80" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2><p>在配置好niri+DMS的方案之后，我原本以为几乎已经毕业，但是有人竟然挑刺，声称空载内存太高，于是我蠢人灵机一动找来同样是跑在wayland上的mangowc，因为这个合成器似乎占用更少。在网络上对于mango的评价和抨击主要在于社区资料太少，其他的倒没有什么评价。我查了一下资料确实少，可能也比较难找，不过作者给出了还算详尽的文档。不想看咋办？让ai帮你看得了。于是我先准备了gemini在旁边陪嫁，然后突然蠢人灵机一动套用了mangowc作者自己在github上发的一个配置，结果发现臭不可闻，不知道这个作者什么审美，给屏幕装一个莫名其妙的屎黄色蓝光滤镜，图标和字体更是不知道哪来的狗屎审美，我当即觉得mangowc难堪大用，一通<code>pacman -R</code>把他们都枪毙了。但是上了一天课之后，我突然反思，我觉得可能是dms那种高度集成化配置的轮椅坐多了害我没法走路了，那个作者配置的用的自己舒心完全是因为配置文件是他从头到尾手搓的，如果我想要一份舒心的配置，我显然需要也从头为自己去定制一套配置，感受强大的声明式配置，顺便练习使用neovim+lazyvim（其实中途好多次叛逃去kate），<del>然后放到网上引得别人来用然后重走我的老路</del>。</p>
-<h2 class="heading-element" id="1配置"><span>1.配置</span>
-  <a href="#1%e9%85%8d%e7%bd%ae" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2><h3 class="heading-element" id="10-准备环境从默认配置开始"><span>1.0 准备环境/从默认配置开始</span>
-  <a href="#10-%e5%87%86%e5%a4%87%e7%8e%af%e5%a2%83%e4%bb%8e%e9%bb%98%e8%ae%a4%e9%85%8d%e7%bd%ae%e5%bc%80%e5%a7%8b" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>首先保准依赖：</p>
+</nav></nav>
+    </details>
+
+    <div class="prose">
+      <h2 id="0前言">0.前言<a class="heading-anchor" href="#0%e5%89%8d%e8%a8%80" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<p>在配置好niri+DMS的方案之后，我原本以为几乎已经毕业，但是有人竟然挑刺，声称空载内存太高，于是我蠢人灵机一动找来同样是跑在wayland上的mangowc，因为这个合成器似乎占用更少。在网络上对于mango的评价和抨击主要在于社区资料太少，其他的倒没有什么评价。我查了一下资料确实少，可能也比较难找，不过作者给出了还算详尽的文档。不想看咋办？让ai帮你看得了。于是我先准备了gemini在旁边陪嫁，然后突然蠢人灵机一动套用了mangowc作者自己在github上发的一个配置，结果发现臭不可闻，不知道这个作者什么审美，给屏幕装一个莫名其妙的屎黄色蓝光滤镜，图标和字体更是不知道哪来的狗屎审美，我当即觉得mangowc难堪大用，一通<code>pacman -R</code>把他们都枪毙了。但是上了一天课之后，我突然反思，我觉得可能是dms那种高度集成化配置的轮椅坐多了害我没法走路了，那个作者配置的用的自己舒心完全是因为配置文件是他从头到尾手搓的，如果我想要一份舒心的配置，我显然需要也从头为自己去定制一套配置，感受强大的声明式配置，顺便练习使用neovim+lazyvim（其实中途好多次叛逃去kate），<del>然后放到网上引得别人来用然后重走我的老路</del>。</p>
+<h2 id="1配置">1.配置<a class="heading-anchor" href="#1%e9%85%8d%e7%bd%ae" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<h3 id="10-准备环境从默认配置开始">1.0 准备环境/从默认配置开始<a class="heading-anchor" href="#10-%e5%87%86%e5%a4%87%e7%8e%af%e5%a2%83%e4%bb%8e%e9%bb%98%e8%ae%a4%e9%85%8d%e7%bd%ae%e5%bc%80%e5%a7%8b" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>首先保准依赖：</p>
 <p><code>sudo pacman -S --needed base-devel git libinput mesa wlroots libxkbcommon pixman hyprlang</code></p>
 <p>之后再次动用aur神力：</p>
 <p><code>yay -S mangowm-git</code></p>
@@ -180,63 +129,16 @@
 <p>mangowm looks for configuration files in <code>~/.config/mango/</code>.</p>
 <ul>
 <li>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">mkdir -p ~/.config/mango</span></span></code></pre></td></tr></table></div>
-</div>
-</div></li>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">mkdir -p ~/.config/mango
+</span></span></code></pre></div></li>
 <li><strong>Copy Default Config</strong>
 A default configuration file is provided at <code>/etc/mango/config.conf</code>. Copy it to your local directory to start customizing.</li>
 </ul>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-fallback"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">cp /etc/mango/config.conf ~/.config/mango/config.conf</span></span></code></pre></td></tr></table></div>
-</div>
-</div><p>这样我们就有了一份默认的配置文件。现在来对这份文件开刀，一步步改成适合自己的。下面我把改动的地方列出来，其他的按默认就行了。</p>
-<h3 class="heading-element" id="11-屏幕动效t430适配"><span>1.1 屏幕、动效、T430适配</span>
-  <a href="#11-%e5%b1%8f%e5%b9%95%e5%8a%a8%e6%95%88t430%e9%80%82%e9%85%8d" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>旧的硬件不能调得太激进，更何况T430是来自2012的老兵。</p>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span><span class="lnt">17
-</span><span class="lnt">18
-</span><span class="lnt">19
-</span><span class="lnt">20
-</span><span class="lnt">21
-</span><span class="lnt">22
-</span><span class="lnt">23
-</span><span class="lnt">24
-</span><span class="lnt">25
-</span><span class="lnt">26
-</span><span class="lnt">27
-</span><span class="lnt">28
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># 帕琪77</span>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">cp /etc/mango/config.conf ~/.config/mango/config.conf
+</span></span></code></pre></div><p>这样我们就有了一份默认的配置文件。现在来对这份文件开刀，一步步改成适合自己的。下面我把改动的地方列出来，其他的按默认就行了。</p>
+<h3 id="11-屏幕动效t430适配">1.1 屏幕、动效、T430适配<a class="heading-anchor" href="#11-%e5%b1%8f%e5%b9%95%e5%8a%a8%e6%95%88t430%e9%80%82%e9%85%8d" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>旧的硬件不能调得太激进，更何况T430是来自2012的老兵。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># 帕琪77</span>
 </span></span><span class="line"><span class="cl"><span class="c"># monitor=名字,分辨率,坐标,缩放 自己改</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 执行 wlr-randr 获取名字，通常是 LVDS-1</span>
 </span></span><span class="line"><span class="cl"><span class="nx">monitor</span><span class="p">=</span><span class="nx">LVDS-1</span><span class="p">,</span><span class="mi">1600</span><span class="nx">x900</span><span class="err">@</span><span class="mi">60</span><span class="p">,</span><span class="mh">0x0</span><span class="p">,</span><span class="mi">1</span>
@@ -263,29 +165,9 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl"><span class="nx">border_radius</span><span class="p">=</span><span class="mi">6</span>
 </span></span><span class="line"><span class="cl"><span class="nx">no_radius_when_single</span><span class="p">=</span><span class="mi">0</span>
 </span></span><span class="line"><span class="cl"><span class="nx">focused_opacity</span><span class="p">=</span><span class="mf">1.0</span>
-</span></span><span class="line"><span class="cl"><span class="nx">unfocused_opacity</span><span class="p">=</span><span class="mf">1.0</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><h3 class="heading-element" id="12-触控板"><span>1.2 触控板</span>
-  <a href="#12-%e8%a7%a6%e6%8e%a7%e6%9d%bf" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Trackpad</span>
+</span></span><span class="line"><span class="cl"><span class="nx">unfocused_opacity</span><span class="p">=</span><span class="mf">1.0</span>
+</span></span></code></pre></div><h3 id="12-触控板">1.2 触控板<a class="heading-anchor" href="#12-%e8%a7%a6%e6%8e%a7%e6%9d%bf" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Trackpad</span>
 </span></span><span class="line"><span class="cl"><span class="c"># need relogin to make it apply</span>
 </span></span><span class="line"><span class="cl"><span class="nx">disable_trackpad</span><span class="p">=</span><span class="mi">0</span>
 </span></span><span class="line"><span class="cl"><span class="nx">tap_to_click</span><span class="p">=</span><span class="mi">1</span>
@@ -296,49 +178,9 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl"><span class="nx">disable_while_typing</span><span class="p">=</span><span class="mi">1</span>
 </span></span><span class="line"><span class="cl"><span class="nx">left_handed</span><span class="p">=</span><span class="mi">0</span>
 </span></span><span class="line"><span class="cl"><span class="nx">middle_button_emulation</span><span class="p">=</span><span class="mi">0</span>
-</span></span><span class="line"><span class="cl"><span class="nx">swipe_min_threshold</span><span class="p">=</span><span class="mi">1</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><h3 class="heading-element" id="13-窗口占比大小间距niri卷轴逻辑"><span>1.3 窗口占比、大小、间距、niri卷轴逻辑：</span>
-  <a href="#13-%e7%aa%97%e5%8f%a3%e5%8d%a0%e6%af%94%e5%a4%a7%e5%b0%8f%e9%97%b4%e8%b7%9dniri%e5%8d%b7%e8%bd%b4%e9%80%bb%e8%be%91" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span><span class="lnt">17
-</span><span class="lnt">18
-</span><span class="lnt">19
-</span><span class="lnt">20
-</span><span class="lnt">21
-</span><span class="lnt">22
-</span><span class="lnt">23
-</span><span class="lnt">24
-</span><span class="lnt">25
-</span><span class="lnt">26
-</span><span class="lnt">27
-</span><span class="lnt">28
-</span><span class="lnt">29
-</span><span class="lnt">30
-</span><span class="lnt">31
-</span><span class="lnt">32
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Appearance</span>
+</span></span><span class="line"><span class="cl"><span class="nx">swipe_min_threshold</span><span class="p">=</span><span class="mi">1</span>
+</span></span></code></pre></div><h3 id="13-窗口占比大小间距niri卷轴逻辑">1.3 窗口占比、大小、间距、niri卷轴逻辑：<a class="heading-anchor" href="#13-%e7%aa%97%e5%8f%a3%e5%8d%a0%e6%af%94%e5%a4%a7%e5%b0%8f%e9%97%b4%e8%b7%9dniri%e5%8d%b7%e8%bd%b4%e9%80%bb%e8%be%91" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Appearance</span>
 </span></span><span class="line"><span class="cl"><span class="nx">gappih</span><span class="p">=</span><span class="mi">2</span>        <span class="c"># 窗口左右挨在一起，只留 2 像素缝隙</span>
 </span></span><span class="line"><span class="cl"><span class="nx">gappiv</span><span class="p">=</span><span class="mi">2</span>        <span class="c"># 窗口上下挨在一起，只留 2 像素缝隙</span>
 </span></span><span class="line"><span class="cl"><span class="nx">gappoh</span><span class="p">=</span><span class="mi">4</span>        <span class="c"># 窗口离屏幕左/右边缘只留 4 像素</span>
@@ -369,150 +211,28 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl"><span class="nx">tagrule</span><span class="p">=</span><span class="nx">id</span><span class="err">:</span><span class="mi">6</span><span class="p">,</span><span class="nx">layout_name</span><span class="err">:</span><span class="nx">scroller</span>
 </span></span><span class="line"><span class="cl"><span class="nx">tagrule</span><span class="p">=</span><span class="nx">id</span><span class="err">:</span><span class="mi">7</span><span class="p">,</span><span class="nx">layout_name</span><span class="err">:</span><span class="nx">scroller</span>
 </span></span><span class="line"><span class="cl"><span class="nx">tagrule</span><span class="p">=</span><span class="nx">id</span><span class="err">:</span><span class="mi">8</span><span class="p">,</span><span class="nx">layout_name</span><span class="err">:</span><span class="nx">scroller</span>
-</span></span><span class="line"><span class="cl"><span class="nx">tagrule</span><span class="p">=</span><span class="nx">id</span><span class="err">:</span><span class="mi">9</span><span class="p">,</span><span class="nx">layout_name</span><span class="err">:</span><span class="nx">scroller</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><h3 class="heading-element" id="14-去掉屎色滤镜"><span>1.4 去掉屎色滤镜</span>
-  <a href="#14-%e5%8e%bb%e6%8e%89%e5%b1%8e%e8%89%b2%e6%bb%a4%e9%95%9c" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>根源性的“屎黄”色彩 (Rootcolor)</p>
+</span></span><span class="line"><span class="cl"><span class="nx">tagrule</span><span class="p">=</span><span class="nx">id</span><span class="err">:</span><span class="mi">9</span><span class="p">,</span><span class="nx">layout_name</span><span class="err">:</span><span class="nx">scroller</span>
+</span></span></code></pre></div><h3 id="14-去掉屎色滤镜">1.4 去掉屎色滤镜<a class="heading-anchor" href="#14-%e5%8e%bb%e6%8e%89%e5%b1%8e%e8%89%b2%e6%bb%a4%e9%95%9c" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>根源性的“屎黄”色彩 (Rootcolor)</p>
 <p>在 <code>Appearance</code> 区域，作者预设了：<code>rootcolor=0x201b14ff</code></p>
 <ul>
 <li><strong>问题</strong>：这正是那个“屎黄”根源。在 Wayland 下，如果窗口有透明度或者壁纸没加载出来，这个底色会让你觉得屏幕坏了。</li>
 <li><strong>修正</strong>：改为深灰色或深蓝色（Tokyo Night 风格）：<code>rootcolor=0x1a1b26ff</code></li>
 <li>作者脑子有病</li>
 </ul>
-<h3 class="heading-element" id="15-快捷键滚木-模块化"><span>1.5 快捷键（滚木）-模块化</span>
-  <a href="#15-%e5%bf%ab%e6%8d%b7%e9%94%ae%e6%bb%9a%e6%9c%a8-%e6%a8%a1%e5%9d%97%e5%8c%96" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="1" style="--fi-max-shown-lines:10;--fi-line-digit:1;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt">1
-</span><span class="lnt">2
-</span><span class="lnt">3
-</span><span class="lnt">4
-</span><span class="lnt">5
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Key Bindings</span>
+<h3 id="15-快捷键滚木-模块化">1.5 快捷键（滚木）-模块化<a class="heading-anchor" href="#15-%e5%bf%ab%e6%8d%b7%e9%94%ae%e6%bb%9a%e6%9c%a8-%e6%a8%a1%e5%9d%97%e5%8c%96" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># Key Bindings</span>
 </span></span><span class="line"><span class="cl"><span class="c"># key name refer to `xev` or `wev` command output,</span>
 </span></span><span class="line"><span class="cl"><span class="c"># mod keys name: super,ctrl,alt,shift,none</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 这一段我把他们全部换成了滚木 因为我们将要source=./bind.conf 谢谢！</span>
-</span></span><span class="line"><span class="cl"><span class="c">#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木</span></span></span></code></pre></td></tr></table></div>
-</div>
-</div><p>我们采用模块化配置，因此我们在配置文件末尾声明：</p>
+</span></span><span class="line"><span class="cl"><span class="c">#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木#滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木 滚木</span>
+</span></span></code></pre></div><p>我们采用模块化配置，因此我们在配置文件末尾声明：</p>
 <p><code>source=./bind.conf </code></p>
 <p>同时顺便创建一个配置开机自启的脚本：</p>
 <p><code>exec-once=/home/pakiknowledge/.config/mango/autostart.sh</code></p>
 <p>别忘了给它chmod +x哦。</p>
-<h3 class="heading-element" id="16-快捷键"><span>1.6 快捷键</span>
-  <a href="#16-%e5%bf%ab%e6%8d%b7%e9%94%ae" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span><span class="lnt">17
-</span><span class="lnt">18
-</span><span class="lnt">19
-</span><span class="lnt">20
-</span><span class="lnt">21
-</span><span class="lnt">22
-</span><span class="lnt">23
-</span><span class="lnt">24
-</span><span class="lnt">25
-</span><span class="lnt">26
-</span><span class="lnt">27
-</span><span class="lnt">28
-</span><span class="lnt">29
-</span><span class="lnt">30
-</span><span class="lnt">31
-</span><span class="lnt">32
-</span><span class="lnt">33
-</span><span class="lnt">34
-</span><span class="lnt">35
-</span><span class="lnt">36
-</span><span class="lnt">37
-</span><span class="lnt">38
-</span><span class="lnt">39
-</span><span class="lnt">40
-</span><span class="lnt">41
-</span><span class="lnt">42
-</span><span class="lnt">43
-</span><span class="lnt">44
-</span><span class="lnt">45
-</span><span class="lnt">46
-</span><span class="lnt">47
-</span><span class="lnt">48
-</span><span class="lnt">49
-</span><span class="lnt">50
-</span><span class="lnt">51
-</span><span class="lnt">52
-</span><span class="lnt">53
-</span><span class="lnt">54
-</span><span class="lnt">55
-</span><span class="lnt">56
-</span><span class="lnt">57
-</span><span class="lnt">58
-</span><span class="lnt">59
-</span><span class="lnt">60
-</span><span class="lnt">61
-</span><span class="lnt">62
-</span><span class="lnt">63
-</span><span class="lnt">64
-</span><span class="lnt">65
-</span><span class="lnt">66
-</span><span class="lnt">67
-</span><span class="lnt">68
-</span><span class="lnt">69
-</span><span class="lnt">70
-</span><span class="lnt">71
-</span><span class="lnt">72
-</span><span class="lnt">73
-</span><span class="lnt">74
-</span><span class="lnt">75
-</span><span class="lnt">76
-</span><span class="lnt">77
-</span><span class="lnt">78
-</span><span class="lnt">79
-</span><span class="lnt">80
-</span><span class="lnt">81
-</span><span class="lnt">82
-</span><span class="lnt">83
-</span><span class="lnt">84
-</span><span class="lnt">85
-</span><span class="lnt">86
-</span><span class="lnt">87
-</span><span class="lnt">88
-</span><span class="lnt">89
-</span><span class="lnt">90
-</span><span class="lnt">91
-</span><span class="lnt">92
-</span><span class="lnt">93
-</span><span class="lnt">94
-</span><span class="lnt">95
-</span><span class="lnt">96
-</span><span class="lnt">97
-</span><span class="lnt">98
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># 我觉得按win+r就能立马重载很酷有没有人懂的</span>
+<h3 id="16-快捷键">1.6 快捷键<a class="heading-anchor" href="#16-%e5%bf%ab%e6%8d%b7%e9%94%ae" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="c"># 我觉得按win+r就能立马重载很酷有没有人懂的</span>
 </span></span><span class="line"><span class="cl"><span class="nx">bind</span><span class="p">=</span><span class="nx">SUPER</span><span class="p">,</span><span class="nx">r</span><span class="p">,</span><span class="nx">reload_config</span>
 </span></span><span class="line"><span class="cl"><span class="c"># --- 系统逃生与核心功能 ---</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 为什么叫逃生 因为当你的gui崩坏的时候只有大喊terminal才能大仇得报</span>
@@ -609,21 +329,14 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl">
 </span></span><span class="line"><span class="cl"><span class="c"># 同时保留SUPER+Tab 进入概览</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 好梦在何方...😴</span>
-</span></span><span class="line"><span class="cl"><span class="nx">bind</span><span class="p">=</span><span class="nx">SUPER</span><span class="p">,</span><span class="nx">Tab</span><span class="p">,</span><span class="nx">viewoverview</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><p>这套逻辑之下，mod+回车是开启终端，mod+左右是滚动。mod+数字是工作区切换，mod+q关东西，mod+space开启全局搜索。</p>
+</span></span><span class="line"><span class="cl"><span class="nx">bind</span><span class="p">=</span><span class="nx">SUPER</span><span class="p">,</span><span class="nx">Tab</span><span class="p">,</span><span class="nx">viewoverview</span>
+</span></span></code></pre></div><p>这套逻辑之下，mod+回车是开启终端，mod+左右是滚动。mod+数字是工作区切换，mod+q关东西，mod+space开启全局搜索。</p>
 <p>终端我选择kitty，因为之前在niri下已经配置好了，就不再另起炉灶了。</p>
 <p>搜索这里作者默认用rofi，我们换用fuzzel。</p>
-<h3 class="heading-element" id="17-给个壁纸"><span>1.7 给个壁纸</span>
-  <a href="#17-%e7%bb%99%e4%b8%aa%e5%a3%81%e7%ba%b8" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>这太简单了，用sway bg然后加进自启动脚本就行了。</p>
-<h3 class="heading-element" id="18-waybar"><span>1.8 waybar</span>
-  <a href="#18-waybar" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>到这里基本可以用，但是我现在需要一个状态栏，我们用waybar+<code>mechabar</code>。</p>
+<h3 id="17-给个壁纸">1.7 给个壁纸<a class="heading-anchor" href="#17-%e7%bb%99%e4%b8%aa%e5%a3%81%e7%ba%b8" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>这太简单了，用sway bg然后加进自启动脚本就行了。</p>
+<h3 id="18-waybar">1.8 waybar<a class="heading-anchor" href="#18-waybar" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>到这里基本可以用，但是我现在需要一个状态栏，我们用waybar+<code>mechabar</code>。</p>
 <p>首先mechbar的依赖：</p>
 <p><code>sudo pacman -S --needed waybar brightnessctl wireplumber networkmanager upower</code></p>
 <p><code>sudo pacman -S ttf-nerd-fonts-symbols-common otf-commit-mono-nerd ttf-font-awesome</code></p>
@@ -651,38 +364,86 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </blockquote>
 <p>意思是：不要用 <code>wlr/workspaces</code> 或 <code>hyprland/workspaces</code>，请认准 <strong><code>ext/workspaces</code></strong>。</p>
 <p>编辑config.jsonc:</p>
-<json-viewer value="&#34;{\r\n    \&#34;include\&#34;: [\r\n        \&#34;~/.config/waybar/modules/*.jsonc\&#34;,\r\n        \&#34;~/.config/waybar/modules/custom/*.jsonc\&#34;\r\n    ],\r\n\r\n    /*------------\r\n        Layout\r\n    ------------*/\r\n\r\n    \&#34;modules-left\&#34;: [\r\n        \&#34;custom/user\&#34;,\r\n        \&#34;custom/left_div#1\&#34;,\r\n        \&#34;ext/workspaces\&#34;,     // 关键：换成 ext\r\n        \&#34;custom/right_div#1\&#34;,\r\n        \&#34;dwl/window\&#34;,        // 关键：换成 dwl 专用的窗口标题\r\n        \&#34;custom/distro\&#34;\r\n    ],\r\n\r\n    \&#34;modules-center\&#34;: [\r\n        \&#34;custom/left_div#2\&#34;,\r\n        \&#34;temperature\&#34;,\r\n        \&#34;custom/left_div#3\&#34;,\r\n        \&#34;memory\&#34;,\r\n        \&#34;custom/left_div#4\&#34;,\r\n        \&#34;cpu\&#34;,\r\n        \&#34;custom/left_inv#1\&#34;,\r\n        \&#34;custom/left_div#5\&#34;,\r\n        \&#34;custom/distro\&#34;,\r\n        \&#34;custom/right_div#2\&#34;,\r\n        \&#34;custom/right_inv#1\&#34;,\r\n        \&#34;idle_inhibitor\&#34;,\r\n        \&#34;clock#time\&#34;,\r\n        \&#34;custom/right_div#3\&#34;,\r\n        \&#34;clock#date\&#34;,\r\n        \&#34;custom/right_div#4\&#34;,\r\n        \&#34;network\&#34;,\r\n        \&#34;bluetooth\&#34;,\r\n        \&#34;custom/right_div#5\&#34;\r\n    ],\r\n\r\n    \&#34;modules-right\&#34;: [\r\n        \&#34;mpris\&#34;,\r\n        \&#34;custom/left_div#6\&#34;,\r\n        \&#34;group/pulseaudio\&#34;,\r\n        \&#34;custom/left_div#7\&#34;,\r\n        \&#34;backlight\&#34;,\r\n        \&#34;custom/left_div#8\&#34;,\r\n        \&#34;battery\&#34;,\r\n        \&#34;custom/left_inv#2\&#34;,\r\n        \&#34;custom/power\&#34;\r\n    ],\r\n\r\n    /*-------------\r\n        Options\r\n    -------------*/\r\n\r\n    \&#34;layer\&#34;: \&#34;top\&#34;,\r\n    \&#34;position\&#34;: \&#34;top\&#34;,\r\n    \&#34;height\&#34;: 30, // 稍微缩减高度适配 T430\r\n    \&#34;spacing\&#34;: 0,\r\n    \&#34;mode\&#34;: \&#34;dock\&#34;,\r\n    \&#34;reload_style_on_change\&#34;: true,\r\n\r\n    // 关键配置：Mangowm 专用的工作区逻辑\r\n    \&#34;ext/workspaces\&#34;: {\r\n        \&#34;on-click\&#34;: \&#34;activate\&#34;,\r\n        \&#34;format\&#34;: \&#34;{name}\&#34;,\r\n        \&#34;all-outputs\&#34;: true,\r\n        \&#34;sort-by-number\&#34;: true\r\n    },\r\n\r\n    \&#34;dwl/window\&#34;: {\r\n        \&#34;format\&#34;: \&#34;{title}\&#34;,\r\n        \&#34;max-length\&#34;: 20\r\n    }\r\n}&#34;" expand-depth="1" boxed copyable="{&#34;copiedText&#34;:&#34;已复制&#34;,&#34;copyText&#34;:&#34;复制&#34;}"></json-viewer><p>这样之后就算是把waybar配置成功“嫁接”进mango了。但是这个适合waybar还是不太能用的状态。这里的坑后面单独开一章讲。</p>
-<h3 class="heading-element" id="19-自启动文件配置"><span>1.9 自启动文件配置</span>
-  <a href="#19-%e8%87%aa%e5%90%af%e5%8a%a8%e6%96%87%e4%bb%b6%e9%85%8d%e7%bd%ae" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-bash"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span><span class="lnt">17
-</span><span class="lnt">18
-</span><span class="lnt">19
-</span><span class="lnt">20
-</span><span class="lnt">21
-</span><span class="lnt">22
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">!/bin/bash
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;include&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;~/.config/waybar/modules/*.jsonc&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;~/.config/waybar/modules/custom/*.jsonc&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">],</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="cm">/*------------
+</span></span></span><span class="line"><span class="cl"><span class="cm">        Layout
+</span></span></span><span class="line"><span class="cl"><span class="cm">    ------------*/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;modules-left&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/user&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#1&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;ext/workspaces&#34;</span><span class="p">,</span>     <span class="c1">// 关键：换成 ext
+</span></span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_div#1&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;dwl/window&#34;</span><span class="p">,</span>        <span class="c1">// 关键：换成 dwl 专用的窗口标题
+</span></span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/distro&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">],</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;modules-center&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#2&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;temperature&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#3&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;memory&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#4&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;cpu&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_inv#1&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#5&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/distro&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_div#2&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_inv#1&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;idle_inhibitor&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;clock#time&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_div#3&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;clock#date&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_div#4&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;network&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;bluetooth&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/right_div#5&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">],</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;modules-right&#34;</span><span class="p">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;mpris&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#6&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;group/pulseaudio&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#7&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;backlight&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_div#8&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;battery&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/left_inv#2&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="s2">&#34;custom/power&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">],</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="cm">/*-------------
+</span></span></span><span class="line"><span class="cl"><span class="cm">        Options
+</span></span></span><span class="line"><span class="cl"><span class="cm">    -------------*/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;layer&#34;</span><span class="p">:</span> <span class="s2">&#34;top&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;position&#34;</span><span class="p">:</span> <span class="s2">&#34;top&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;height&#34;</span><span class="p">:</span> <span class="mi">30</span><span class="p">,</span> <span class="c1">// 稍微缩减高度适配 T430
+</span></span></span><span class="line"><span class="cl">    <span class="nt">&#34;spacing&#34;</span><span class="p">:</span> <span class="mi">0</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;mode&#34;</span><span class="p">:</span> <span class="s2">&#34;dock&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;reload_style_on_change&#34;</span><span class="p">:</span> <span class="kc">true</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="c1">// 关键配置：Mangowm 专用的工作区逻辑
+</span></span></span><span class="line"><span class="cl">    <span class="nt">&#34;ext/workspaces&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;on-click&#34;</span><span class="p">:</span> <span class="s2">&#34;activate&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="s2">&#34;{name}&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;all-outputs&#34;</span><span class="p">:</span> <span class="kc">true</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;sort-by-number&#34;</span><span class="p">:</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">    <span class="p">},</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;dwl/window&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="s2">&#34;{title}&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;max-length&#34;</span><span class="p">:</span> <span class="mi">20</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>这样之后就算是把waybar配置成功“嫁接”进mango了。但是这个适合waybar还是不太能用的状态。这里的坑后面单独开一章讲。</p>
+<h3 id="19-自启动文件配置">1.9 自启动文件配置<a class="heading-anchor" href="#19-%e8%87%aa%e5%90%af%e5%8a%a8%e6%96%87%e4%bb%b6%e9%85%8d%e7%bd%ae" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-bash" data-lang="bash"><span class="line"><span class="cl">!/bin/bash
 </span></span><span class="line"><span class="cl"><span class="c1">#debug用</span>
 </span></span><span class="line"><span class="cl"><span class="nb">echo</span> <span class="s2">&#34;脚本于 </span><span class="k">$(</span>date<span class="k">)</span><span class="s2"> 执行了&#34;</span> &gt;&gt;/tmp/mango_debug.log
 </span></span><span class="line"><span class="cl"><span class="c1"># 1. 启动输入法 (Fcitx5)</span>
@@ -703,41 +464,15 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl">waybar <span class="p">&amp;</span>
 </span></span><span class="line"><span class="cl"><span class="c1"># 6.控制合盖锁屏</span>
 </span></span><span class="line"><span class="cl">swayidle -w <span class="se">\
-</span></span></span><span class="line"><span class="cl">  before-sleep <span class="s1">&#39;swaylock -c 120c12&#39;</span> <span class="p">&amp;</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div><h3 class="heading-element" id="110-让fuzzel适配壁纸的颜色"><span>1.10 让fuzzel适配壁纸的颜色</span>
-  <a href="#110-%e8%ae%a9fuzzel%e9%80%82%e9%85%8d%e5%a3%81%e7%ba%b8%e7%9a%84%e9%a2%9c%e8%89%b2" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><ol>
+</span></span></span><span class="line"><span class="cl">  before-sleep <span class="s1">&#39;swaylock -c 120c12&#39;</span> <span class="p">&amp;</span>
+</span></span></code></pre></div><h3 id="110-让fuzzel适配壁纸的颜色">1.10 让fuzzel适配壁纸的颜色<a class="heading-anchor" href="#110-%e8%ae%a9fuzzel%e9%80%82%e9%85%8d%e5%a3%81%e7%ba%b8%e7%9a%84%e9%a2%9c%e8%89%b2" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<ol>
 <li>
 <p><strong>打开文件</strong>：<code> ~/.config/fuzzel/fuzzel.ini</code></p>
 </li>
 <li>
 <p><strong>修改 <code>[colors]</code> 部分</strong>。颜色格式是 <code>RRGGBBAA</code>（最后两位是透明度，<code>ff</code> 是不透明）：</p>
-<div class="code-block highlight" data-mode="classic" data-copyable="true"><div class="chroma">
-<div class="code-header language-toml"><span class="code-title"><i class="arrow fa-solid fa-chevron-down" aria-hidden="true"></i></span><span class="ellipses-btn" aria-label="Show more options" role="button"><i class="fa-solid fa-ellipsis-h" aria-hidden="true"></i></span><span class="action-btn line-nos-btn" aria-label="切换行号" role="button" title="切换行号" data-ct-tooltip><i class="fa-solid fa-list-ol" aria-hidden="true"></i></span><span class="action-btn line-wrap-btn" aria-label="切换自动换行" role="button" title="切换自动换行" data-ct-tooltip><i class="fa-solid fa-right-left" aria-hidden="true"></i></span><span class="action-btn copy-btn" aria-label="复制到剪贴板" role="button" title="复制到剪贴板" data-copied-text="已复制" data-ct-tooltip><i class="fa-regular fa-clone" aria-hidden="true"></i></span></div><div class="code-wrapper" data-max="10" data-line-digit="2" style="--fi-max-shown-lines:10;--fi-line-digit:2;--fi-line-start:1;"><table class="lntable"><tr><td class="lntd">
-<pre tabindex="0" class="chroma"><code><span class="lnt"> 1
-</span><span class="lnt"> 2
-</span><span class="lnt"> 3
-</span><span class="lnt"> 4
-</span><span class="lnt"> 5
-</span><span class="lnt"> 6
-</span><span class="lnt"> 7
-</span><span class="lnt"> 8
-</span><span class="lnt"> 9
-</span><span class="lnt">10
-</span><span class="lnt">11
-</span><span class="lnt">12
-</span><span class="lnt">13
-</span><span class="lnt">14
-</span><span class="lnt">15
-</span><span class="lnt">16
-</span><span class="lnt">17
-</span><span class="lnt">18
-</span></code></pre></td>
-<td class="lntd">
-<pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">colors</span><span class="p">]</span>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-toml" data-lang="toml"><span class="line"><span class="cl"><span class="p">[</span><span class="nx">colors</span><span class="p">]</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 背景：非常暗的紫黑色，保证对比度</span>
 </span></span><span class="line"><span class="cl"><span class="nx">background</span><span class="p">=</span><span class="mi">141014</span><span class="nx">f2</span>
 </span></span><span class="line"><span class="cl"><span class="c"># 文字：淡淡的粉紫色，柔和</span>
@@ -754,99 +489,126 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
 </span></span><span class="line"><span class="cl"><span class="nx">match</span><span class="p">=</span><span class="nx">bb9af7ff</span>       <span class="err">/*</span> <span class="err">搜索匹配到的字符颜色</span> <span class="err">*/</span>
 </span></span><span class="line"><span class="cl"><span class="nx">selection</span><span class="p">=</span><span class="mi">89</span><span class="nx">aa61ff</span>   <span class="err">/*</span> <span class="err">选中行的背景色</span> <span class="err">*/</span>
 </span></span><span class="line"><span class="cl"><span class="nx">selection-text</span><span class="p">=</span><span class="mi">1</span><span class="nx">a1b26ff</span> <span class="err">/*</span> <span class="err">选中行的字体色</span> <span class="err">*/</span>
-</span></span><span class="line"><span class="cl"><span class="nx">border</span><span class="p">=</span><span class="mi">89</span><span class="nx">aa61ff</span>      <span class="err">/*</span> <span class="err">边框颜色</span> <span class="err">*/</span></span></span></code></pre></td></tr></table></div><div class="code-expand-btn" aria-label="展开或折叠代码块" role="button"><i class="fa-solid fa-angles-down" aria-hidden="true"></i></div>
-</div>
-</div></li>
+</span></span><span class="line"><span class="cl"><span class="nx">border</span><span class="p">=</span><span class="mi">89</span><span class="nx">aa61ff</span>      <span class="err">/*</span> <span class="err">边框颜色</span> <span class="err">*/</span>
+</span></span></code></pre></div></li>
 </ol>
-<h3 class="heading-element" id="111-fcitx5在fuzzel里罢工"><span>1.11 fcitx5在fuzzel里罢工</span>
-  <a href="#111-fcitx5%e5%9c%a8fuzzel%e9%87%8c%e7%bd%a2%e5%b7%a5" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>换用fuzzel-ime-git这个包。（用aur）</p>
-<h2 class="heading-element" id="2-waybar其他小问题"><span>2. waybar/其他小问题</span>
-  <a href="#2-waybar%e5%85%b6%e4%bb%96%e5%b0%8f%e9%97%ae%e9%a2%98" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2><h3 class="heading-element" id="21-把waybar的西式日期显示改回yyyymmdd"><span>2.1 把waybar的西式日期显示改回YYYY/MM/DD</span>
-  <a href="#21-%e6%8a%8awaybar%e7%9a%84%e8%a5%bf%e5%bc%8f%e6%97%a5%e6%9c%9f%e6%98%be%e7%a4%ba%e6%94%b9%e5%9b%9eyyyymmdd" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>打开 <code>~/.config/waybar/modules/clock.jsonc</code>，找到 <code>clock#date</code> 的部分，把 <code>format</code> 改成你想要的样式：</p>
-<json-viewer value="&#34;{\r\n    \&#34;clock#time\&#34;: {\r\n        \&#34;format\&#34;: \&#34;󱑒 {:%H:%M}\&#34;,\r\n        \&#34;min-length\&#34;: 8,\r\n        \&#34;max-length\&#34;: 8,\r\n        \&#34;tooltip-format\&#34;: \&#34;\u003cb\u003eStandard Time\u003c/b\u003e: \u003cspan text_transform=&#39;lowercase&#39;\u003e{:%I:%M %p}\u003c/span\u003e\&#34;\r\n    },\r\n\r\n    /*--------------\r\n        Calendar\r\n    --------------*/\r\n\r\n    \&#34;clock#date\&#34;: {\r\n        \&#34;format\&#34;: \&#34;󰸗 {:%Y-%m-%d}\&#34;,\r\n        \&#34;min-length\&#34;: 14, \r\n        \&#34;max-length\&#34;: 16,\r\n        \&#34;tooltip-format\&#34;: \&#34;{calendar}\&#34;,\r\n        \&#34;calendar\&#34;: {\r\n            \&#34;mode\&#34;: \&#34;month\&#34;,\r\n            \&#34;mode-mon-col\&#34;: 6,\r\n            \&#34;format\&#34;: {\r\n                \&#34;months\&#34;: \&#34;\u003cspan alpha=&#39;100%&#39;\u003e\u003cb\u003e{}\u003c/b\u003e\u003c/span\u003e\&#34;,\r\n                \&#34;days\&#34;: \&#34;\u003cspan alpha=&#39;90%&#39;\u003e{}\u003c/span\u003e\&#34;,\r\n                \&#34;weekdays\&#34;: \&#34;\u003cspan alpha=&#39;80%&#39;\u003e\u003ci\u003e{}\u003c/i\u003e\u003c/span\u003e\&#34;,\r\n                \&#34;today\&#34;: \&#34;\u003cspan alpha=&#39;100%&#39;\u003e\u003cb\u003e\u003cu\u003e{}\u003c/u\u003e\u003c/b\u003e\u003c/span\u003e\&#34;\r\n            }\r\n        },\r\n        \&#34;actions\&#34;: {\r\n            \&#34;on-click\&#34;: \&#34;mode\&#34;\r\n        }\r\n    }\r\n}\&#34;clock#date\&#34;: {\r\n    \&#34;format\&#34;: \&#34;󰃭  {:%m月%d日}\&#34;, // 改为月-日格式\r\n    // 或者用更简单的 \&#34;format\&#34;: \&#34;󰃭  {:%Y-%m-%d}\&#34;, \r\n    \&#34;tooltip-format\&#34;: \&#34;\u003cbig\u003e{:%Y %B}\u003c/big\u003e\\n\u003ctt\u003e\u003csmall\u003e{calendar}\u003c/small\u003e\u003c/tt\u003e\&#34;\r\n}&#34;" expand-depth="1" boxed copyable="{&#34;copiedText&#34;:&#34;已复制&#34;,&#34;copyText&#34;:&#34;复制&#34;}"></json-viewer><h3 class="heading-element" id="22-把tray托盘逻辑写回来"><span>2.2 把TRAY托盘逻辑写回来</span>
-  <a href="#22-%e6%8a%8atray%e6%89%98%e7%9b%98%e9%80%bb%e8%be%91%e5%86%99%e5%9b%9e%e6%9d%a5" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h3><p>其实我不太需要这个，但是clash-verge我想右键让他进内核模式，不然它那个webkit太吃内存了。</p>
+<h3 id="111-fcitx5在fuzzel里罢工">1.11 fcitx5在fuzzel里罢工<a class="heading-anchor" href="#111-fcitx5%e5%9c%a8fuzzel%e9%87%8c%e7%bd%a2%e5%b7%a5" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>换用fuzzel-ime-git这个包。（用aur）</p>
+<h2 id="2-waybar其他小问题">2. waybar/其他小问题<a class="heading-anchor" href="#2-waybar%e5%85%b6%e4%bb%96%e5%b0%8f%e9%97%ae%e9%a2%98" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<h3 id="21-把waybar的西式日期显示改回yyyymmdd">2.1 把waybar的西式日期显示改回YYYY/MM/DD<a class="heading-anchor" href="#21-%e6%8a%8awaybar%e7%9a%84%e8%a5%bf%e5%bc%8f%e6%97%a5%e6%9c%9f%e6%98%be%e7%a4%ba%e6%94%b9%e5%9b%9eyyyymmdd" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>打开 <code>~/.config/waybar/modules/clock.jsonc</code>，找到 <code>clock#date</code> 的部分，把 <code>format</code> 改成你想要的样式：</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;clock#time&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="s2">&#34;󱑒 {:%H:%M}&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;min-length&#34;</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;max-length&#34;</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;tooltip-format&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;b&gt;Standard Time&lt;/b&gt;: &lt;span text_transform=&#39;lowercase&#39;&gt;{:%I:%M %p}&lt;/span&gt;&#34;</span>
+</span></span><span class="line"><span class="cl">    <span class="p">},</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="cm">/*--------------
+</span></span></span><span class="line"><span class="cl"><span class="cm">        Calendar
+</span></span></span><span class="line"><span class="cl"><span class="cm">    --------------*/</span>
+</span></span><span class="line"><span class="cl">
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;clock#date&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="s2">&#34;󰸗 {:%Y-%m-%d}&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;min-length&#34;</span><span class="p">:</span> <span class="mi">14</span><span class="p">,</span> 
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;max-length&#34;</span><span class="p">:</span> <span class="mi">16</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;tooltip-format&#34;</span><span class="p">:</span> <span class="s2">&#34;{calendar}&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;calendar&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;mode&#34;</span><span class="p">:</span> <span class="s2">&#34;month&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;mode-mon-col&#34;</span><span class="p">:</span> <span class="mi">6</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">                <span class="nt">&#34;months&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;span alpha=&#39;100%&#39;&gt;&lt;b&gt;{}&lt;/b&gt;&lt;/span&gt;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                <span class="nt">&#34;days&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;span alpha=&#39;90%&#39;&gt;{}&lt;/span&gt;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                <span class="nt">&#34;weekdays&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;span alpha=&#39;80%&#39;&gt;&lt;i&gt;{}&lt;/i&gt;&lt;/span&gt;&#34;</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">                <span class="nt">&#34;today&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;span alpha=&#39;100%&#39;&gt;&lt;b&gt;&lt;u&gt;{}&lt;/u&gt;&lt;/b&gt;&lt;/span&gt;&#34;</span>
+</span></span><span class="line"><span class="cl">            <span class="p">}</span>
+</span></span><span class="line"><span class="cl">        <span class="p">},</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;actions&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">            <span class="nt">&#34;on-click&#34;</span><span class="p">:</span> <span class="s2">&#34;mode&#34;</span>
+</span></span><span class="line"><span class="cl">        <span class="p">}</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span><span class="s2">&#34;clock#date&#34;</span><span class="err">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;format&#34;</span><span class="p">:</span> <span class="s2">&#34;󰃭  {:%m月%d日}&#34;</span><span class="p">,</span> <span class="c1">// 改为月-日格式
+</span></span></span><span class="line"><span class="cl">    <span class="c1">// 或者用更简单的 &#34;format&#34;: &#34;󰃭  {:%Y-%m-%d}&#34;, 
+</span></span></span><span class="line"><span class="cl">    <span class="nt">&#34;tooltip-format&#34;</span><span class="p">:</span> <span class="s2">&#34;&lt;big&gt;{:%Y %B}&lt;/big&gt;\n&lt;tt&gt;&lt;small&gt;{calendar}&lt;/small&gt;&lt;/tt&gt;&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><h3 id="22-把tray托盘逻辑写回来">2.2 把TRAY托盘逻辑写回来<a class="heading-anchor" href="#22-%e6%8a%8atray%e6%89%98%e7%9b%98%e9%80%bb%e8%be%91%e5%86%99%e5%9b%9e%e6%9d%a5" aria-label="链接到此标题" aria-hidden="true">#</a></h3>
+<p>其实我不太需要这个，但是clash-verge我想右键让他进内核模式，不然它那个webkit太吃内存了。</p>
 <p>依赖：</p>
 <p><code>sudo pacman -S libappindicator-gtk3 libwaitman</code></p>
 <p>确保 Waybar 已开启托盘模块</p>
 <p>编辑 <code>~/.config/waybar/config.jsonc</code>，确保 <code>modules-right</code>（或左/中）里包含 <code>&quot;tray&quot;</code>，并且有对应的配置：</p>
-<json-viewer value="&#34;\&#34;modules-right\&#34;: [\r\n    \&#34;tray\&#34;,  // 必须有这一行\r\n    \&#34;clock\&#34;\r\n],\r\n\&#34;tray\&#34;: {\r\n    \&#34;icon-size\&#34;: 18,\r\n    \&#34;spacing\&#34;: 10\r\n}&#34;" expand-depth="1" boxed copyable="{&#34;copiedText&#34;:&#34;已复制&#34;,&#34;copyText&#34;:&#34;复制&#34;}"></json-viewer><p>由于已经设置了自动包含 <code>~/.config/waybar/modules/*.jsonc</code>，可以专门为一个托盘创建一个独立文件。</p>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="s2">&#34;modules-right&#34;</span><span class="err">:</span> <span class="p">[</span>
+</span></span><span class="line"><span class="cl">    <span class="s2">&#34;tray&#34;</span><span class="p">,</span>  <span class="c1">// 必须有这一行
+</span></span></span><span class="line"><span class="cl">    <span class="s2">&#34;clock&#34;</span>
+</span></span><span class="line"><span class="cl"><span class="p">]</span><span class="err">,</span>
+</span></span><span class="line"><span class="cl"><span class="s2">&#34;tray&#34;</span><span class="err">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;icon-size&#34;</span><span class="p">:</span> <span class="mi">18</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;spacing&#34;</span><span class="p">:</span> <span class="mi">10</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><p>由于已经设置了自动包含 <code>~/.config/waybar/modules/*.jsonc</code>，可以专门为一个托盘创建一个独立文件。</p>
 <p><strong>新建文件</strong>：<code>nvim ~/.config/waybar/modules/tray.jsonc</code></p>
 <p><strong>写入内容</strong>：</p>
-<json-viewer value="&#34;{\r\n    \&#34;tray\&#34;: {\r\n        \&#34;icon-size\&#34;: 18,\r\n        \&#34;spacing\&#34;: 10,\r\n        \&#34;show-passive-icons\&#34;: true\r\n    }\r\n}&#34;" expand-depth="1" boxed copyable="{&#34;copiedText&#34;:&#34;已复制&#34;,&#34;copyText&#34;:&#34;复制&#34;}"></json-viewer><hr>
-<h2 class="heading-element" id="3配置后的空载内存之后的改进"><span>3.配置后的空载内存/之后的改进</span>
-  <a href="#3%e9%85%8d%e7%bd%ae%e5%90%8e%e7%9a%84%e7%a9%ba%e8%bd%bd%e5%86%85%e5%ad%98%e4%b9%8b%e5%90%8e%e7%9a%84%e6%94%b9%e8%bf%9b" class="heading-mark">
-    <svg class="octicon octicon-link" viewBox="0 0 16 16" version="1.1" width="16" height="16" aria-hidden="true"><path d="m7.775 3.275 1.25-1.25a3.5 3.5 0 1 1 4.95 4.95l-2.5 2.5a3.5 3.5 0 0 1-4.95 0 .751.751 0 0 1 .018-1.042.751.751 0 0 1 1.042-.018 1.998 1.998 0 0 0 2.83 0l2.5-2.5a2.002 2.002 0 0 0-2.83-2.83l-1.25 1.25a.751.751 0 0 1-1.042-.018.751.751 0 0 1-.018-1.042Zm-4.69 9.64a1.998 1.998 0 0 0 2.83 0l1.25-1.25a.751.751 0 0 1 1.042.018.751.751 0 0 1 .018 1.042l-1.25 1.25a3.5 3.5 0 1 1-4.95-4.95l2.5-2.5a3.5 3.5 0 0 1 4.95 0 .751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018 1.998 1.998 0 0 0-2.83 0l-2.5 2.5a1.998 1.998 0 0 0 0 2.83Z"></path></svg>
-  </a>
-</h2><p><img loading="lazy" src='/img1/1777026305114532621.png' alt="swappy-20260424\_182555.png">
-<img loading="lazy" src='/img1/屏幕截图_20260424_201049.png' alt="swappy-20260424\_182555.png"></p>
-<p><img loading="lazy" src='/img1/swappy-20260425_142332.png' alt="swappy-20260424\_182555.png"></p>
-<div class="table-wrapper">
-  <table>
-    <thead>
-        <tr>
-            <th>环境</th>
-            <th>空载内存</th>
-        </tr>
-    </thead>
-    <tbody>
-        <tr>
-            <td>niri+dms</td>
-            <td>1.47G</td>
-        </tr>
-        <tr>
-            <td>KDE Plasma6</td>
-            <td>1.96G</td>
-        </tr>
-        <tr>
-            <td>mangowc</td>
-            <td>795M</td>
-        </tr>
-    </tbody>
-  </table>
-</div><p>后续改进方向：用matugen自动取色应用到waybar和fuzzel的配置里。</p>
-</div><div class="post-footer" id="post-footer">
-  <div class="post-info">
-    <div class="post-info-line">
-      <div class="post-info-mod"><span title="更新于 2026-04-24 17:19:35">更新于 2026-04-24&nbsp;</span>
-      </div><div class="post-info-license">
-            <span><a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc-sa/4.0/" target="_blank">CC BY-NC-SA 4.0</a></span>
-          </div></div><div class="post-info-line">
-        <div class="post-info-md"></div>
-        <div class="post-info-share">
-          <span><a href="javascript:void(0);" title="分享到 X" data-sharer="twitter" data-url="https://pakiknowledge.pages.dev/posts/mangowcconf/" data-title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验" data-hashtags="开发"><i class="fa-brands fa-x-twitter" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Facebook" data-sharer="facebook" data-url="https://pakiknowledge.pages.dev/posts/mangowcconf/" data-hashtag="开发"><i class="fa-brands fa-facebook-square" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Hacker News" data-sharer="hackernews" data-url="https://pakiknowledge.pages.dev/posts/mangowcconf/" data-title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验"><i class="fa-brands fa-hacker-news" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 Line" data-sharer="line" data-url="https://pakiknowledge.pages.dev/posts/mangowcconf/" data-title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验"><i data-svg-src="https://cdn.jsdelivr.net/npm/simple-icons@9.19.0/icons/line.svg" aria-hidden="true"></i></a>
-  <a href="javascript:void(0);" title="分享到 微博" data-sharer="weibo" data-url="https://pakiknowledge.pages.dev/posts/mangowcconf/" data-title="搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验" data-image="/img1/swappy-20260424_202811.png" data-ralateuid="5513975973"><i class="fa-brands fa-weibo" aria-hidden="true"></i></a>
-  </span>
-        </div>
-      </div></div>
+<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-json" data-lang="json"><span class="line"><span class="cl"><span class="p">{</span>
+</span></span><span class="line"><span class="cl">    <span class="nt">&#34;tray&#34;</span><span class="p">:</span> <span class="p">{</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;icon-size&#34;</span><span class="p">:</span> <span class="mi">18</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;spacing&#34;</span><span class="p">:</span> <span class="mi">10</span><span class="p">,</span>
+</span></span><span class="line"><span class="cl">        <span class="nt">&#34;show-passive-icons&#34;</span><span class="p">:</span> <span class="kc">true</span>
+</span></span><span class="line"><span class="cl">    <span class="p">}</span>
+</span></span><span class="line"><span class="cl"><span class="p">}</span>
+</span></span></code></pre></div><hr>
+<h2 id="3配置后的空载内存之后的改进">3.配置后的空载内存/之后的改进<a class="heading-anchor" href="#3%e9%85%8d%e7%bd%ae%e5%90%8e%e7%9a%84%e7%a9%ba%e8%bd%bd%e5%86%85%e5%ad%98%e4%b9%8b%e5%90%8e%e7%9a%84%e6%94%b9%e8%bf%9b" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<p><img src="/img1/1777026305114532621.png" alt="swappy-20260424_182555.png" loading="lazy" decoding="async">
 
-  <div class="post-info-more">
-    <section class="post-tags"><i class="fa-solid fa-tags me-1" aria-hidden="true"></i><a href="/tags/%E5%BC%80%E5%8F%91/" class="post-tag" title="标签 - 开发">开发</a></section>
-    <section><span><a href="javascript:void(0);" onclick="window.history.back();">返回</a></span>&nbsp;|&nbsp;<span><a href="/">主页</a></span>
-    </section>
-  </div><div class="post-nav"><a href="/posts/niri-me/" class="post-nav-item" rel="prev" title="Niri个人日用体验"><i class="fa-solid fa-angle-left" aria-hidden="true"></i>Niri个人日用体验</a><a href="/posts/swayconf/" class="post-nav-item" rel="next" title="Sway配置和环境隔离的设置">Sway配置和环境隔离的设置<i class="fa-solid fa-angle-right" aria-hidden="true"></i></a></div>
-</div>
-</article>
+<img src="/img1/%e5%b1%8f%e5%b9%95%e6%88%aa%e5%9b%be_20260424_201049.png" alt="swappy-20260424_182555.png" loading="lazy" decoding="async">
+</p>
+<p><img src="/img1/swappy-20260425_142332.png" alt="swappy-20260424_182555.png" loading="lazy" decoding="async">
+</p>
+<table>
+	<thead>
+			<tr>
+					<th>环境</th>
+					<th>空载内存</th>
+			</tr>
+	</thead>
+	<tbody>
+			<tr>
+					<td>niri+dms</td>
+					<td>1.47G</td>
+			</tr>
+			<tr>
+					<td>KDE Plasma6</td>
+					<td>1.96G</td>
+			</tr>
+			<tr>
+					<td>mangowc</td>
+					<td>795M</td>
+			</tr>
+	</tbody>
+</table>
+<p>后续改进方向：用matugen自动取色应用到waybar和fuzzel的配置里。</p>
 
-  <aside class="toc" id="toc-auto" aria-label="目录"><h2 class="toc-title">目录&nbsp;<i class="toc-icon fa-solid fa-angle-down" aria-hidden="true"></i></h2>
-      <div class="toc-content" id="toc-content-auto"></div></aside><dialog id="toc-dialog" aria-labelledby="toc-dialog-title" role="dialog">
-      <div class="toc">
-        <h2 class="toc-title">目录</h2>
-        <div class="toc-content" id="toc-content-drawer"><nav >
+    </div>
+
+    <footer class="article-foot">
+      <p class="article-end micro">// END OF TRANSMISSION　—　2026.04.24</p>
+      <nav class="post-nav" aria-label="相邻文章">
+        <a class="post-nav-item" href="/posts/niri-me/">
+          <span class="micro">← 上一篇　PREV</span>
+          <span class="post-nav-title">Niri个人日用体验</span>
+        </a>
+        <a class="post-nav-item post-nav-next" href="/posts/swayconf/">
+          <span class="micro">下一篇　NEXT →</span>
+          <span class="post-nav-title">Sway配置和环境隔离的设置</span>
+        </a>
+      </nav>
+    </footer>
+  </article>
+  <aside class="toc-aside" aria-label="文章目录">
+    <div class="toc-sticky">
+      <p class="micro toc-label">// 目录　ON THIS PAGE</p>
+      <nav class="toc"><nav id="TableOfContents">
   <ul>
     <li><a href="#0前言">0.前言</a></li>
     <li><a href="#1配置">1.配置</a>
@@ -873,14 +635,23 @@ A default configuration file is provided at <code>/etc/mango/config.conf</code>.
     </li>
     <li><a href="#3配置后的空载内存之后的改进">3.配置后的空载内存/之后的改进</a></li>
   </ul>
-</nav></div>
-      </div>
-    </dialog></main><footer class="footer">
-    <div class="footer-container"><div class="footer-line powered">由 <a href="https://gohugo.io/" target="_blank" rel="external nofollow noopener noreferrer" title="Hugo 0.173.1"><img class="hugo-icon" src="/images/hugo.min.svg" alt="Hugo logo" /> Hugo</a> 强力驱动 | 主题 - <a href="https://github.com/hugo-fixit/FixIt" target="_blank" rel="external" title="FixIt v0.4.5"><img class="fixit-icon" src="/images/fixit.min.svg" alt="FixIt logo" /> FixIt</a>
-        </div><div class="footer-line copyright" itemscope itemtype="http://schema.org/CreativeWork"><i class="fa-regular fa-copyright" aria-hidden="true"></i>
-            <span itemprop="copyrightYear">2020 - 2026</span><span class="license footer-divider"><a rel="license external nofollow noopener noreferrer" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank">CC BY-NC 4.0</a></span></div></div>
-  </footer></div><div class="widgets"><div class="fixed-buttons"><div class="fixed-button back-to-top animate__faster d-none" role="button" aria-label="回到顶部"><i class="fa-solid fa-arrow-up" aria-hidden="true"></i></div><div id="toc-drawer-button" class="fixed-button toc-drawer-button d-none" role="button" aria-label="目录"><i class="fa-solid fa-bars" aria-hidden="true"></i></div></div><div id="mask"></div><noscript>
-    <div class="noscript-warning">该网站在启用 JavaScript 的情况下效果最佳。</div>
-  </noscript>
-</div><script src="https://cdn.jsdelivr.net/npm/autocomplete.js@0.38.1/dist/autocomplete.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/algoliasearch@4.20.0/dist/algoliasearch-lite.umd.min.js" defer></script><script src="https://cdn.jsdelivr.net/npm/json-viewer-element@1.0.4/dist/json-viewer-element.umd.js" defer></script><script src="https://cdn.jsdelivr.net/npm/sharer.js@0.5.1/sharer.min.js" async defer></script><script src="https://cdn.jsdelivr.net/npm/cell-tooltip@0.3.0/dist/cell-tooltip.umd.js" defer></script><script src="/js/config/68c94629ab6c8388689c7f5e5bded49e.js" defer></script><script src="/js/theme.min.js" defer></script></body>
+</nav></nav>
+    </div>
+  </aside>
+</div>
+</main><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <span class="micro">// EOF　帕琪的小屋</span>
+      <span class="footer-copy">© 2020–2026 帕琪77</span>
+    </div>
+    <div class="footer-meta micro"><span>CC BY-NC 4.0</span>
+      <span>HUGO 0.173.1</span>
+    </div>
+  </div>
+</footer>
+</div>
+  </div>
+  <script src="/js/main.min.b4840eb621501eeecd84799b6ffd5c76d6a186ac86cdfeb8444bb4835df3f583.js" integrity="sha256-tIQOtiFQHu7NhHmbb/1cdtahhqyGzf64REu0g13z9YM=" defer></script>
+</body>
 </html>
