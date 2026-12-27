@@ -14,7 +14,7 @@
 <meta property="og:image" content="https://pakiknowledge.pages.dev/img1/debian-4-fastfetch.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/favicon.ico">
-<link rel="stylesheet" href="/css/main.min.912501882bf211271c5acce49ff4a9b536e2c8d17695bcdd440ec5b9484dca28.css" integrity="sha256-kSUBiCvyESccWszkn/SptTbiyNF2lbzdRA7FuUhNyig=">
+<link rel="stylesheet" href="/css/main.min.9ea141c63d5f61b42d82d32a12730c111b2c3ab9a4f55e613f86b5f8da885a6a.css" integrity="sha256-nqFBxj1fYbQtgtMqEnMMERssOrmk9V5hP4a1&#43;NqIWmo=">
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
@@ -273,58 +273,58 @@ apt默认不会拉<code>krita-l10n</code> 这个包 需要手动装完这个才�
 </li>
 </ul>
 <hr>
-<div class="highlight"><pre tabindex="0" class="chroma"><code class="language-fallback" data-lang="fallback"><span class="line"><span class="cl">graph TD
-</span></span><span class="line"><span class="cl">    subgraph 安装来源
-</span></span><span class="line"><span class="cl">        OfficialScript[&#34;官方安装脚本&#34;]
-</span></span><span class="line"><span class="cl">        APT[&#34;apt 源&#34;]
-</span></span><span class="line"><span class="cl">        ThirdPartyDeb[&#34;第三方 .deb 包&#34;]
-</span></span><span class="line"><span class="cl">        NixPkg[&#34;nixpkg&#34;]
-</span></span><span class="line"><span class="cl">    end
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    subgraph 版本管理器
-</span></span><span class="line"><span class="cl">        FNM[&#34;fnm&#34;]
-</span></span><span class="line"><span class="cl">        Rustup[&#34;rustup&#34;]
-</span></span><span class="line"><span class="cl">        Nix[&#34;nix (Nix) 2.26.3&#34;]
-</span></span><span class="line"><span class="cl">    end
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    subgraph 工具链与运行时
-</span></span><span class="line"><span class="cl">        NodeLTS[&#34;node-LTS-26&#34;]
-</span></span><span class="line"><span class="cl">        Rustc[&#34;rustc 1.100.1&#34;]
-</span></span><span class="line"><span class="cl">        Cargo[&#34;cargo 1.100.1&#34;]
-</span></span><span class="line"><span class="cl">        Bun[&#34;bun 运行时&#34;]
-</span></span><span class="line"><span class="cl">        Greenclip[&#34;greenclip&#34;]
-</span></span><span class="line"><span class="cl">    end
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    subgraph 由版本管理器管理的工具
-</span></span><span class="line"><span class="cl">        Fex[&#34;Fex (cargo 软件包搜索工具)&#34;]
-</span></span><span class="line"><span class="cl">        OhMyPi[&#34;oh-my-pi&#34;]
-</span></span><span class="line"><span class="cl">        I3status[&#34;i3status-rs&#34;]
-</span></span><span class="line"><span class="cl">        UV[&#34;uv / updog / etc.&#34;]
-</span></span><span class="line"><span class="cl">    end
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    %% 来源关系
-</span></span><span class="line"><span class="cl">    OfficialScript --&gt;|安装| FNM
-</span></span><span class="line"><span class="cl">    OfficialScript --&gt;|安装| Bun
-</span></span><span class="line"><span class="cl">    APT --&gt;|安装| Rustup
-</span></span><span class="line"><span class="cl">    APT --&gt;|安装| Nix
-</span></span><span class="line"><span class="cl">    ThirdPartyDeb --&gt;|引入| Greenclip
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    %% 管理关系
-</span></span><span class="line"><span class="cl">    FNM --&gt;|管理| NodeLTS
-</span></span><span class="line"><span class="cl">    Rustup --&gt;|管理| Rustc
-</span></span><span class="line"><span class="cl">    Rustup --&gt;|管理| Cargo
-</span></span><span class="line"><span class="cl">    Cargo --&gt;|管理| Fex
-</span></span><span class="line"><span class="cl">    Bun --&gt;|管理| OhMyPi
-</span></span><span class="line"><span class="cl">    Nix --&gt;|管理| I3status
-</span></span><span class="line"><span class="cl">    Nix --&gt;|管理| UV
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    %% 标注无法通过 cargo 安装
-</span></span><span class="line"><span class="cl">    I3status -.-&gt;|无法通过 cargo 安装| Cargo
-</span></span><span class="line"><span class="cl">    UV -.-&gt;|apt 源过旧或缺失| APT
-</span></span><span class="line"><span class="cl">
-</span></span><span class="line"><span class="cl">    %% 链接标注
-</span></span><span class="line"><span class="cl">    Greenclip -.-&gt;|来源仓库| Link[&#34;github.com/glyphpoch/greenclip-deb&#34;]
-</span></span></code></pre></div>
+<pre class="mermaid">graph TD
+    subgraph 安装来源
+        OfficialScript[&#34;官方安装脚本&#34;]
+        APT[&#34;apt 源&#34;]
+        ThirdPartyDeb[&#34;第三方 .deb 包&#34;]
+        NixPkg[&#34;nixpkg&#34;]
+    end
+
+    subgraph 版本管理器
+        FNM[&#34;fnm&#34;]
+        Rustup[&#34;rustup&#34;]
+        Nix[&#34;nix (Nix) 2.26.3&#34;]
+    end
+
+    subgraph 工具链与运行时
+        NodeLTS[&#34;node-LTS-26&#34;]
+        Rustc[&#34;rustc 1.100.1&#34;]
+        Cargo[&#34;cargo 1.100.1&#34;]
+        Bun[&#34;bun 运行时&#34;]
+        Greenclip[&#34;greenclip&#34;]
+    end
+
+    subgraph 由版本管理器管理的工具
+        Fex[&#34;Fex (cargo 软件包搜索工具)&#34;]
+        OhMyPi[&#34;oh-my-pi&#34;]
+        I3status[&#34;i3status-rs&#34;]
+        UV[&#34;uv / updog / etc.&#34;]
+    end
+
+    %% 来源关系
+    OfficialScript --&gt;|安装| FNM
+    OfficialScript --&gt;|安装| Bun
+    APT --&gt;|安装| Rustup
+    APT --&gt;|安装| Nix
+    ThirdPartyDeb --&gt;|引入| Greenclip
+
+    %% 管理关系
+    FNM --&gt;|管理| NodeLTS
+    Rustup --&gt;|管理| Rustc
+    Rustup --&gt;|管理| Cargo
+    Cargo --&gt;|管理| Fex
+    Bun --&gt;|管理| OhMyPi
+    Nix --&gt;|管理| I3status
+    Nix --&gt;|管理| UV
+
+    %% 标注无法通过 cargo 安装
+    I3status -.-&gt;|无法通过 cargo 安装| Cargo
+    UV -.-&gt;|apt 源过旧或缺失| APT
+
+    %% 链接标注
+    Greenclip -.-&gt;|来源仓库| Link[&#34;github.com/glyphpoch/greenclip-deb&#34;]</pre>
+
     </div>
 
     <footer class="article-foot">
@@ -370,6 +370,7 @@ apt默认不会拉<code>krita-l10n</code> 这个包 需要手动装完这个才�
 </footer>
 </div>
   </div>
-  <script src="/js/main.min.3cc8fe7d682779813fdf186383e54ce026358dc46d0b8bd63f49ebd2235e13f3.js" integrity="sha256-PMj&#43;fWgneYE/3xhjg&#43;VM4CY1jcRtC4vWP0nr0iNeE/M=" defer></script>
+  <script src="/vendor/mermaid.min.581ed7d74bd9048d0e3a91363927d72ef22942d7722546b27f7cc29e35390eb8.js" integrity="sha256-WB7X10vZBI0OOpE2OSfXLvIpQtdyJUayf3zCnjU5Drg=" defer></script>
+  <script src="/js/main.min.e3cedae1b033413af736fbba20ee3e219052ea85f1f2811bbe662387265fba3e.js" integrity="sha256-487a4bAzQTr3Nvu6IO4&#43;IZBS6oXx8oEbvmYjhyZfuj4=" defer></script>
 </body>
 </html>
