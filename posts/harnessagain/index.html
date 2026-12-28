@@ -80,7 +80,7 @@
 </ul>
 
         <span class="meta-sep" aria-hidden="true">/</span>
-        <span class="article-stats">3842 字 · 约 8 分钟</span>
+        <span class="article-stats">3659 字 · 约 8 分钟</span>
       </div>
       <h1 class="article-title">再谈Harness设计</h1>
       <div class="article-byline"><img class="byline-avatar" src="/img/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
@@ -106,7 +106,7 @@
       <h2 id="偏安">偏安<a class="heading-anchor" href="#%e5%81%8f%e5%ae%89" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
 <p>我近期用<code>omp+deepseek v4.1 flash</code>处理了几个非常小规模的任务，只能说是毁誉参半，这模型，一旦设计到过多的耦合性模块就会写出一些非常dirty且hack的东西，导致你的UX友好度直接变成<code>滚木</code>了，这没有办法毕竟这个模型参数量就这样了，只是后续更新的所谓后训练还是什么的好像也跟滚木一样，我似乎没有从九、十月份到现在感觉到特别明显的提升。然后这个时候我就开始思考我之前设想到的harness设计的问题，我当时就觉得omp实在是可以了可以了，它里面的一些功能虽然我从没用上，但是自从<a href="https://stencil.so/tern" class="link-ext" target="_blank" rel="noopener noreferrer">tern</a>
 推出之后整个界面的UX又上了一个档次我这下又觉得可以了，于是开始思考定制harness以及自写loop是不是完全的没有必要了？再经过了近几天的思考后，我却得出了一个否定的答案。Harness的质量确实是要和模型的智力分开来看待的，这点我早就被警告过，但是我却被SOTA模型铺天盖地的营销冲昏头脑了。我们暂且把小参数、智力水平低的人看作是低智商人士，然后这时候需要提到我在今年五月杭州CP遇到的一件事，在CP D3的早上我和我朋友在离开酒店的时候发生了一个小插曲，就是他如厕完后竟然惊恐的发现自己无法驯服<a href="https://zh.wikipedia.org/wiki/%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6%E5%BA%A7" class="link-ext" target="_blank" rel="noopener noreferrer">智能马桶</a>
-,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个SOTA学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅<strong>使得低智力模型雪上加霜</strong>，更加使<strong>高智力模型陷入失能</strong>（就像<strong>我那个研究生朋友</strong>）,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅<strong>使得低智力模型雪上加霜</strong>，更加使<strong>高智力模型陷入失能</strong>（就像<strong>我那个研究生朋友</strong>）。这听起来似乎非常搞笑，但是这里绝对没有提到<a href="https://zh.wikipedia.org/wiki/%E5%8F%8D%E9%87%8D%E5%8A%9B" class="link-ext" target="_blank" rel="noopener noreferrer">谷歌笑谈自家harness</a>
+,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个SOTA学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅<strong>使得低智力模型雪上加霜</strong>，更加使<strong>高智力模型陷入失能</strong>（就像<strong>我那个研究生朋友</strong>）。这听起来似乎非常搞笑，但是这里绝对没有提到<a href="https://zh.wikipedia.org/wiki/%E5%8F%8D%E9%87%8D%E5%8A%9B" class="link-ext" target="_blank" rel="noopener noreferrer">谷歌笑谈自家harness</a>
 、<a href="https://github.com/deepseek-ai/deepseek-harness/discussions/11973" class="link-ext" target="_blank" rel="noopener noreferrer">深度求索笑谈agent loop权限管理</a>
 、以及pi野鸡插件让<em>Astra使不明白</em>等事件。所以讲述完了这个事件，我们就必须重新将harness设计摆上台面，但是今天我暂时不是很想一上来就谈论关于具体技术细节的事，反而呢，我觉得需要讨论一下<strong>心智模型</strong>。</p>
 <hr>
