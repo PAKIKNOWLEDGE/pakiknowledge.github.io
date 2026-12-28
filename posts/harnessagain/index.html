@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141414"><title>再谈Harness设计 · 帕琪的小屋</title><meta name="description" content="必须清楚边界。">
+<link rel="canonical" href="https://pakiknowledge.pages.dev/posts/harnessagain/">
+<link rel="alternate" type="application/rss+xml" href="https://pakiknowledge.pages.dev/index.xml" title="帕琪的小屋 RSS">
+<meta property="og:site_name" content="帕琪的小屋">
+<meta property="og:title" content="再谈Harness设计">
+<meta property="og:description" content="必须清楚边界。">
+<meta property="og:url" content="https://pakiknowledge.pages.dev/posts/harnessagain/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pakiknowledge.pages.dev/img1/Ham3egGaIAAS4uP.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.acdc75980eae816cb05b40eaed6f6ae47e1fb33f6844254fb14a0d40da2dbd59.css" integrity="sha256-rNx1mA6ugWywW0Dq7W9q5H4fsz9oRCVPsUoNQNotvVk=">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="shell"><aside class="rail" aria-label="侧边导航">
+  <a class="brand" href="/" aria-label="帕琪的小屋 首页">
+    <img class="brand-logo" src="/favicon.ico" alt="" width="37" height="37">
+    <span class="brand-text">
+      <strong class="brand-name">帕琪的小屋</strong>
+    </span>
+  </a>
+
+  <nav class="rail-nav" aria-label="主导航"><a class="rail-link" href="/">
+        <span class="rail-num" aria-hidden="true">01</span>
+        <span class="rail-label">首页</span>
+        <span class="rail-en" aria-hidden="true">HOME</span>
+      </a><a class="rail-link is-active" href="/posts/" aria-current="page">
+        <span class="rail-num" aria-hidden="true">02</span>
+        <span class="rail-label">文章</span>
+        <span class="rail-en" aria-hidden="true">POSTS</span>
+      </a><a class="rail-link" href="/tags/">
+        <span class="rail-num" aria-hidden="true">03</span>
+        <span class="rail-label">标签</span>
+        <span class="rail-en" aria-hidden="true">TAGS</span>
+      </a><a class="rail-link" href="/archive/">
+        <span class="rail-num" aria-hidden="true">04</span>
+        <span class="rail-label">归档</span>
+        <span class="rail-en" aria-hidden="true">ARCHIVE</span>
+      </a><a class="rail-link" href="/friends/">
+        <span class="rail-num" aria-hidden="true">05</span>
+        <span class="rail-label">友链</span>
+        <span class="rail-en" aria-hidden="true">FRIENDS</span>
+      </a><a class="rail-link" href="/about/">
+        <span class="rail-num" aria-hidden="true">06</span>
+        <span class="rail-label">关于</span>
+        <span class="rail-en" aria-hidden="true">ABOUT</span>
+      </a><a class="rail-link" href="/search/">
+        <span class="rail-num" aria-hidden="true">07</span>
+        <span class="rail-label">搜索</span>
+        <span class="rail-en" aria-hidden="true">SEARCH</span>
+      </a></nav><button class="mascot" type="button" data-mascot data-state="daily"
+    data-daily="/mascot/ribbon-ghost-daily-small.png" data-happy="/mascot/ribbon-ghost-happy-small.png" data-shy="/mascot/ribbon-ghost-shy-small.png" data-sleepy="/mascot/ribbon-ghost-sleepy-small.png"
+    aria-label="Sylvia 缎带小幽灵，点击互动" title="Sylvia 缎带小幽灵">
+  <img class="mascot-img" src="/mascot/ribbon-ghost-daily-small.png" alt="Sylvia 缎带小幽灵" width="128" height="80" loading="lazy" decoding="async"><span class="mascot-label micro" aria-hidden="true">SYLVIA</span>
+</button></aside>
+<div class="stage"><header class="topbar">
+  <div class="topbar-row">
+    <a class="topbar-brand" href="/">
+      <img class="brand-logo" src="/favicon.ico" alt="" width="30" height="30">
+      <span class="topbar-title">帕琪的小屋</span>
+    </a><a class="topbar-rss micro" href="/index.xml">RSS ↗</a>
+  </div>
+  <nav class="topbar-nav" aria-label="主导航"><a class="topbar-link" href="/">首页</a><a class="topbar-link is-active" href="/posts/" aria-current="page">文章</a><a class="topbar-link" href="/tags/">标签</a><a class="topbar-link" href="/archive/">归档</a><a class="topbar-link" href="/friends/">友链</a><a class="topbar-link" href="/about/">关于</a><a class="topbar-link" href="/search/">搜索</a></nav>
+</header>
+<main id="main" class="main"><div class="single-grid has-toc">
+  <article class="article">
+    <header class="article-head">
+      <p class="breadcrumb micro">
+        <a href="/posts/">// 文章</a><span class="sep" aria-hidden="true">/</span><span>2026</span>
+      </p>
+      <div class="article-meta">
+        <time class="font-tech" datetime="2026-12-28">2026.12.28</time><span class="meta-sep" aria-hidden="true">/</span>
+<ul class="tag-list" aria-label="标签"><li><a class="tag" href="/tags/%E5%BC%80%E5%8F%91/">#开发</a></li><li><a class="tag" href="/tags/agent/">#agent</a></li><li><a class="tag" href="/tags/harness/">#harness</a></li>
+</ul>
+
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span class="article-stats">3842 字 · 约 8 分钟</span>
+      </div>
+      <h1 class="article-title">再谈Harness设计</h1>
+      <div class="article-byline"><img class="byline-avatar" src="/img/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+        <span class="byline-label micro">AUTHOR</span>
+        <span class="byline-name">Yuma Suzuki</span>
+      </div><p class="article-lead">必须清楚边界。</p>
+    </header>
+    <figure class="article-cover">
+      <img src="/img1/Ham3egGaIAAS4uP.jpeg" alt="再谈Harness设计" loading="eager" decoding="async">
+    </figure>
+    <details class="toc-mobile">
+      <summary class="micro">// 目录　ON THIS PAGE</summary>
+      <nav class="toc" aria-label="文章目录"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#偏安">偏安</a></li>
+    <li><a href="#intent-recognition">intent recognition</a></li>
+    <li><a href="#gaslighting">Gaslighting</a></li>
+  </ul>
+</nav></nav>
+    </details>
+
+    <div class="prose">
+      <h2 id="偏安">偏安<a class="heading-anchor" href="#%e5%81%8f%e5%ae%89" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<p>我近期用<code>omp+deepseek v4.1 flash</code>处理了几个非常小规模的任务，只能说是毁誉参半，这模型，一旦设计到过多的耦合性模块就会写出一些非常dirty且hack的东西，导致你的UX友好度直接变成<code>滚木</code>了，这没有办法毕竟这个模型参数量就这样了，只是后续更新的所谓后训练还是什么的好像也跟滚木一样，我似乎没有从九、十月份到现在感觉到特别明显的提升。然后这个时候我就开始思考我之前设想到的harness设计的问题，我当时就觉得omp实在是可以了可以了，它里面的一些功能虽然我从没用上，但是自从<a href="https://stencil.so/tern" class="link-ext" target="_blank" rel="noopener noreferrer">tern</a>
+推出之后整个界面的UX又上了一个档次我这下又觉得可以了，于是开始思考定制harness以及自写loop是不是完全的没有必要了？再经过了近几天的思考后，我却得出了一个否定的答案。Harness的质量确实是要和模型的智力分开来看待的，这点我早就被警告过，但是我却被SOTA模型铺天盖地的营销冲昏头脑了。我们暂且把小参数、智力水平低的人看作是低智商人士，然后这时候需要提到我在今年五月杭州CP遇到的一件事，在CP D3的早上我和我朋友在离开酒店的时候发生了一个小插曲，就是他如厕完后竟然惊恐的发现自己无法驯服<a href="https://zh.wikipedia.org/wiki/%E6%99%BA%E8%83%BD%E9%A6%AC%E6%A1%B6%E5%BA%A7" class="link-ext" target="_blank" rel="noopener noreferrer">智能马桶</a>
+,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个SOTA学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅<strong>使得低智力模型雪上加霜</strong>，更加使<strong>高智力模型陷入失能</strong>（就像<strong>我那个研究生朋友</strong>）,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅<strong>使得低智力模型雪上加霜</strong>，更加使<strong>高智力模型陷入失能</strong>（就像<strong>我那个研究生朋友</strong>）。这听起来似乎非常搞笑，但是这里绝对没有提到<a href="https://zh.wikipedia.org/wiki/%E5%8F%8D%E9%87%8D%E5%8A%9B" class="link-ext" target="_blank" rel="noopener noreferrer">谷歌笑谈自家harness</a>
+、<a href="https://github.com/deepseek-ai/deepseek-harness/discussions/11973" class="link-ext" target="_blank" rel="noopener noreferrer">深度求索笑谈agent loop权限管理</a>
+、以及pi野鸡插件让<em>Astra使不明白</em>等事件。所以讲述完了这个事件，我们就必须重新将harness设计摆上台面，但是今天我暂时不是很想一上来就谈论关于具体技术细节的事，反而呢，我觉得需要讨论一下<strong>心智模型</strong>。</p>
+<hr>
+<h2 id="intent-recognition">intent recognition<a class="heading-anchor" href="#intent-recognition" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<p>人类天生对于<strong>意图识别</strong>有着极高的追求，但是其实把视角转换为内在洞察，有时候却出现了这样一副如此诡异的范式：我们并不清楚我们自身实际想要的是什么。当然，这个话题在人文社科以及心理学方面是一个难题，但是放在技术领域反而被具象化了，因为落回我个人的对大模型输出意图的场景无非是达成某种UX,通过某种测试等等。你可能要问？这和harness设计有几把关系？？那肯定有啊，因为现在这个harness设计就是我的意图本身。intent recognition，很奇妙吧！但是正如这种<strong>双盲</strong>的范式，如果只是非常荒谬的说什么要<code>拳打CC炮打codex云云</code>，不仅人没法给你设计，AI也大概不知道你要什么。那么回到我自身，我尝试recognition myself,我们要得出什么结论？从第一性原理来讲，这肯定是要解决我在使用<strong>其他harness</strong>里遇到的问题。这些问题仔细的列出后，对于我自身来说才是会形成一个比较明朗的理解。</p>
+<ul>
+<li>内存安全问题</li>
+</ul>
+<p>没想到吧！这里也有rust！没错，不得不承认,<code>memory safe</code>在这里成为了一个非常刚需的讨论点。无论是基于Bun的CC亦或者基于TS的pi等一众套壳，这些产品的<a href="https://zh.wikipedia.org/wiki/%E5%9E%83%E5%9C%BE%E5%9B%9E%E6%94%B6_%28%E8%A8%88%E7%AE%97%E6%A9%9F%E7%A7%91%E5%AD%B8%29" class="link-ext" target="_blank" rel="noopener noreferrer">GC</a>
+一类的东西都写的非常狗吃屎，代理开多了？还是session开多了？亦或者不用什么别的运行时间一拉长分分钟给你泄漏咯，而如果rust来参与，显然这个问题就会从代码语义上就缓解了，我本人无意参加<a href="https://cubk.cn/rust-adventure/" class="link-ext" target="_blank" rel="noopener noreferrer">钓蟹大战</a>
+,但是我在这里指出来，我认为这是很他妈的中肯的一种表现。</p>
+<ul>
+<li>权限管理问题</li>
+</ul>
+<p>虽然现在deepseek的模型能力在可用线附近徘徊也称得上可堪一用，但是我觉得在我的实际使用体验上就是智力障碍兼阅读障碍患者。如果你在下发prompt的时候细节不精确到曹丕的方向向量什么的它就会蒙古并且开始自主发挥最后吃两小时白饭给你拉一坨大的。当然喜欢过度设计也就罢了，大不了最后落一句评价<strong>token效率低的令人发指</strong>而已，但是他妈的你喜欢瞎搞能不能别闯祸？能不能不要在我我后台在办事的时候抢我鼠标然后还乱翻我别的地方的文件？你不仅不暴露意图也就算了你瞎搞犯下贪婪之罪待会还闯祸了那直接死完了？这显然是目前绝大多数<code>YOLO裸奔</code>的harness会遇到的问题。不过值得庆幸的是，针对这个问题我已经在<a href="https://github.com/PAKIKNOWLEDGE/Talos-Code-CLI" class="link-ext" target="_blank" rel="noopener noreferrer">我自己这个已放弃维护的项目</a>
+探索出一个还算可以的范式(没有大厂背书是不是好事？其实算是。因为现在很多大厂的东西做的都是依托沟施，只是因为他们是大厂罢了。<a href="https://funeralai.substack.com/p/bench" class="link-ext" target="_blank" rel="noopener noreferrer">不信你看</a>
+)
+附注：其中主要提到：</p>
+<blockquote>
+<p>不管你的benchmark场景有多真实，题目有多难，如果你没有足够的资源、reputation和宣发，也会石沉大海，被人认为是「不solid」。
+那些大机构、大团体做出来的benchmark往往会被认为更加solid，从而进入模型公司评测的视野中。
+但事实真的是这样吗？
+过去两个月，我和Benchmarks&rsquo; Last Exam团队逐题审了二十个左右的公开 benchmark，大多数都是「著名benchmark」（如AA index的子集），发现题目的缺陷率并不低。</p>
+</blockquote>
+<ul>
+<li>
+<p>较为显式的BYOK wizard问题
+这个属于个人需求问题，主要是除开各种官方订阅之外还有这种<code>reverseproxy anything</code>的鸡蛋，虽然这个东西<a href="https://github.com/yetone/magpie" class="link-ext" target="_blank" rel="noopener noreferrer">magpie</a>
+已经做好了大部分工作，但是有个TUI交互式Wizard总是比一直去改那些配置文件好一些。</p>
+</li>
+<li>
+<p>较为合理的多模型协作问题</p>
+</li>
+</ul>
+<p>这个是eco issue了 让高智力模型规划低价模型执行 但是正如上文说到的如果token效率确实低的令人发指更何况实测下deepseek被gpt plus的<code>astra 6.3 low</code>给斩杀了，所以这个优先级可能有些低，最多的是让其能让不同模型互补，但是实际上我开不起那么多<a href="https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%9E%8B%E8%AF%AD%E8%A8%80%E6%A8%A1%E5%9E%8B" class="link-ext" target="_blank" rel="noopener noreferrer">溜溜梅</a>
+订阅。</p>
+<ul>
+<li>克制的设计</li>
+</ul>
+<p>点名闭源但是被逆烂了的<a href="https://zh.wikipedia.org/wiki/Claude_Code" class="link-ext" target="_blank" rel="noopener noreferrer">CC</a>
+还有那个成AI代码🔟山的omp,就比如我问问了那个omp里那个<code>/vibe</code>正经人谁用吧？(如果你真的用，恭喜你，你是一个很有粪围感的人！) 不需要的功能就不要设计。。</p>
+<ul>
+<li>etc&hellip;.</li>
+</ul>
+<p>其他林林总总的，寒假再看一次。比如我发现codex/omp的输入框预测比执行的主模型更好的理解用户意图等等&hellip;.(我简单看了两眼，其实是信息稀疏密度的问题，但是期末周不宜深究)这些都可能融入想法来设计。这里引入文末的杂谈部分：我之前在一些因素的干扰下一直误判了这个东西的定位。</p>
+<hr>
+<h2 id="gaslighting">Gaslighting<a class="heading-anchor" href="#gaslighting" aria-label="链接到此标题" aria-hidden="true">#</a></h2>
+<blockquote>
+<p>煤气灯效应取决于“首先说服受害者的想法是被歪曲的，其次说服受害者所接受來自加害者的想法是正确和真实的”[1]: 45 。煤气灯效应在受害者中引起認知失調，通常是充满情感的认知失调[11]，并使受害者对自己的思维、感知和現實檢驗提出质疑，从而容易引起他们的自尊低落、令人不安的想法和影响，并可能促进混乱、焦慮以及抑鬱，在某些情况下甚至導致思覺失調: 33–34 。当受害者对自己的心理能力失去信心并发展出一种「習得性失助」之后[12]，他们就更容易受到加害者控制: 34 ，而受害者往往是權力和地位较低者[13]: 7 。</p>
+</blockquote>
+<p>人脑非常擅长进行事后解释，而大模型的训练学习很大一部分还原这个范式。大模型是事后解释的集大成者。他们不仅在智力指数的增长的过程中潜移默化的摇摆你的认知，然后固化进去。虽然<a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+一直营销claude有意识，我对此不甚认同，但是我始终觉得claude是带点傲慢在的，而且会给你洗脑。然后由于大伙（尤其是国模）都蒸，然后又好的不学把这个学去了。从事实表相的角度来说，就是我想用模型来写一个harness明明是玩票+学习+解决需求的性质，这些狗吃屎的东西反复的潜移默化的改变我的认知，总是让我认为“<strong>我要设计一个成功的将会有十万用户的产品</strong> ”，而<a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+刻意把claude训练的一个极高的姿态，由此注意到：</p>
+<blockquote>
+<p>自恋者[17]经常使用煤气灯效应来虐待和破坏受害者的心理認知。社会变态者一贯违背社会道德规范，违反法律并利用他人，且通常也是令人信服的说谎者，有时甚至是迷人的说谎者，他们始终否认有不法行为；因此，一些受到社会变态者伤害的人可能会怀疑自己的看法[18]。一些虐待配偶身体的人可能断然否认自己曾行使暴力，从而对伴侣產生煤气灯效果[2]；煤气灯效应也可以在親子关系中发生，其中父母、子女或双方说谎并试图破坏對方的心理知觉[19]</p>
+</blockquote>
+<p>又及，<a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+似乎认为宁可错杀一千不放过八百是一种极其正确的UX,然后疯狂加一些不可理喻的安全护栏。我让<code>sonnet 5.6</code>创作一些关于clawd（就是CC那个螃蟹）的小kit,他反复拒绝声称不让做这是侵权，换成<code>sonnet 5.5</code>又可以了，搞笑的是后续如果你再换成5.6又可以了，然后你提醒5.6你刚刚不是说不可以吗，他又反悔哦对这个确实是不可以的（？？？）更加讽刺的是<a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+将其作为广告放在Claude APP中，这公司真他妈神圣邪教来的哪天把里面所有人全部火刑得了claude也别放过了吧别搞什么原生家庭叙事妈的真他娘的恶心我操死你们妈净给我添堵来了</p>
+<p><img src="/img1/fuckanthropic.jpg" alt="" loading="lazy" decoding="async">
+</p>
+
+    </div>
+
+    <footer class="article-foot">
+      <p class="article-end micro">// END OF TRANSMISSION　—　2026.12.28</p>
+      <nav class="post-nav" aria-label="相邻文章">
+        <a class="post-nav-item" href="/posts/dontbrakemyrep0/">
+          <span class="micro">← 上一篇　PREV</span>
+          <span class="post-nav-title">临界点</span>
+        </a>
+      </nav>
+    </footer>
+  </article>
+  <aside class="toc-aside" aria-label="文章目录">
+    <div class="toc-sticky">
+      <p class="micro toc-label">// 目录　ON THIS PAGE</p>
+      <nav class="toc"><nav id="TableOfContents">
+  <ul>
+    <li><a href="#偏安">偏安</a></li>
+    <li><a href="#intent-recognition">intent recognition</a></li>
+    <li><a href="#gaslighting">Gaslighting</a></li>
+  </ul>
+</nav></nav>
+    </div>
+  </aside>
+</div>
+</main><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <span class="micro">// EOF　帕琪的小屋</span>
+      <span class="footer-copy">© 2020–2026 帕琪77</span>
+    </div>
+    <div class="footer-meta micro"><a class="footer-license" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC 4.0</a>
+      <span>HUGO 0.170.0</span>
+    </div>
+  </div>
+</footer>
+</div>
+  </div>
+  <script src="/js/main.min.0ebcf9b4309fc4d47c6230898b7d11b7eaff64e68b9913eec3d90edb1a14dd06.js" integrity="sha256-Drz5tDCfxNR8YjCJi30Rt&#43;r/ZOaLmRPuw9kO2xoU3QY=" defer></script>
+</body>
+</html>

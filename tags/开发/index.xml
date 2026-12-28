@@ -4,8 +4,18 @@
     <title>开发 · 帕琪的小屋</title>
     <link>https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/</link>
     <description>不为所动 做更专业的自己</description>
-    <generator>Hugo 0.173.1 &amp; A1C-Dashboard</generator>
-    <language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 14:51:21 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo 0.170.0 &amp; A1C-Dashboard</generator>
+    <language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 19:05:15 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>再谈Harness设计</title>
+      <link>https://pakiknowledge.pages.dev/posts/harnessagain/</link>
+      <pubDate>Mon, 28 Dec 2026 19:05:15 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/posts/harnessagain/</guid>
+      <description>偏安# 我近期用omp+deepseek v4.1 flash处理了几个非常小规模的任务，只能说是毁誉参半，这模型，一旦设计到过多的耦合性模块就会写出一些非常dirty且hack的东西，导致你的UX友好度直接变成滚木了，这没有办法毕竟这个模型参数量就这样了，只是后续更新的所谓后训练还是什么的好像也跟滚木一样，我似乎没有从九、十月份到现在感觉到特别明显的提升。然后这个时候我就开始思考我之前设想到的harness设计的问题，我当时就觉得omp实在是可以了可以了，它里面的一些功能虽然我从没用上，但是自从tern 推出之后整个界面的UX又上了一个档次我这下又觉得可以了，于是开始思考定制harness以及自写loop是不是完全的没有必要了？再经过了近几天的思考后，我却得出了一个否定的答案。Harness的质量确实是要和模型的智力分开来看待的，这点我早就被警告过，但是我却被SOTA模型铺天盖地的营销冲昏头脑了。我们暂且把小参数、智力水平低的人看作是低智商人士，然后这时候需要提到我在今年五月杭州CP遇到的一件事，在CP D3的早上我和我朋友在离开酒店的时候发生了一个小插曲，就是他如厕完后竟然惊恐的发现自己无法驯服智能马桶 ,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个SOTA学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅使得低智力模型雪上加霜，更加使高智力模型陷入失能（就像我那个研究生朋友）,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅使得低智力模型雪上加霜，更加使高智力模型陷入失能（就像我那个研究生朋友）。这听起来似乎非常搞笑，但是这里绝对没有提到谷歌笑谈自家harness 、深度求索笑谈agent loop权限管理 、以及pi野鸡插件让Astra使不明白等事件。所以讲述完了这个事件，我们就必须重新将harness设计摆上台面，但是今天我暂时不是很想一上来就谈论关于具体技术细节的事，反而呢，我觉得需要讨论一下心智模型。&#xA;</description>
+      <category>开发</category>
+      <category>agent</category>
+      <category>harness</category>
+    </item>
     <item>
       <title>临界点</title>
       <link>https://pakiknowledge.pages.dev/posts/dontbrakemyrep0/</link>
@@ -81,14 +91,6 @@
       <pubDate>Wed, 29 Apr 2026 21:00:12 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/posts/swayconf/</guid>
       <description>0 缘起# 在使用mangowc的时候,虽然已经可以流畅的干活了，但是有时候还是会感觉到老旧的T430在动画和占用上有点令人忍俊不禁了。（虽然过几天打算换X250了）听说sway作为i3wm的wayland继承版，甚至能沿用i3的语法，反正就一个包的事装一下。&#xA;</description>
-      <category>开发</category>
-    </item>
-    <item>
-      <title>搞半天还要自己拼？手搓一份Mangowc配置和声明式配置体验</title>
-      <link>https://pakiknowledge.pages.dev/posts/mangowcconf/</link>
-      <pubDate>Fri, 24 Apr 2026 17:19:35 +0800</pubDate>
-      <guid>https://pakiknowledge.pages.dev/posts/mangowcconf/</guid>
-      <description>0.前言# 在配置好niri+DMS的方案之后，我原本以为几乎已经毕业，但是有人竟然挑刺，声称空载内存太高，于是我蠢人灵机一动找来同样是跑在wayland上的mangowc，因为这个合成器似乎占用更少。在网络上对于mango的评价和抨击主要在于社区资料太少，其他的倒没有什么评价。我查了一下资料确实少，可能也比较难找，不过作者给出了还算详尽的文档。不想看咋办？让ai帮你看得了。于是我先准备了gemini在旁边陪嫁，然后突然蠢人灵机一动套用了mangowc作者自己在github上发的一个配置，结果发现臭不可闻，不知道这个作者什么审美，给屏幕装一个莫名其妙的屎黄色蓝光滤镜，图标和字体更是不知道哪来的狗屎审美，我当即觉得mangowc难堪大用，一通pacman -R把他们都枪毙了。但是上了一天课之后，我突然反思，我觉得可能是dms那种高度集成化配置的轮椅坐多了害我没法走路了，那个作者配置的用的自己舒心完全是因为配置文件是他从头到尾手搓的，如果我想要一份舒心的配置，我显然需要也从头为自己去定制一套配置，感受强大的声明式配置，顺便练习使用neovim+lazyvim（其实中途好多次叛逃去kate），然后放到网上引得别人来用然后重走我的老路。&#xA;</description>
       <category>开发</category>
     </item>
   </channel>

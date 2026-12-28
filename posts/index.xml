@@ -4,8 +4,18 @@
     <title>Posts · 帕琪的小屋</title>
     <link>https://pakiknowledge.pages.dev/posts/</link>
     <description>不为所动 做更专业的自己</description>
-    <generator>Hugo 0.173.1 &amp; A1C-Dashboard</generator>
-    <language>zh-CN</language><lastBuildDate>Sat, 19 Dec 2026 14:51:21 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/posts/index.xml" rel="self" type="application/rss+xml" />
+    <generator>Hugo 0.170.0 &amp; A1C-Dashboard</generator>
+    <language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 19:05:15 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>再谈Harness设计</title>
+      <link>https://pakiknowledge.pages.dev/posts/harnessagain/</link>
+      <pubDate>Mon, 28 Dec 2026 19:05:15 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/posts/harnessagain/</guid>
+      <description>偏安# 我近期用omp+deepseek v4.1 flash处理了几个非常小规模的任务，只能说是毁誉参半，这模型，一旦设计到过多的耦合性模块就会写出一些非常dirty且hack的东西，导致你的UX友好度直接变成滚木了，这没有办法毕竟这个模型参数量就这样了，只是后续更新的所谓后训练还是什么的好像也跟滚木一样，我似乎没有从九、十月份到现在感觉到特别明显的提升。然后这个时候我就开始思考我之前设想到的harness设计的问题，我当时就觉得omp实在是可以了可以了，它里面的一些功能虽然我从没用上，但是自从tern 推出之后整个界面的UX又上了一个档次我这下又觉得可以了，于是开始思考定制harness以及自写loop是不是完全的没有必要了？再经过了近几天的思考后，我却得出了一个否定的答案。Harness的质量确实是要和模型的智力分开来看待的，这点我早就被警告过，但是我却被SOTA模型铺天盖地的营销冲昏头脑了。我们暂且把小参数、智力水平低的人看作是低智商人士，然后这时候需要提到我在今年五月杭州CP遇到的一件事，在CP D3的早上我和我朋友在离开酒店的时候发生了一个小插曲，就是他如厕完后竟然惊恐的发现自己无法驯服智能马桶 ,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个SOTA学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅使得低智力模型雪上加霜，更加使高智力模型陷入失能（就像我那个研究生朋友）,我朋友在里面倒腾了五分钟后终于战胜，大呼总算保住了研究生的颜面，声称如果顶着这么个学历冲不明白水那遭人笑话，随后在去会展中心的车上我朋友煞有介事的向我控诉到这个智能马桶的UX是多么多么的反人类云云。从这个故事我们可以看出，如果一个工具他的体验、普适性、和first use guide非常差的话，不仅使得低智力模型雪上加霜，更加使高智力模型陷入失能（就像我那个研究生朋友）。这听起来似乎非常搞笑，但是这里绝对没有提到谷歌笑谈自家harness 、深度求索笑谈agent loop权限管理 、以及pi野鸡插件让Astra使不明白等事件。所以讲述完了这个事件，我们就必须重新将harness设计摆上台面，但是今天我暂时不是很想一上来就谈论关于具体技术细节的事，反而呢，我觉得需要讨论一下心智模型。&#xA;</description>
+      <category>开发</category>
+      <category>agent</category>
+      <category>harness</category>
+    </item>
     <item>
       <title>临界点</title>
       <link>https://pakiknowledge.pages.dev/posts/dontbrakemyrep0/</link>
@@ -80,16 +90,6 @@
       <guid>https://pakiknowledge.pages.dev/posts/trixie_duel/</guid>
       <description>引子# Debian以其坚如磐石的内核稳定性和鲁棒性著称。适不适合你用？这是一个很微妙的问题。选择一个发行版，要深刻的理解其哲学和熟悉社区环境。但是最终我还是选择了Debian，主要是图省事。apt update好久不用管，release跨版本代号更新也有令人惊叹的稳定性。（红迪上有神人声称自己从Debian3堆叠式更新到13没出问题，厉害👍）但是实则凡事都要代价，如果你不理解社区那帮Creator的逻辑的话则会令你抓狂。到最后无非就是accept或者leave。总得来说，总结一下遇到的issue，顺便谈谈这个问题，还有谈谈一些应对之策。&#xA;</description>
       <category>开发</category>
-    </item>
-    <item>
-      <title>重装机兵、X250 and something</title>
-      <link>https://pakiknowledge.pages.dev/posts/x250andmore/</link>
-      <pubDate>Thu, 21 May 2026 13:07:48 +0800</pubDate>
-      <guid>https://pakiknowledge.pages.dev/posts/x250andmore/</guid>
-      <description>焕新# NEW Generation# 在五一去杭州大玩特玩一通之后，一直是我心中的“重装机兵”的ThinkPad T430堂堂退役了。我对这台t430其实情感比较复杂，我一直嫌弃它太过厚重，而我买ThinkPad又比较想天天带出门，而且当时属于是“买错了”，因为我要买T430S买成了不带S的版本，按理说T430S应该更轻。但是对这台机子也算是有点感情的，毕竟陪着我走过了arch从零到入门的过程。而且，换了更轻U代数更高的X250之后，也间接发现了T430一些优点。&#xA;</description>
-      <category>开发</category>
-      <category>随笔</category>
-      <category>Linux</category>
     </item>
   </channel>
 </rss>
