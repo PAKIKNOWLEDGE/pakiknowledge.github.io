@@ -5,7 +5,14 @@
     <link>https://pakiknowledge.pages.dev/tags/</link>
     <description>不为所动 做更专业的自己</description>
     <generator>Hugo 0.170.0 &amp; A1C-Dashboard</generator>
-    <language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 19:05:15 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-CN</language><lastBuildDate>Tue, 29 Dec 2026 22:18:48 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>LLM精品大果</title>
+      <link>https://pakiknowledge.pages.dev/tags/llm%E7%B2%BE%E5%93%81%E5%A4%A7%E6%9E%9C/</link>
+      <pubDate>Tue, 29 Dec 2026 22:18:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/tags/llm%E7%B2%BE%E5%93%81%E5%A4%A7%E6%9E%9C/</guid>
+      <description></description>
+    </item>
     <item>
       <title>开发</title>
       <link>https://pakiknowledge.pages.dev/tags/%E5%BC%80%E5%8F%91/</link>
@@ -67,13 +74,6 @@
       <link>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94-/</link>
       <pubDate>Sun, 10 Nov 2024 16:09:59 +0800</pubDate>
       <guid>https://pakiknowledge.pages.dev/tags/%E9%9A%8F%E7%AC%94-/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>EDM</title>
-      <link>https://pakiknowledge.pages.dev/tags/edm/</link>
-      <pubDate>Fri, 13 Sep 2024 21:25:48 +0800</pubDate>
-      <guid>https://pakiknowledge.pages.dev/tags/edm/</guid>
       <description></description>
     </item>
   </channel>

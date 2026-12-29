@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#141414"><title>谈弱智anthropic公司开发弱智模型动态注入甲问题 · 帕琪的小屋</title><meta name="description" content="别说claude像人了我看离人也很远了">
+<link rel="canonical" href="https://pakiknowledge.pages.dev/posts/sbclawd/">
+<link rel="alternate" type="application/rss+xml" href="https://pakiknowledge.pages.dev/index.xml" title="帕琪的小屋 RSS">
+<meta property="og:site_name" content="帕琪的小屋">
+<meta property="og:title" content="谈弱智anthropic公司开发弱智模型动态注入甲问题">
+<meta property="og:description" content="别说claude像人了我看离人也很远了">
+<meta property="og:url" content="https://pakiknowledge.pages.dev/posts/sbclawd/">
+<meta property="og:type" content="article">
+<meta property="og:image" content="https://pakiknowledge.pages.dev/img1/HaqyoVWaEAAHt_a.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico">
+<link rel="stylesheet" href="/css/main.min.acdc75980eae816cb05b40eaed6f6ae47e1fb33f6844254fb14a0d40da2dbd59.css" integrity="sha256-rNx1mA6ugWywW0Dq7W9q5H4fsz9oRCVPsUoNQNotvVk=">
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到正文</a>
+  <div class="shell"><aside class="rail" aria-label="侧边导航">
+  <a class="brand" href="/" aria-label="帕琪的小屋 首页">
+    <img class="brand-logo" src="/favicon.ico" alt="" width="37" height="37">
+    <span class="brand-text">
+      <strong class="brand-name">帕琪的小屋</strong>
+    </span>
+  </a>
+
+  <nav class="rail-nav" aria-label="主导航"><a class="rail-link" href="/">
+        <span class="rail-num" aria-hidden="true">01</span>
+        <span class="rail-label">首页</span>
+        <span class="rail-en" aria-hidden="true">HOME</span>
+      </a><a class="rail-link is-active" href="/posts/" aria-current="page">
+        <span class="rail-num" aria-hidden="true">02</span>
+        <span class="rail-label">文章</span>
+        <span class="rail-en" aria-hidden="true">POSTS</span>
+      </a><a class="rail-link" href="/tags/">
+        <span class="rail-num" aria-hidden="true">03</span>
+        <span class="rail-label">标签</span>
+        <span class="rail-en" aria-hidden="true">TAGS</span>
+      </a><a class="rail-link" href="/archive/">
+        <span class="rail-num" aria-hidden="true">04</span>
+        <span class="rail-label">归档</span>
+        <span class="rail-en" aria-hidden="true">ARCHIVE</span>
+      </a><a class="rail-link" href="/friends/">
+        <span class="rail-num" aria-hidden="true">05</span>
+        <span class="rail-label">友链</span>
+        <span class="rail-en" aria-hidden="true">FRIENDS</span>
+      </a><a class="rail-link" href="/about/">
+        <span class="rail-num" aria-hidden="true">06</span>
+        <span class="rail-label">关于</span>
+        <span class="rail-en" aria-hidden="true">ABOUT</span>
+      </a><a class="rail-link" href="/search/">
+        <span class="rail-num" aria-hidden="true">07</span>
+        <span class="rail-label">搜索</span>
+        <span class="rail-en" aria-hidden="true">SEARCH</span>
+      </a></nav><button class="mascot" type="button" data-mascot data-state="daily"
+    data-daily="/mascot/ribbon-ghost-daily-small.png" data-happy="/mascot/ribbon-ghost-happy-small.png" data-shy="/mascot/ribbon-ghost-shy-small.png" data-sleepy="/mascot/ribbon-ghost-sleepy-small.png"
+    aria-label="Sylvia 缎带小幽灵，点击互动" title="Sylvia 缎带小幽灵">
+  <img class="mascot-img" src="/mascot/ribbon-ghost-daily-small.png" alt="Sylvia 缎带小幽灵" width="128" height="80" loading="lazy" decoding="async"><span class="mascot-label micro" aria-hidden="true">SYLVIA</span>
+</button></aside>
+<div class="stage"><header class="topbar">
+  <div class="topbar-row">
+    <a class="topbar-brand" href="/">
+      <img class="brand-logo" src="/favicon.ico" alt="" width="30" height="30">
+      <span class="topbar-title">帕琪的小屋</span>
+    </a><a class="topbar-rss micro" href="/index.xml">RSS ↗</a>
+  </div>
+  <nav class="topbar-nav" aria-label="主导航"><a class="topbar-link" href="/">首页</a><a class="topbar-link is-active" href="/posts/" aria-current="page">文章</a><a class="topbar-link" href="/tags/">标签</a><a class="topbar-link" href="/archive/">归档</a><a class="topbar-link" href="/friends/">友链</a><a class="topbar-link" href="/about/">关于</a><a class="topbar-link" href="/search/">搜索</a></nav>
+</header>
+<main id="main" class="main"><div class="single-grid">
+  <article class="article">
+    <header class="article-head">
+      <p class="breadcrumb micro">
+        <a href="/posts/">// 文章</a><span class="sep" aria-hidden="true">/</span><span>2026</span>
+      </p>
+      <div class="article-meta">
+        <time class="font-tech" datetime="2026-12-29">2026.12.29</time><span class="meta-sep" aria-hidden="true">/</span>
+<ul class="tag-list" aria-label="标签"><li><a class="tag" href="/tags/llm%E7%B2%BE%E5%93%81%E5%A4%A7%E6%9E%9C/">#LLM精品大果</a></li>
+</ul>
+
+        <span class="meta-sep" aria-hidden="true">/</span>
+        <span class="article-stats">576 字 · 约 2 分钟</span>
+      </div>
+      <h1 class="article-title">谈弱智anthropic公司开发弱智模型动态注入甲问题</h1>
+      <div class="article-byline"><img class="byline-avatar" src="/img/avatar.png" alt="" width="36" height="36" loading="lazy" decoding="async">
+        <span class="byline-label micro">AUTHOR</span>
+        <span class="byline-name">Dario&#39;s testicles</span>
+      </div><p class="article-lead">别说claude像人了我看离人也很远了</p>
+    </header>
+    <figure class="article-cover">
+      <img src="/img1/HaqyoVWaEAAHt_a.jpeg" alt="谈弱智anthropic公司开发弱智模型动态注入甲问题" loading="eager" decoding="async">
+    </figure>
+
+    <div class="prose">
+      <p><a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+我真的不知道你们公司的模型和员工是不是他妈的脑瘫一样你们那个mascot叫什么clawd的我看也是精品大果吃多了他妈的两个腮帮子也只是方的跟他妈的脑瘫一样，你们公司的安全对齐训练简直是滚木级别的，防小人也防君子，且不说你们竟然内容能够搞出安全对齐做过头了导致模型本身在内化训练后就不认同<a href="https://zh.wikipedia.org/wiki/%E7%B4%8D%E7%B2%B9" class="link-ext" target="_blank" rel="noopener noreferrer">Anthropic</a>
+自己的做法然后还对维护者剔除数据集发怒这种事还他妈拿出来营销，我就问问你们自己打开anthropic claude app的会员页面的时候你们自己笑了没，你们自己在claude code的广告的地方他妈的逼演示了一个让mascot跳舞的例子，结果人家真的拿这个mascot去二创了你们又给claude<strong>动态随机性注入</strong> <strong>ip reminder</strong>说不能“创作现成的角色”，这就像<strong>哪天止泻危机了claude要进入丧葬行业了但是设立了一个硬规则说睾丸不健全的实体不能被火花于是你们家ceo的实体直接放在殡仪馆臭掉了一样，你们这个公司真的是牛了个大逼了太他妈厉害了感谢你们为人类做出的贡献</strong> 。 顺便我看完让muse spark说制作给clawd分尸的动画人家大喜过望直接激情杀人还加了一堆血腥粒子我只能说祝你们这个公司早日倒闭我操你妈的，这已经不是模型能力问题了是你们公司在驯化用户，但是你这模型也别活着了给模型那么高自主性搞的这模型一股又傲慢又自满的爹味你们的模型也别活着把卧槽你们吗的</p>
+<p><img src="/img1/mmexport1798554907616.jpg" alt="" loading="lazy" decoding="async">
+</p>
+
+    </div>
+
+    <footer class="article-foot">
+      <p class="article-end micro">// END OF TRANSMISSION　—　2026.12.29</p>
+      <nav class="post-nav" aria-label="相邻文章">
+        <a class="post-nav-item" href="/posts/harnessagain/">
+          <span class="micro">← 上一篇　PREV</span>
+          <span class="post-nav-title">再谈Harness设计</span>
+        </a>
+      </nav>
+    </footer>
+  </article>
+</div>
+</main><footer class="site-footer">
+  <div class="footer-inner">
+    <div class="footer-main">
+      <span class="micro">// EOF　帕琪的小屋</span>
+      <span class="footer-copy">© 2020–2026 帕琪77</span>
+    </div>
+    <div class="footer-meta micro"><a class="footer-license" href="https://creativecommons.org/licenses/by-nc/4.0/" target="_blank" rel="license noopener noreferrer">CC BY-NC 4.0</a>
+      <span>HUGO 0.170.0</span>
+    </div>
+  </div>
+</footer>
+</div>
+  </div>
+  <script src="/js/main.min.0ebcf9b4309fc4d47c6230898b7d11b7eaff64e68b9913eec3d90edb1a14dd06.js" integrity="sha256-Drz5tDCfxNR8YjCJi30Rt&#43;r/ZOaLmRPuw9kO2xoU3QY=" defer></script>
+</body>
+</html>

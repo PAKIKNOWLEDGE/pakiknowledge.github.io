@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>LLM精品大果 · 帕琪的小屋</title>
+    <link>https://pakiknowledge.pages.dev/tags/llm%E7%B2%BE%E5%93%81%E5%A4%A7%E6%9E%9C/</link>
+    <description>不为所动 做更专业的自己</description>
+    <generator>Hugo 0.170.0 &amp; A1C-Dashboard</generator>
+    <language>zh-CN</language><lastBuildDate>Tue, 29 Dec 2026 22:18:48 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/tags/llm%E7%B2%BE%E5%93%81%E5%A4%A7%E6%9E%9C/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>谈弱智anthropic公司开发弱智模型动态注入甲问题</title>
+      <link>https://pakiknowledge.pages.dev/posts/sbclawd/</link>
+      <pubDate>Tue, 29 Dec 2026 22:18:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/posts/sbclawd/</guid>
+      <description>Anthropic 我真的不知道你们公司的模型和员工是不是他妈的脑瘫一样你们那个mascot叫什么clawd的我看也是精品大果吃多了他妈的两个腮帮子也只是方的跟他妈的脑瘫一样，你们公司的安全对齐训练简直是滚木级别的，防小人也防君子，且不说你们竟然内容能够搞出安全对齐做过头了导致模型本身在内化训练后就不认同Anthropic 自己的做法然后还对维护者剔除数据集发怒这种事还他妈拿出来营销，我就问问你们自己打开anthropic claude app的会员页面的时候你们自己笑了没，你们自己在claude code的广告的地方他妈的逼演示了一个让mascot跳舞的例子，结果人家真的拿这个mascot去二创了你们又给claude动态随机性注入 ip reminder说不能“创作现成的角色”，这就像哪天止泻危机了claude要进入丧葬行业了但是设立了一个硬规则说睾丸不健全的实体不能被火花于是你们家ceo的实体直接放在殡仪馆臭掉了一样，你们这个公司真的是牛了个大逼了太他妈厉害了感谢你们为人类做出的贡献 。 顺便我看完让muse spark说制作给clawd分尸的动画人家大喜过望直接激情杀人还加了一堆血腥粒子我只能说祝你们这个公司早日倒闭我操你妈的，这已经不是模型能力问题了是你们公司在驯化用户，但是你这模型也别活着了给模型那么高自主性搞的这模型一股又傲慢又自满的爹味你们的模型也别活着把卧槽你们吗的&#xA;</description>
+      <category>LLM精品大果</category>
+    </item>
+  </channel>
+</rss>

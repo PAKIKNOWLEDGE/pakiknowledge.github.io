@@ -5,7 +5,15 @@
     <link>https://pakiknowledge.pages.dev/posts/</link>
     <description>不为所动 做更专业的自己</description>
     <generator>Hugo 0.170.0 &amp; A1C-Dashboard</generator>
-    <language>zh-CN</language><lastBuildDate>Mon, 28 Dec 2026 19:05:15 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/posts/index.xml" rel="self" type="application/rss+xml" />
+    <language>zh-CN</language><lastBuildDate>Tue, 29 Dec 2026 22:18:48 +0800</lastBuildDate>    <atom:link href="https://pakiknowledge.pages.dev/posts/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>谈弱智anthropic公司开发弱智模型动态注入甲问题</title>
+      <link>https://pakiknowledge.pages.dev/posts/sbclawd/</link>
+      <pubDate>Tue, 29 Dec 2026 22:18:48 +0800</pubDate>
+      <guid>https://pakiknowledge.pages.dev/posts/sbclawd/</guid>
+      <description>Anthropic 我真的不知道你们公司的模型和员工是不是他妈的脑瘫一样你们那个mascot叫什么clawd的我看也是精品大果吃多了他妈的两个腮帮子也只是方的跟他妈的脑瘫一样，你们公司的安全对齐训练简直是滚木级别的，防小人也防君子，且不说你们竟然内容能够搞出安全对齐做过头了导致模型本身在内化训练后就不认同Anthropic 自己的做法然后还对维护者剔除数据集发怒这种事还他妈拿出来营销，我就问问你们自己打开anthropic claude app的会员页面的时候你们自己笑了没，你们自己在claude code的广告的地方他妈的逼演示了一个让mascot跳舞的例子，结果人家真的拿这个mascot去二创了你们又给claude动态随机性注入 ip reminder说不能“创作现成的角色”，这就像哪天止泻危机了claude要进入丧葬行业了但是设立了一个硬规则说睾丸不健全的实体不能被火花于是你们家ceo的实体直接放在殡仪馆臭掉了一样，你们这个公司真的是牛了个大逼了太他妈厉害了感谢你们为人类做出的贡献 。 顺便我看完让muse spark说制作给clawd分尸的动画人家大喜过望直接激情杀人还加了一堆血腥粒子我只能说祝你们这个公司早日倒闭我操你妈的，这已经不是模型能力问题了是你们公司在驯化用户，但是你这模型也别活着了给模型那么高自主性搞的这模型一股又傲慢又自满的爹味你们的模型也别活着把卧槽你们吗的&#xA;</description>
+      <category>LLM精品大果</category>
+    </item>
     <item>
       <title>再谈Harness设计</title>
       <link>https://pakiknowledge.pages.dev/posts/harnessagain/</link>
@@ -82,14 +90,6 @@
       <description>对于开源社区，和Linux来说，社区政治是其中不得不品的一环。可以说，一个用户在和其软件交互的的过程中，是不可能百分百绕开社区的。而今天谈论这个问题，是因为其社区环境，和社区leader秉承的哲学会影响一个项目的健康程度，和用户的好恶。&#xA;</description>
       <category>开发</category>
       <category>随笔</category>
-    </item>
-    <item>
-      <title>Debian13 Stable &#39;trixie&#39;:相爱相杀</title>
-      <link>https://pakiknowledge.pages.dev/posts/trixie_duel/</link>
-      <pubDate>Thu, 11 Jun 2026 11:47:38 +0800</pubDate>
-      <guid>https://pakiknowledge.pages.dev/posts/trixie_duel/</guid>
-      <description>引子# Debian以其坚如磐石的内核稳定性和鲁棒性著称。适不适合你用？这是一个很微妙的问题。选择一个发行版，要深刻的理解其哲学和熟悉社区环境。但是最终我还是选择了Debian，主要是图省事。apt update好久不用管，release跨版本代号更新也有令人惊叹的稳定性。（红迪上有神人声称自己从Debian3堆叠式更新到13没出问题，厉害👍）但是实则凡事都要代价，如果你不理解社区那帮Creator的逻辑的话则会令你抓狂。到最后无非就是accept或者leave。总得来说，总结一下遇到的issue，顺便谈谈这个问题，还有谈谈一些应对之策。&#xA;</description>
-      <category>开发</category>
     </item>
   </channel>
 </rss>
